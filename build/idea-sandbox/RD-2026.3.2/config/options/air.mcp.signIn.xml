@@ -1,0 +1,5 @@
+<application>
+  <component name="AirMcpSignIn">
+    <option name="randomCallbackPort" value="49936" />
+  </component>
+</application>

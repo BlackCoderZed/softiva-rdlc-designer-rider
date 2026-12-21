@@ -1,0 +1,1224 @@
+2026-12-21 11:47:39,044 [     79]   INFO - #c.i.p.i.b.AppStarter - ------------------------------------------------------ IDE STARTED ------------------------------------------------------
+2026-12-21 11:47:39,063 [     98]   INFO - #c.i.p.i.b.AppStarter - loading shell environment is turned off
+2026-12-21 11:47:39,105 [    140]   INFO - #c.i.p.i.b.AppStarter - IDE: JetBrains Rider (build #RD-263.9005.99, Thu, 17 Dec 2026 06:44:00 GMT)
+2026-12-21 11:47:39,106 [    141]   INFO - #c.i.p.i.b.AppStarter - OS: Linux (7.0.0-48-generic)
+2026-12-21 11:47:39,106 [    141]   INFO - #c.i.p.i.b.AppStarter - JRE: 25.0.5.1+1-b635.117, amd64 (JetBrains s.r.o.)
+2026-12-21 11:47:39,106 [    141]   INFO - #c.i.p.i.b.AppStarter - JVM: 25.0.5.1+1-b635.117 (OpenJDK 64-Bit Server VM)
+2026-12-21 11:47:39,109 [    144]   INFO - #c.i.p.i.b.AppStarter - Will skip the config import to directory "/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/config" (exists = true). Current entries: ".lock", "disabled_plugins.txt", "options".
+2026-12-21 11:47:39,112 [    147]   INFO - #c.i.p.i.b.AppStarter - PID: 52079
+2026-12-21 11:47:39,113 [    148]   INFO - #c.i.p.i.b.AppStarter - Timezone: Asia/Yangon (+06:30)
+2026-12-21 11:47:39,113 [    148]   INFO - #c.i.p.i.b.AppStarter - desktop: ubuntu:GNOME
+2026-12-21 11:47:39,116 [    151]   INFO - #c.i.p.i.b.AppStarter - toolkit: sun.awt.HeadlessToolkit
+2026-12-21 11:47:39,209 [    244]   INFO - #c.i.p.i.b.AppStarter - JVM options: [-DFilePageCache.THROW_ERROR_ON_DUPLICATE_STORAGE_REGISTRATION=false, -Daether.connector.resumeDownloads=false, -Dawt.lock.fair=true, -Dcompose.swing.render.on.graphics=true, -Denable.non.commercial.ai.license=true, -Dide.native.launcher=false, -Didea.class.before.app=com.jetbrains.rider.protocol.EarlyBackendStarter, -Didea.config.path=/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/config, -Didea.l10n.keys=only, -Didea.log.path=/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/log, -Didea.paths.selector=Rider2026.3, -Didea.platform.prefix=Rider, -Didea.plugins.path=/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/plugins, -Didea.required.plugins.id=dev.rdlc.visual-designer, -Didea.show.customize.ide.wizard=true, -Didea.system.path=/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/system, -Didea.vendor.name=JetBrains, -Dintellij.platform.runtime.repository.path=/snap/rider/852/modules/module-descriptors.dat, -Dio.netty.allocator.type=pooled, -Djava.nio.file.spi.DefaultFileSystemProvider=com.intellij.platform.core.nio.fs.MultiRoutingFileSystemProvider, -Djava.system.class.loader=com.intellij.util.lang.PathClassLoader, -Djava.util.zip.use.nio.for.zip.file.access=true, -Djbr.catch.SIGABRT=true, -Djdk.attach.allowAttachSelf=true, -Djdk.http.auth.tunneling.disabledSchemes="", -Djdk.module.illegalAccess.silent=true, -Djdk.nio.maxCachedBufferSize=2097152, -Djna.boot.library.path=/snap/rider/852/plugins/jna-plugin/lib/jna/amd64, -Djna.noclasspath=true, -Djna.nosys=true, -Dplugin.path=/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/plugins/rdlc-visual-designer, -Dpty4j.preferred.native.folder=/snap/rider/852/plugins/pty4j-plugin/lib/pty4j, -Drider.enable.remote.environment.support=true, -Dskiko.library.path=/snap/rider/852/plugins/platform-compose-plugin/lib/skiko-awt-runtime-all, -Dskiko.rendering.useScreenMenuBar=false, -Dsplash=true, -Dsun.io.useCanonCaches=false, -Dsun.java2d.metal=true, -Dsun.java2d.vulkan=true, -Dsun.tools.attach.tmp.only=true, -XX:JbrShrinkingGcMaxHeapFreeRatio=40, -XX:ReservedCodeCacheSize=512m, -XX:+HeapDumpOnOutOfMemoryError, -XX:-OmitStackTraceInFastThrow, -XX:CICompilerCount=2, -XX:+IgnoreUnrecognizedVMOptions, -XX:+UnlockDiagnosticVMOptions, -XX:TieredOldPercentage=100000, -XX:+UseCompactObjectHeaders, --sun-misc-unsafe-memory-access=allow, -Xbootclasspath/a:/snap/rider/852/lib/nio-fs.jar, --enable-native-access=ALL-UNNAMED, --add-opens=java.base/java.io=ALL-UNNAMED, --add-opens=java.base/java.lang=ALL-UNNAMED, --add-opens=java.base/java.lang.ref=ALL-UNNAMED, --add-opens=java.base/java.lang.reflect=ALL-UNNAMED, --add-opens=java.base/java.net=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.base/java.nio.charset=ALL-UNNAMED, --add-opens=java.base/java.text=ALL-UNNAMED, --add-opens=java.base/java.time=ALL-UNNAMED, --add-opens=java.base/java.util=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED, --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED, --add-opens=java.base/jdk.internal.vm=ALL-UNNAMED, --add-opens=java.base/sun.net.dns=ALL-UNNAMED, --add-opens=java.base/sun.nio=ALL-UNNAMED, --add-opens=java.base/sun.nio.ch=ALL-UNNAMED, --add-opens=java.base/sun.nio.fs=ALL-UNNAMED, --add-opens=java.base/sun.security.ssl=ALL-UNNAMED, --add-opens=java.base/sun.security.util=ALL-UNNAMED, --add-opens=java.desktop/com.sun.java.swing=ALL-UNNAMED, --add-opens=java.desktop/com.sun.java.swing.plaf.gtk=ALL-UNNAMED, --add-opens=java.desktop/java.awt=ALL-UNNAMED, --add-opens=java.desktop/java.awt.dnd.peer=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/java.awt.font=ALL-UNNAMED, --add-opens=java.desktop/java.awt.image=ALL-UNNAMED, --add-opens=java.desktop/java.awt.peer=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.text=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.text.html=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.text.html.parser=ALL-UNNAMED, --add-opens=java.desktop/sun.awt=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.datatransfer=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.image=ALL-UNNAMED, --add-opens=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.java2d=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/sun.swing.text=ALL-UNNAMED, --add-opens=java.management/sun.management=ALL-UNNAMED, --add-opens=jdk.attach/sun.tools.attach=ALL-UNNAMED, --add-opens=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED, --add-opens=jdk.internal.jvmstat/sun.jvmstat.monitor=ALL-UNNAMED, --add-opens=jdk.jdi/com.sun.tools.jdi=ALL-UNNAMED, -Xms128m, -Xmx2048m, -Dfile.encoding=UTF-8, -Duser.country=US, -Duser.language=en, -Duser.variant, -ea, -Dawt.toolkit.name=WLToolkit]
+2026-12-21 11:47:39,210 [    245]   INFO - #c.i.p.i.b.AppStarter - args: traverseUI /home/nightmare/softiva-rdlc-designer-rider/build/tmp/buildSearchableOptions true
+2026-12-21 11:47:39,211 [    246]   INFO - #c.i.p.i.b.AppStarter - library path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+2026-12-21 11:47:39,222 [    257]   INFO - #c.i.p.i.b.AppStarter - boot library path: /snap/rider/852/jbr/lib
+2026-12-21 11:47:39,222 [    257]   INFO - #c.i.p.i.b.AppStarter - locale=en_US JNU=UTF-8 file.encoding=UTF-8
+    idea.home.path=/snap/rider/852
+    idea.config.path=/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/config
+    idea.system.path=/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/system
+    idea.plugins.path=/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/plugins
+    idea.log.path=/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/log
+2026-12-21 11:47:39,223 [    258]   INFO - #c.i.p.i.b.AppStarter - CPU cores: 4; ForkJoinPool.commonPool: java.util.concurrent.ForkJoinPool@4843bdcd[Running, parallelism = 4, size = 0, active = 0, running = 0, steals = 0, tasks = 0, submissions = 0]; factory: com.intellij.concurrency.IdeaForkJoinWorkerThreadFactory@352ffa6e
+2026-12-21 11:47:39,305 [    340]   INFO - #c.j.r.p.EarlyBackendStarter - Not starting backend early: no plugin cache, extra flags or env file
+2026-12-21 11:47:39,632 [    667]   INFO - #c.i.i.p.CurrentProductMode - Product mode 'monolith' is inferred; 'intellij.platform.product.mode' is not set
+2026-12-21 11:47:41,397 [   2432]   INFO - #c.i.i.p.PluginManager - Using broken plugins file from IDE distribution
+2026-12-21 11:47:41,437 [   2472]   INFO - #c.i.i.p.PluginManager - Environment-configured module is not found: intellij.platform.jps.build.dependencyGraph
+2026-12-21 11:47:41,945 [   2980]   INFO - #c.i.p.i.b.AppStarter - Plugin set resolution:
+plugin com.intellij.modules.os.mac is not resolved
+  └ dependent module intellij.rider.macos, module intellij.ide.policies.macos, module intellij.rider.plugins.cpp.ios excluded
+  └ dependent module intellij.kmm.macos.enabler excluded
+    └ dependent module intellij.apple.sdk excluded
+      └ dependent module intellij.cidr.cocoaDevices.debugging excluded
+      └ dependent module intellij.cidr.xcodeModel.core excluded
+        └ dependent module intellij.cidr.cocoaCommon excluded
+          └ dependent module intellij.cidr.cocoaDevices excluded
+module intellij.java.compiler (namespace=jetbrains) is not resolved
+  └ dependent module intellij.clouds.docker.java excluded
+plugin com.intellij.cron is not resolved
+  └ dependent module intellij.clouds.kubernetes.cron, module intellij.vcs.github.ultimate.cron excluded
+plugin org.jetbrains.plugins.go-template is not resolved
+  └ dependent module intellij.clouds.kubernetes.charts.gotpl, module intellij.yaml.helm excluded
+plugin com.intellij.copyright is not resolved
+  └ dependent module intellij.css.copyright, module intellij.database.sql.copyright, module intellij.javascript.copyright, module intellij.less.copyright (namespace=org.jetbrains.plugins.less_$implicit), module intellij.platform.images.copyright, module intellij.postcss.copyright, module intellij.properties.copyright, module intellij.sass.copyright, module intellij.sh.copyright, module intellij.vuejs.copyright excluded
+plugin com.intellij.jetbrains.client is not resolved
+  └ dependent module intellij.database.plugin.frontend.split, module intellij.javascript.frontend.split, module intellij.platform.vcs.frontend.split, module intellij.platform.kernel.base.frontend.split, module intellij.platform.project.frontend.split, module intellij.platform.progress.frontend.split, module intellij.vcs.git.frontend.split excluded
+module intellij.java.backend (namespace=jetbrains) is not resolved
+  └ dependent module intellij.database.java, module intellij.diagram.java, module intellij.fullLine.java.local, module intellij.grazie.java, module intellij.javascript.java, module intellij.protoeditor.jvm, module intellij.qodana.jvm.java, module intellij.httpClient.okhttp.minimal, module intellij.httpClient.retrofit.minimal, module intellij.searchEverywhereMl.ranking.java, module intellij.swagger.java excluded
+  └ dependent module intellij.java.dev excluded
+    └ dependent module intellij.qodana.jvm.dev excluded
+  └ dependent module intellij.fullLine.java excluded
+    └ dependent module intellij.ml.llm.java.completion, module intellij.ml.llm.java.nextEdits.backend excluded
+plugin com.intellij.completion.ml.ranking is not resolved
+  └ dependent module intellij.database.completionMlRanking, module intellij.javascript.completion.ml, module intellij.rider.plugins.appender.completion.ml, module intellij.rider.plugins.appender.completion.stats excluded
+module intellij.platform.trialPromotion.idesWithFreeTier (namespace=jetbrains) is not resolved
+  └ dependent module intellij.database.trialPromotion.idesWithFreeTier excluded
+module intellij.java (namespace=jetbrains) is not resolved
+  └ dependent module intellij.debugger.streams.java excluded
+module intellij.java.debugger.impl.shared (namespace=jetbrains) is not resolved
+  └ dependent module intellij.debugger.streams.java.frontend excluded
+plugin org.intellij.groovy is not resolved
+  └ dependent module intellij.groovy.dev, module intellij.qodana.jvm.groovy excluded
+plugin org.jetbrains.kotlin is not resolved
+  └ dependent module intellij.kotlin.dev, module intellij.fullLine.kotlin, module intellij.fullLine.kotlin.local, module intellij.ml.llm.kotlin.completion, module intellij.ml.llm.kotlin.nextEdits.backend, module intellij.qodana.inspectionKts.kotlin, module intellij.qodana.inspectionKts.java, module intellij.qodana.jvm.kotlin, module intellij.qodana.jvm.coverage, module intellij.ktor.client.minimal, module intellij.air.kotlin.j2k excluded
+module intellij.php.backend (namespace=jetbrains) is not resolved
+  └ dependent module intellij.php.dev, module intellij.qodana.php excluded
+  └ dependent module intellij.fullLine.php excluded
+    └ dependent module intellij.fullLine.php.local, module intellij.ml.llm.php.nextEdits.backend excluded
+module intellij.maven (namespace=jetbrains) is not resolved
+  └ dependent module intellij.diagram.maven, module intellij.qodana.jvm.maven, module intellij.remoteRun.maven, module intellij.swagger.maven excluded
+module intellij.gradle (namespace=jetbrains) is not resolved
+  └ dependent module intellij.diagram.gradle, module intellij.qodana.jvm.gradle, module intellij.remoteRun.gradle, module intellij.swagger.gradle excluded
+module intellij.c.core (namespace=jetbrains) is not resolved
+  └ dependent module intellij.fullLine.cpp, module intellij.fullLine.cpp.local, module intellij.ml.llm.cpp.completion, module intellij.ml.llm.cpp.nextEdits.backend, module intellij.cmake.oc excluded
+plugin org.jetbrains.plugins.ruby is not resolved
+  └ dependent module intellij.fullLine.erb, module intellij.fullLine.rbs, module intellij.fullLine.ruby.local excluded
+plugin org.jetbrains.plugins.go is not resolved
+  └ dependent module intellij.fullLine.go.local, module intellij.protoeditor.go, module intellij.qodana.go excluded
+  └ dependent module intellij.fullLine.go excluded
+    └ dependent module intellij.ml.llm.go.completion excluded
+plugin org.jetbrains.plugins.astro is not resolved
+  └ dependent module intellij.fullLine.js.astro, module intellij.fullLine.js.astro.local, module intellij.ml.llm.javascript.astro.completion, module intellij.ml.llm.javascript.astro.nextEdits.backend excluded
+plugin dev.blachut.svelte.lang is not resolved
+  └ dependent module intellij.fullLine.js.svelte, module intellij.fullLine.js.svelte.local, module intellij.ml.llm.javascript.svelte.completion excluded
+plugin com.intellij.modules.python is not resolved
+  └ dependent module intellij.fullLine.python.local, module intellij.ml.llm.python.completion, module intellij.ml.llm.jupyter.python.completion, module intellij.ml.llm.python.nextEdits.backend, module intellij.ml.llm.python.nextEdits.agent.delegation.backend, module intellij.qodana.python.community, module intellij.qodana.python.coverage, module intellij.sh.python, module intellij.cmake.python excluded
+  └ dependent module intellij.fullLine.python excluded
+    └ dependent module intellij.fullLine.python.jupyter.local excluded
+module intellij.notebooks.ui (namespace=jetbrains) is not resolved
+  └ dependent module intellij.fullLine.python.jupyter excluded
+module intellij.ruby.backend (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.rbs.completion, module intellij.ml.llm.ruby.nextEdits.backend, module intellij.tailwindcss.ruby excluded
+  └ dependent module intellij.fullLine.ruby excluded
+    └ dependent module intellij.ml.llm.erb.completion, module intellij.ml.llm.ruby.completion excluded
+module intellij.rustrover.common (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.rust.nextEdits.backend excluded
+  └ dependent module intellij.fullLine.rust excluded
+    └ dependent module intellij.fullLine.rust.local, module intellij.ml.llm.rust.completion excluded
+plugin org.intellij.plugins.hcl is not resolved
+  └ dependent module intellij.fullLine.terraform, module intellij.fullLine.terraform.local, module intellij.ml.llm.terraform.completion excluded
+module intellij.ml.llm.chat (namespace=jetbrains) is not resolved
+  └ dependent module intellij.fullLine.chat, module intellij.ml.llm.chat.completion excluded
+module intellij.ml.llm.core (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.experiments, module intellij.ml.llm.sql.completion, module intellij.ml.llm.nextEdits.agents.byok.aia.backend excluded
+module intellij.jupyter.core (namespace=jetbrains) is not resolved
+  └ dependent module intellij.llmInstaller.jupyter, module intellij.ml.llm.jupyter.common.nextEdits.frontend excluded
+module intellij.pycharm.community.ide.impl.promotion (namespace=jetbrains) is not resolved
+  └ dependent module intellij.llmInstaller.pycharm.community excluded
+module intellij.ml.llm.activation.data.model (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.nextEdits.cloudAuth.aia.backend excluded
+  └ dependent module intellij.ml.llm.completion.llmClient excluded
+    └ dependent module intellij.ml.llm.vcs.completion excluded
+plugin com.jetbrains.php is not resolved
+  └ dependent module intellij.ml.llm.php.completion excluded
+plugin com.intellij.java-i18n is not resolved
+  └ dependent module intellij.ml.llm.properties.completion excluded
+module intellij.ml.llm.context.runtime (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.xdebugger.completion excluded
+module intellij.java.frontback.psi (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.java.nextEdits.agent.delegation.backend excluded
+  └ dependent module intellij.ml.llm.javaee.spring.completion excluded
+    └ dependent module intellij.ml.llm.yaml.javaee.spring.completion excluded
+module intellij.ml.llm.agents.acp (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.nextEdits.agent.delegation.aia.backend excluded
+module intellij.ml.llm.chat.shared (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.nextEdits.agent.delegation.aia.frontend excluded
+module intellij.go.frontback (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.go.nextEdits.backend excluded
+module intellij.kotlin.base.psi (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.kotlin.nextEdits.agent.delegation.backend excluded
+module intellij.notebooks.jupyter.core (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.jupyter.common.nextEdits.backend excluded
+module intellij.jupyter.py.psi (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.jupyter.python.nextEdits.backend excluded
+module intellij.mdx (namespace=jetbrains) is not resolved
+  └ dependent module intellij.ml.llm.mdx.nextEdits.backend excluded
+plugin com.intellij.modules.os.windows is not resolved
+  └ dependent module intellij.ide.policies.windows excluded
+module intellij.javaee.platform.impl (namespace=jetbrains) is not resolved
+  └ dependent module intellij.javascript.debugger.javaee excluded
+    └ dependent module intellij.javascript.debugger.javaee.jsp excluded
+plugin com.intellij.modules.webstorm is not resolved
+  └ dependent module intellij.javascript.debugger.webstorm.specific excluded
+  └ dependent module intellij.javascript.newProject excluded
+    └ dependent module intellij.javascript.newProject.jcef excluded
+module intellij.devkit.core (namespace=jetbrains) is not resolved
+  └ dependent module intellij.javascript.devkit excluded
+plugin intellij.indexing.shared.core is not resolved
+  └ dependent module intellij.javascript.sharedIndexes, module intellij.javascript.sharedIndexes.generator excluded
+plugin training is not resolved
+  └ dependent module intellij.javascript.featuresTrainer, module intellij.rider.plugins.appender.featuretrainer excluded
+plugin com.intellij.modules.idea.ultimate is not resolved
+  └ dependent module intellij.javascript.ideaUltimate excluded
+    └ dependent module intellij.javascript.ideaUltimate.css excluded
+plugin org.toml.lang is not resolved
+  └ dependent module intellij.markdown.frontmatter.toml excluded
+module intellij.java.impl (namespace=jetbrains) is not resolved
+  └ dependent module intellij.markdown.java excluded
+module intellij.python.psi.impl (namespace=jetbrains) is not resolved
+  └ dependent module intellij.protoeditor.python excluded
+plugin org.jetbrains.plugins.clion.radler is not resolved
+  └ dependent module intellij.qodana.cpp excluded
+plugin com.intellij.modules.qodana.ijVoid is not resolved
+  └ dependent module intellij.qodana.dart, module intellij.qodana.poly excluded
+module intellij.kotlin.buildToolsRuntime (namespace=jetbrains) is not resolved
+  └ dependent module intellij.qodana.inspectionKts.bta excluded
+plugin org.jetbrains.security.package-checker is not resolved
+  └ dependent module intellij.qodana.packageChecker excluded
+plugin com.intellij.modules.rustrover is not resolved
+  └ dependent module intellij.qodana.rust excluded
+module intellij.execution.process.elevation (namespace=jetbrains) is not resolved
+  └ dependent module intellij.execution.process.elevation.backend.split excluded
+plugin com.intellij.lang.jsgraphql is not resolved
+  └ dependent module intellij.httpClient.injection.graphql excluded
+module intellij.ml.llm.mcp (namespace=jetbrains) is not resolved
+  └ dependent module intellij.rider.plugins.appender.mcpServer.aia excluded
+plugin intellij.opengrep is not resolved
+  └ dependent module intellij.rider.plugins.appender.opengrep excluded
+plugin com.intellij.hardcodedPasswords is not resolved
+  └ dependent module intellij.rider.plugins.appender.qodanaDotnet.hardcodedPasswords excluded
+plugin com.intellij.tasks is not resolved
+  └ dependent module intellij.vcs.github.tracker excluded
+plugin com.intellij.modules.phpstorm is not resolved
+  └ dependent module intellij.webDeployment/phpStorm excluded
+plugin org.jetbrains.android is not resolved
+  └ dependent module intellij.junie.rpc.android excluded
+  └ dependent module intellij.junie.rpc.android.platform excluded
+    └ dependent module intellij.junie.rpc.android.platform.externalSystem excluded
+plugin com.android.tools.design is not resolved
+  └ dependent module intellij.junie.rpc.android.ij.platform excluded
+module intellij.figma.frontend (namespace=jetbrains) is not resolved
+  └ dependent module intellij.air.frontend.figma excluded
+module intellij.figma.backend (namespace=jetbrains) is not resolved
+  └ dependent module intellij.air.backend.figma excluded
+module intellij.storybook.frontend (namespace=jetbrains) is not resolved
+  └ dependent module intellij.air.frontend.storybook excluded
+module intellij.clion.ide.core (namespace=jetbrains) is not resolved
+  └ dependent module intellij.aiagentextensions.contrib.ide.clion, module intellij.cmake.ide excluded
+module intellij.go.performance.mcp (namespace=jetbrains) is not resolved
+  └ dependent module intellij.aiagentextensions.contrib.ide.goland excluded
+module intellij.php.mcp (namespace=jetbrains) is not resolved
+  └ dependent module intellij.aiagentextensions.contrib.ide.phpstorm excluded
+module intellij.jupyter.mcp (namespace=jetbrains) is not resolved
+  └ dependent module intellij.aiagentextensions.contrib.ide.pycharm excluded
+module intellij.rustrover.core (namespace=jetbrains) is not resolved
+  └ dependent module intellij.aiagentextensions.contrib.ide.rustrover excluded
+module intellij.java.psi (namespace=jetbrains) is not resolved
+  └ dependent module intellij.air.frontend.prompt.java excluded
+plugin com.intellij.clion-compdb is not resolved
+  └ dependent module intellij.cmake.compdb excluded
+module intellij.clion.wizard (namespace=jetbrains) is not resolved
+  └ dependent module intellij.cmake.wizard excluded
+plugin com.intellij.clion is not resolved
+  └ dependent module intellij.cmake.clion excluded
+module intellij.clion.profiles (namespace=jetbrains) is not resolved
+  └ dependent module intellij.cmake.profiles excluded
+module intellij.platform.split is excluded: Module 'intellij.platform.split' is not available in 'monolith' product mode
+  └ dependent module intellij.clouds.docker.gateway.forwardPorts, module intellij.platform.buildView.split, module intellij.rd.eel.backend, module intellij.platform.kernel.frontend.split, module intellij.station.frontend.split, module intellij.terminal.frontend.split, module intellij.air.shared.settings.split excluded
+  └ dependent module intellij.platform.completion.common.split excluded
+    └ dependent module intellij.platform.completion.frontend.split excluded
+module intellij.platform.backend.split is excluded: Module 'intellij.platform.backend.split' is not available in 'monolith' product mode
+  └ dependent module intellij.platform.identifiers.highlighting.backend, module intellij.rider.rdclient.dotnet.backend.split, module intellij.rider.backend.split, module intellij.docker.backend.split, module intellij.performanceTesting.backend.split, module intellij.driver.backend.split, module intellij.platform.smRunner.backend.split, module intellij.platform.kernel.backend.split, module intellij.platform.navbar.backend.split, module intellij.platform.inline.completion.backend.split, module intellij.platform.completion.backend.split, module intellij.platform.credentialStore.backend.split, module intellij.platform.backend.split.jcef, module intellij.platform.remoteController.backend, module intellij.station.backend.split, module intellij.air.lightMigration.backend, module intellij.air.session.view.bootstrap.backend.split excluded
+  └ dependent module intellij.platform.vcs.backend.split excluded
+    └ dependent module intellij.vcs.git.backend.split excluded
+  └ dependent module intellij.terminal.backend.split excluded
+    └ dependent module intellij.remoteRun.terminal.backend.split excluded
+module intellij.platform.frontend.split.base is excluded: Module 'intellij.platform.frontend.split.base' is not available in 'monolith' product mode
+  └ dependent module intellij.platform.plugins.frontend.split.base, module intellij.platform.frontend.split.connection excluded
+module intellij.platform.frontend.split is excluded: Module 'intellij.platform.frontend.split' is not available in 'monolith' product mode
+  └ dependent module intellij.rider.todo.frontend.split, module intellij.clouds.docker.compose.frontend.split, module intellij.clouds.docker.file.frontend.split, module intellij.database.frontend.split, module intellij.editorconfig.frontend.split, module intellij.json.frontend.split, module intellij.markdown.frontend.split, module intellij.performanceTesting.frontend.split, module intellij.driver.frontend.split, module intellij.platform.smRunner.frontend.split, module intellij.platform.frontend.split.devSources, module intellij.rd.eel.frontend, module intellij.platform.frontend.split.jcef, module intellij.platform.frontend.split.startup, module intellij.platform.execution.frontend.split, module intellij.platform.searchEverywhere.frontend.split, module intellij.platform.plugins.frontend.split, module intellij.platform.identifiers.highlighting.frontend.split, module intellij.xml.frontend.split, module intellij.platform.inline.completion.frontend.split, module intellij.platform.credentialStore.frontend.split, module intellij.sh.frontend.split, module intellij.textmate.frontend.split, module intellij.vcs.gitlab.ultimate.features.frontend.split, module intellij.yaml.frontend.split, module intellij.air.lightMigration.frontend.split, module intellij.air.frontend.split, module intellij.platform.daemon.frontend.split excluded
+  └ dependent module intellij.css.frontend.split excluded
+    └ dependent module intellij.sass.frontend.split excluded
+  └ dependent module intellij.air.placement.remote excluded
+    └ dependent module intellij.air.copilot.auth, module intellij.air.grok.auth, module intellij.air.factory.droid.auth, module intellij.air.codex.auth excluded
+excluded on-demand modules (no dependents left): module intellij.platform.problemView.security, module intellij.platform.problemView.security.backend
+2026-12-21 11:47:41,955 [   2990]   INFO - #c.i.p.i.b.AppStarter - Loaded bundled plugins: com.intellij (com.intellij, 263.9005.99), Angular (AngularJS, 263.9005.99), Azure DevOps (com.intellij.azureDevops, 263.9005.99), Browser Control (com.intellij.browserControl, 263.9005.99), IDE Browser (com.intellij.builtInBrowser, 263.9005.99), Charts (com.intellij.platform.charts, 263.9005.99), Chrome DevTools Connect (com.intellij.chromeConnect, 263.9005.99), CIDR Debugger (com.intellij.cidr.debugger, 263.9005.99), CIDR-ParallelStacks (com.intellij.cidr.parallelStacks, 263.9005.99), Dev Containers (org.jetbrains.plugins.docker.gateway, 263.9005.99), Docker (Docker, 263.9005.99), Kubernetes (com.intellij.kubernetes, 263.9005.99), CSS (com.intellij.css, 263.9005.99), Database Tools and SQL (com.intellij.database, 263.9005.99), Java Stream Debugger (org.jetbrains.debugger.streams, 263.9005.99), Debugger MCP Toolset (intellij.debuggerMcp, 263.9005.99), DevKit Runtime (com.intellij.dev, 263.9005.99), Diagrams (com.intellij.diagram, 263.9005.99), EditorConfig (org.editorconfig.editorconfigjetbrains, 263.9005.99), Multi-Launch Configuration (intellij.execution.multilaunch, 263.9005.99), File Watchers (com.intellij.plugins.watcher, 263.9005.99), Full Line Code Completion (org.jetbrains.completion.full.line, 263.9005.99), Remote Development Gateway (com.jetbrains.gateway, 263.9005.99), Natural Languages (tanvd.grazi, 263.9005.99), Data Editor and Viewer (com.intellij.grid, 263.9005.99), Groovy Scripting (com.intellij.groovy.scripting, 263.9005.99), Handlebars/Mustache (com.dmarcotte.handlebars, 263.9005.99), HTML Tools (HtmlTools, 263.9005.99), IDE Policies (com.intellij.ide.policies, 263.9005.99), Ini (com.jetbrains.plugins.ini4idea, 263.9005.99), Pug (ex-Jade) (com.jetbrains.plugins.jade, 263.9005.99), Artifacts Repository Resolver (intellij.java.aetherDependencyResolver.plugin, 263.9005.99), JavaScript Debugger (JavaScriptDebugger, 263.9005.99), ESLint (intellij.javascript.eslint, 263.9005.99), JavaScript Intention Power Pack (JSIntentionPowerPack, 263.9005.99), JSHint (jshint, 263.9005.99), JavaScript and TypeScript (JavaScript, 263.9005.99), Java Native Access (JNA) (com.intellij.modules.jna, 263.9005.99), JSON (com.intellij.modules.json, 263.9005.99), JSONPath (com.intellij.jsonpath, 263.9005.99), Karma (Karma, 263.9005.99), ReSharper Keymap (com.intellij.plugins.resharperkeymap, 263.9005.99), Visual Assist Keymap (com.intellij.plugins.visualassistkeymap, 263.9005.99), Visual Studio Keymap (com.intellij.plugins.visualstudiokeymap, 263.9005.99), Visual Studio 2022 Keymap (com.intellij.plugins.visualstudio2022keymap, 263.9005.99), VSCode Keymap (com.intellij.plugins.vscodekeymap, 263.9005.99), Less (org.jetbrains.plugins.less, 263.9005.99), Japanese Language Pack / 日本語言語パック (com.intellij.ja, 263.9005.99), Korean Language Pack / 한국어 언어 팩 (com.intellij.ko, 263.9005.99), Chinese (Simplified) Language Pack / 中文语言包 (com.intellij.zh, 263.9005.99), Markdown (org.intellij.plugins.markdown, 263.9005.99), MCP Server (com.intellij.mcpServer, 263.9005.99), Mermaid (com.intellij.mermaid, 263.9005.99), Endpoints (com.intellij.microservices.ui, 263.9005.99), Next.js (intellij.nextjs, 263.9005.99), Node.js (NodeJS, 263.9005.99), Node.js Remote Interpreter (org.jetbrains.plugins.node-remote-interpreter, 263.9005.99), Performance Diagnostics (com.jetbrains.performancePlugin, 263.9005.99), Bookmarks (com.intellij.bookmarks, 263.9005.99), Compose UI (com.intellij.modules.compose, 263.9005.99), Services View (com.intellij.platform.serviceView, 263.9005.99), Images (com.intellij.platform.images, 263.9005.99), Navigation Bar (com.intellij.navbar, 263.9005.99), Problems View (com.intellij.problemsView, 263.9005.99), Recent Files (com.intellij.recentFiles, 263.9005.99), SSH (com.intellij.platform.ssh, 263.9005.99), Structural Search (com.intellij.structuralSearch, 263.9005.99), Structure View (com.intellij.structureView, 263.9005.99), Tasks and Contexts (com.intellij.platform.tasks, 263.9005.99), Test Runner (com.intellij.platform.testRunner, 263.9005.99), TODO Comments (com.intellij.todo, 263.9005.99), Version Control (com.intellij.platform.vcs, 263.9005.99), PostCSS (org.intellij.plugins.postcss, 263.9005.99), Prettier (intellij.prettierJS, 263.9005.99), Async Profiler (com.intellij.modules.asyncProfiler, 263.9005.99), Properties (com.intellij.properties, 263.9005.99), Protocol Buffers (idea.plugin.protoeditor, 263.9005.99), Pseudo Terminal (PTY4J) (com.intellij.modules.pty4j, 263.9005.99), Qodana (org.intellij.qodana, 263.9005.99), React (com.intellij.react, 263.9005.99), Remote Development Server (com.jetbrains.remoteDevServer, 263.9005.99), Remote Development (com.jetbrains.remoteDevelopment, 263.9005.99), SSH Remote Run (org.jetbrains.plugins.remote-run, 263.9005.99), HTTP Client (com.jetbrains.restClient, 263.9005.99), Rider Customization (com.jetbrains.rider.customization, 263.9005.99), Rider RDCT Shared Code (com.jetbrains.rider.frontend, 263.9005.99), Rider Plugins Appender (rider.intellij.plugin.appender, 263.9005.99), Support for C++ Language (com.jetbrains.rider-cpp, 263.9005.99), Collections Viewer in .NET Debugger (com.jetbrains.rider.plugins.debuggerGrid, 263.9005.99), LINQ Debugger (com.jetbrains.rider.plugins.debuggerLinq, 263.9005.99), dotCommon (com.jetbrains.dotCommon, 263.9005.99), dotCover (com.jetbrains.dotCover, 263.9005.99), dotTrace and dotMemory (com.jetbrains.dotTrace.dotMemory, 263.9005.99), .NET Watch Run Configuration (com.jetbrains.rider.plugins.dotnetwatch, 263.9005.99), Dynamic Program Analysis (com.jetbrains.dpa, 263.9005.99), Entity Framework Core UI (me.seclerp.rider.plugins.efcore, 263.9005.99), ForTea (org.jetbrains.fortea, 263.9005.99), F# Support (com.jetbrains.rider.fsharp, 263.9005.99), Godot.NET (com.intellij.rider.godot, 263.9005.99), Godot Shared (Technical) (com.intellij.rider.godot.community, 263.9005.99), Godot (com.intellij.rider.godot.gdscript, 263.9005.99), Live++ Support (com.jetbrains.rider.livePlusPlus, 263.9005.99), NoesisGUI (com.jetbrains.rider.plugins.noesis, 263.9005.99), Private Feed Auth (com.jetbrains.plugins.rider.privateFeedAuth, 263.9005.99), Support for publishing to custom servers (com.jetbrains.rider.publish.webDeploy, 263.9005.99), Support for ASP.NET and Razor (com.jetbrains.rider.razor, 263.9005.99), Frame Viewer (org.jetbrains.plugins.renderdoc, 263.9005.99), Database Projects (com.jetbrains.sqlproj, 263.9005.99), Unity Support (com.intellij.resharper.unity, 263.9005.99), Texture visualizer for Unity debugger (com.jetbrains.rider.plugins.unity.debugger.textureVisualizer, 263.9005.99), UnrealLink (unreal-link, 263.9005.99), XAML Previewer (com.jetbrains.xaml.previewer, 263.9005.99), Rider UI Theme Pack (Rider UI Theme Pack, 263.9005.99), Sass (org.jetbrains.plugins.sass, 263.9005.99), Machine Learning in Search Everywhere (com.intellij.searcheverywhere.ml, 263.9005.99), Backup and Sync (com.intellij.settingsSync, 263.9005.99), Shell Script (com.jetbrains.sh, 263.9005.99), Feedback (com.intellij.srmi.ijs, 263.9005.99), Station (com.jetbrains.station, 263.9005.99), Styled Components & Styled JSX (com.deadlock.scsyntax, 263.9005.99), Stylelint (com.intellij.stylelint, 263.9005.99), OpenAPI Specifications (com.intellij.swagger, 263.9005.99), Tailwind CSS (com.intellij.tailwindcss, 263.9005.99), Terminal (org.jetbrains.plugins.terminal, 263.9005.99), TextMate Bundles (org.jetbrains.plugins.textmate, 263.9005.99), TSLint (tslint, 263.9005.99), Vagrant (org.jetbrains.plugins.vagrant, 263.9005.99), Git (Git4Idea, 263.9005.99), Modal Commit Interface (intellij.git.commit.modal, 263.9005.99), GitHub (org.jetbrains.plugins.github, 263.9005.99), GitLab (org.jetbrains.plugins.gitlab, 263.9005.99), Perforce P4 (Helix Core) (PerforceDirectPlugin, 263.9005.99), Vite (intellij.vitejs, 263.9005.99), Vue.js (org.jetbrains.plugins.vue, 263.9005.99), W3C Validators (W3Validators, 263.9005.99), Polymer & Web Components (com.intellij.plugins.webcomponents, 263.9005.99), FTP/SFTP/WebDAV Connectivity (com.jetbrains.plugins.webDeployment, 263.9005.99), Webpack (intellij.webpack, 263.9005.99), XML and HTML (com.intellij.xml, 263.9005.99), Refactor-X (Refactor-X, 263.9005.99), XPathView + XSLT (XPathView, 263.9005.99), YAML (org.jetbrains.plugins.yaml, 263.9005.99), Aspire (me.rafaelldi.aspire, 2.9.7), RiderPMC (com.jetbrains.rider.plugins.pmc, 1.0.24), Air (com.intellij.air, 263.9005.99-linux-x86_64), CMake (com.intellij.cmake, 263.9005.99-linux-x86_64), Web Browser (JCEF) (com.intellij.modules.jcef, 263.9005.99-linux-x86_64), JetBrains OS Integration (com.intellij.platform.daemon, 263.9005.99-linux-x86_64)
+2026-12-21 11:47:41,957 [   2992]   INFO - #c.i.p.i.b.AppStarter - Loaded custom plugins: RDLC Visual Designer (dev.rdlc.visual-designer, 0.1.0)
+2026-12-21 11:47:42,346 [   3381]   WARN - #c.i.p.instanceContainer - InstanceNotOverridableException: Incorrect override for com.intellij.platform.ide.customization.ExternalProductResourceUrls: com.jetbrains.rider.plugins.appender.feedback.general.evaluation.RiderExternalResourceUrls overrides com.jetbrains.rider.customization.RiderExternalResourceUrlsBase even though the existing implementation is not overridable (not declared as 'open=true')
+2026-12-21 11:47:42,457 [   3492]   INFO - #c.i.o.u.LowMemoryWatcherManager - Use ExponentiallySmoothingTracker(90000 ms)
+2026-12-21 11:47:42,489 [   3524]   INFO - #c.i.o.u.LowMemoryWatcherManager - Subscribing to MemoryPool[G1 Old Gen]{max: 2147483648, threshold: 2040109440 (0.95 * max)}
+2026-12-21 11:47:42,492 [   3527]   INFO - #c.i.o.u.LowMemoryWatcherManager - Schedule GC-time updating: each 15000ms
+2026-12-21 11:47:42,902 [   3937]   INFO - #c.i.u.i.PageCacheUtils - File page caching params:
+	DEFAULT_PAGE_SIZE: 10485760
+	Direct memory to use, max: 2126512128
+	FilePageCache: 629145600 bytes
+	DirectByteBuffers pool: 104857600 bytes
+2026-12-21 11:47:43,684 [   4719]   INFO - STDOUT - Installation home directory: file:////snap/rider/852
+2026-12-21 11:47:43,684 [   4719]   INFO - STDOUT - System directory: file:////home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/system
+2026-12-21 11:47:43,688 [   4723]   INFO - STDOUT - Config directory: file:////home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/config
+2026-12-21 11:47:43,692 [   4727]   INFO - STDOUT - Log directory: file:////home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/log
+2026-12-21 11:47:43,981 [   5016]   INFO - #c.j.r.p.ProtocolManagerInitializer - Initialize protocol manager...
+2026-12-21 11:47:43,987 [   5022]   WARN - #c.j.r.p.ProtocolManager - EarlyBackendStarter is null 
+2026-12-21 11:47:44,001 [   5036]   INFO - #c.j.r.p.ProtocolManager - Create protocol...
+2026-12-21 11:47:44,294 [   5329]   INFO - STDOUT - Debug | ByteBufferAsyncProcessor  | 34:DefaultDispatcher-worker-5 @com.intellij.openapi.rd.util.RdCoroutineHost$ScopeHolder#235 | PAUSE ('Socket not connected') :: {id = FrontendToBackend/Sender, state = 'Initialized'} 
+2026-12-21 11:47:44,344 [   5379]   INFO - STDOUT - Debug | Server                    | 45:FrontendToBackend | FrontendToBackend: listening /127.0.0.1:39407 
+2026-12-21 11:47:44,675 [   5710]   INFO - #c.j.r.p.ProtocolManager - Run ReSharper process...
+2026-12-21 11:47:44,902 [   5937]   INFO - c.i.o.u.r.overrides - Plugin com.intellij (intellij.rider.rdclient.dotnet.xml) overrides the registry key rdclient.markup.revalidation.enabled declared by plugin com.intellij (intellij.rd.client.xml).
+2026-12-21 11:47:44,902 [   5937]   INFO - c.i.o.u.r.overrides - Plugin com.intellij (intellij.rider.rdclient.dotnet.xml) overrides the registry key code.vision.performance.watcher.enabled declared by plugin com.intellij (intellij.platform.ide.core.impl.xml).
+2026-12-21 11:47:44,902 [   5937]   INFO - c.i.o.u.r.overrides - Plugin com.intellij (intellij.rider.rdclient.dotnet.xml) overrides the registry key rd.client.patch.engine.enable.unique.document.id declared by plugin com.intellij (intellij.rd.client.xml).
+2026-12-21 11:47:44,902 [   5937]   INFO - c.i.o.u.r.overrides - Plugin com.intellij (intellij.rider.rdclient.dotnet.xml) overrides the registry key rdclient.patch.engine.new.async.request.executor.enabled declared by plugin com.intellij (intellij.rd.client.xml).
+2026-12-21 11:47:44,902 [   5937]   INFO - c.i.o.u.r.overrides - Plugin com.intellij (intellij.rider.rdclient.dotnet.xml) overrides the registry key search.everywhere.coroutine.based.goto declared by plugin com.intellij (intellij.platform.searchEverywhere.xml).
+2026-12-21 11:47:44,914 [   5949]   INFO - c.i.o.u.r.overrides - Plugin com.intellij (intellij.rider.xml) overrides the registry key ide.new.project.model.index.case.sensitivity declared by plugin com.intellij (intellij.platform.workspace.jps.xml).
+2026-12-21 11:47:44,915 [   5950]   INFO - c.i.o.u.r.overrides - Plugin com.intellij (intellij.rider.xml) overrides the registry key vfs.windows.use.buffered.directory.stream declared by plugin com.intellij (intellij.platform.ide.core.impl.xml).
+2026-12-21 11:47:44,915 [   5950]   INFO - c.i.o.u.r.overrides - Plugin com.intellij (intellij.rider.xml) overrides the registry key lookup.non.indexable.content.in.project.scope declared by plugin com.intellij (intellij.platform.ide.core.impl.xml).
+2026-12-21 11:47:44,920 [   5955]   INFO - c.i.o.u.r.overrides - Plugin com.intellij (intellij.rider.xml) overrides the registry key rdct.new.async.actions.fastUpdate declared by plugin com.intellij (intellij.rd.platform.xml).
+2026-12-21 11:47:44,921 [   5956]   INFO - #c.j.r.e.l.RiderLocalEnvironment - %RESHARPER_HOST_BIN% is not set
+2026-12-21 11:47:44,921 [   5956]   INFO - #c.j.r.e.l.RiderLocalEnvironment - linux-x64/dotnet/dotnet found at /snap/rider/852/lib/ReSharperHost/linux-x64/dotnet/dotnet (bundled to IDEA)
+2026-12-21 11:47:44,921 [   5956]   INFO - #c.j.r.e.l.LocalNetCoreRuntime - Loading bundled runtime from path "/snap/rider/852/lib/ReSharperHost/linux-x64/dotnet/dotnet".
+2026-12-21 11:47:44,921 [   5956]   INFO - c.i.o.u.r.overrides - Plugin com.jetbrains.rider-cpp overrides the registry key cidr.debugger.lldb.child.process.debugging.enabled declared by plugin com.intellij.cidr.debugger (intellij.cidr.debugger.core.xml).
+2026-12-21 11:47:44,921 [   5956]   INFO - c.i.o.u.r.overrides - Plugin com.jetbrains.rider-cpp overrides the registry key cidr.debugger.bundled.launchInferiorsWithHandlesInheriting declared by plugin com.intellij.cidr.debugger (intellij.cidr.debugger.core.xml).
+2026-12-21 11:47:44,932 [   5967]   INFO - c.i.o.u.r.overrides - Plugin com.jetbrains.rider-cpp overrides the registry key cidr.debugger.enableDebugProfiles declared by plugin com.intellij.cidr.debugger (intellij.cidr.debugger.profiles.backend.xml).
+2026-12-21 11:47:44,955 [   5990]   INFO - #c.j.r.e.l.RiderLocalEnvironment - %RESHARPER_HOST_BIN% is not set
+2026-12-21 11:47:44,955 [   5990]   INFO - #c.j.r.e.l.RiderLocalEnvironment - Rider.Backend.Crossgen.Version.txt found at /snap/rider/852/lib/ReSharperHost/Rider.Backend.Crossgen.Version.txt (bundled to IDEA)
+2026-12-21 11:47:44,958 [   5993]   INFO - #c.i.a.o.PathMacrosImpl - Loaded path macros: {BUNDLED_DOTNET_LOCATION=/snap/rider/852/lib/ReSharperHost/linux-x64/dotnet/dotnet, JB_DRIVER_LOCATION=/snap/rider/852/tools/JbMsDriver}
+2026-12-21 11:47:44,984 [   6019]   INFO - #c.j.r.e.l.CrossgenRunUtil - tryGetNiFile took 54ms
+2026-12-21 11:47:44,991 [   6026]   INFO - #c.j.r.e.l.RiderLocalEnvironment - %RESHARPER_HOST_BIN% is not set
+2026-12-21 11:47:44,991 [   6026]   INFO - #c.j.r.e.l.RiderLocalEnvironment - linux-x64/Rider.Backend found at /snap/rider/852/lib/ReSharperHost/linux-x64/Rider.Backend (bundled to IDEA)
+2026-12-21 11:47:44,991 [   6026]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with expanded DLLs for the main backend dir: /snap/rider/852/lib/ReSharperHost.
+2026-12-21 11:47:45,010 [   6045]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij ("/snap/rider/852/lib")
+2026-12-21 11:47:45,010 [   6045]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij (/snap/rider/852/lib)
+2026-12-21 11:47:45,015 [   6050]   INFO - #c.j.r.p.ReSharperProcess - * adding project templates directory: /snap/rider/852/lib/projectTemplates
+2026-12-21 11:47:45,087 [   6122]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: AngularJS ("/snap/rider/852/plugins/angular-plugin")
+2026-12-21 11:47:45,087 [   6122]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: AngularJS (/snap/rider/852/plugins/angular-plugin)
+2026-12-21 11:47:45,090 [   6125]   INFO - #c.i.u.s.JBUIScale - System scale factor: 1.0 (IDE-managed HiDPI)
+2026-12-21 11:47:45,104 [   6139]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.azureDevops ("/snap/rider/852/plugins/azureDevops")
+2026-12-21 11:47:45,106 [   6141]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.azureDevops (/snap/rider/852/plugins/azureDevops)
+2026-12-21 11:47:45,106 [   6141]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.browserControl ("/snap/rider/852/plugins/browserControl")
+2026-12-21 11:47:45,106 [   6141]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.browserControl (/snap/rider/852/plugins/browserControl)
+2026-12-21 11:47:45,107 [   6142]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.builtInBrowser ("/snap/rider/852/plugins/builtInBrowser")
+2026-12-21 11:47:45,107 [   6142]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.builtInBrowser (/snap/rider/852/plugins/builtInBrowser)
+2026-12-21 11:47:45,107 [   6142]   INFO - #c.i.u.s.JBUIScale - Computed user scale factor: 1.0 (IDE-managed HiDPI)
+2026-12-21 11:47:45,107 [   6142]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.platform.charts ("/snap/rider/852/plugins/charts-plugin")
+2026-12-21 11:47:45,118 [   6153]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.platform.charts (/snap/rider/852/plugins/charts-plugin)
+2026-12-21 11:47:45,118 [   6153]   INFO - #c.i.o.v.n.i.VfsData - Use SoftReference in VFS cache: true
+2026-12-21 11:47:45,120 [   6155]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.chromeConnect ("/snap/rider/852/plugins/chromeConnect")
+2026-12-21 11:47:45,121 [   6156]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.chromeConnect (/snap/rider/852/plugins/chromeConnect)
+2026-12-21 11:47:45,121 [   6156]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.cidr.debugger ("/snap/rider/852/plugins/cidr-debugger-plugin")
+2026-12-21 11:47:45,122 [   6157]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.cidr.debugger (/snap/rider/852/plugins/cidr-debugger-plugin)
+2026-12-21 11:47:45,123 [   6158]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.cidr.parallelStacks ("/snap/rider/852/plugins/cidr-parallelStacks")
+2026-12-21 11:47:45,123 [   6158]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.cidr.parallelStacks (/snap/rider/852/plugins/cidr-parallelStacks)
+2026-12-21 11:47:45,123 [   6158]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.docker.gateway ("/snap/rider/852/plugins/clouds-docker-gateway")
+2026-12-21 11:47:45,123 [   6158]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.docker.gateway (/snap/rider/852/plugins/clouds-docker-gateway)
+2026-12-21 11:47:45,125 [   6160]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: Docker ("/snap/rider/852/plugins/clouds-docker-impl")
+2026-12-21 11:47:45,125 [   6160]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: Docker (/snap/rider/852/plugins/clouds-docker-impl)
+2026-12-21 11:47:45,125 [   6160]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.kubernetes ("/snap/rider/852/plugins/clouds-kubernetes")
+2026-12-21 11:47:45,125 [   6160]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.kubernetes (/snap/rider/852/plugins/clouds-kubernetes)
+2026-12-21 11:47:45,125 [   6160]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.css ("/snap/rider/852/plugins/css-plugin")
+2026-12-21 11:47:45,126 [   6161]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.css (/snap/rider/852/plugins/css-plugin)
+2026-12-21 11:47:45,126 [   6161]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.database ("/snap/rider/852/plugins/DatabaseTools")
+2026-12-21 11:47:45,126 [   6161]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.database (/snap/rider/852/plugins/DatabaseTools)
+2026-12-21 11:47:45,126 [   6161]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.debugger.streams ("/snap/rider/852/plugins/debugger-streams-plugin")
+2026-12-21 11:47:45,126 [   6161]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.debugger.streams (/snap/rider/852/plugins/debugger-streams-plugin)
+2026-12-21 11:47:45,126 [   6161]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: intellij.debuggerMcp ("/snap/rider/852/plugins/debuggerMcp")
+2026-12-21 11:47:45,127 [   6162]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: intellij.debuggerMcp (/snap/rider/852/plugins/debuggerMcp)
+2026-12-21 11:47:45,127 [   6162]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.dev ("/snap/rider/852/plugins/dev")
+2026-12-21 11:47:45,127 [   6162]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.dev (/snap/rider/852/plugins/dev)
+2026-12-21 11:47:45,127 [   6162]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.diagram ("/snap/rider/852/plugins/uml")
+2026-12-21 11:47:45,127 [   6162]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.diagram (/snap/rider/852/plugins/uml)
+2026-12-21 11:47:45,135 [   6170]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.editorconfig.editorconfigjetbrains ("/snap/rider/852/plugins/editorconfig-plugin")
+2026-12-21 11:47:45,135 [   6170]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.editorconfig.editorconfigjetbrains (/snap/rider/852/plugins/editorconfig-plugin)
+2026-12-21 11:47:45,136 [   6171]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: intellij.execution.multilaunch ("/snap/rider/852/plugins/execution-multilaunch-plugin")
+2026-12-21 11:47:45,136 [   6171]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: intellij.execution.multilaunch (/snap/rider/852/plugins/execution-multilaunch-plugin)
+2026-12-21 11:47:45,136 [   6171]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.plugins.watcher ("/snap/rider/852/plugins/fileWatcher")
+2026-12-21 11:47:45,136 [   6171]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.plugins.watcher (/snap/rider/852/plugins/fileWatcher)
+2026-12-21 11:47:45,136 [   6171]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.completion.full.line ("/snap/rider/852/plugins/fullLine")
+2026-12-21 11:47:45,147 [   6182]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.completion.full.line (/snap/rider/852/plugins/fullLine)
+2026-12-21 11:47:45,164 [   6199]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.gateway ("/snap/rider/852/plugins/gateway-plugin")
+2026-12-21 11:47:45,164 [   6199]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.gateway (/snap/rider/852/plugins/gateway-plugin)
+2026-12-21 11:47:45,164 [   6199]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: tanvd.grazi ("/snap/rider/852/plugins/grazie")
+2026-12-21 11:47:45,166 [   6201]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: tanvd.grazi (/snap/rider/852/plugins/grazie)
+2026-12-21 11:47:45,167 [   6202]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.grid ("/snap/rider/852/plugins/grid-plugin")
+2026-12-21 11:47:45,167 [   6202]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.grid (/snap/rider/852/plugins/grid-plugin)
+2026-12-21 11:47:45,167 [   6202]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.groovy.scripting ("/snap/rider/852/plugins/groovy-scripting")
+2026-12-21 11:47:45,167 [   6202]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.groovy.scripting (/snap/rider/852/plugins/groovy-scripting)
+2026-12-21 11:47:45,167 [   6202]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.dmarcotte.handlebars ("/snap/rider/852/plugins/handlebars")
+2026-12-21 11:47:45,172 [   6207]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.dmarcotte.handlebars (/snap/rider/852/plugins/handlebars)
+2026-12-21 11:47:45,172 [   6207]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: HtmlTools ("/snap/rider/852/plugins/html-tools")
+2026-12-21 11:47:45,172 [   6207]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: HtmlTools (/snap/rider/852/plugins/html-tools)
+2026-12-21 11:47:45,172 [   6207]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.ide.policies ("/snap/rider/852/plugins/ide-policies-plugin")
+2026-12-21 11:47:45,172 [   6207]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.ide.policies (/snap/rider/852/plugins/ide-policies-plugin)
+2026-12-21 11:47:45,188 [   6223]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.plugins.ini4idea ("/snap/rider/852/plugins/ini")
+2026-12-21 11:47:45,188 [   6223]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.plugins.ini4idea (/snap/rider/852/plugins/ini)
+2026-12-21 11:47:45,188 [   6223]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.plugins.jade ("/snap/rider/852/plugins/jade")
+2026-12-21 11:47:45,188 [   6223]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.plugins.jade (/snap/rider/852/plugins/jade)
+2026-12-21 11:47:45,188 [   6223]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: intellij.java.aetherDependencyResolver.plugin ("/snap/rider/852/plugins/java-aetherDependencyResolver-plugin")
+2026-12-21 11:47:45,189 [   6224]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: intellij.java.aetherDependencyResolver.plugin (/snap/rider/852/plugins/java-aetherDependencyResolver-plugin)
+2026-12-21 11:47:45,189 [   6224]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: JavaScriptDebugger ("/snap/rider/852/plugins/javascript-debugger")
+2026-12-21 11:47:45,189 [   6224]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: JavaScriptDebugger (/snap/rider/852/plugins/javascript-debugger)
+2026-12-21 11:47:45,189 [   6224]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: intellij.javascript.eslint ("/snap/rider/852/plugins/javascript-eslint")
+2026-12-21 11:47:45,189 [   6224]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: intellij.javascript.eslint (/snap/rider/852/plugins/javascript-eslint)
+2026-12-21 11:47:45,189 [   6224]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: JSIntentionPowerPack ("/snap/rider/852/plugins/javascript-intentions")
+2026-12-21 11:47:45,189 [   6224]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: JSIntentionPowerPack (/snap/rider/852/plugins/javascript-intentions)
+2026-12-21 11:47:45,189 [   6224]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: jshint ("/snap/rider/852/plugins/javascript-jshint")
+2026-12-21 11:47:45,190 [   6225]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: jshint (/snap/rider/852/plugins/javascript-jshint)
+2026-12-21 11:47:45,190 [   6225]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: JavaScript ("/snap/rider/852/plugins/javascript-plugin")
+2026-12-21 11:47:45,190 [   6225]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: JavaScript (/snap/rider/852/plugins/javascript-plugin)
+2026-12-21 11:47:45,190 [   6225]   INFO - #c.j.r.p.ReSharperProcess - * adding project templates directory: /snap/rider/852/plugins/javascript-plugin/projectTemplates
+2026-12-21 11:47:45,211 [   6246]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.modules.jna ("/snap/rider/852/plugins/jna-plugin")
+2026-12-21 11:47:45,211 [   6246]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.modules.jna (/snap/rider/852/plugins/jna-plugin)
+2026-12-21 11:47:45,211 [   6246]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.modules.json ("/snap/rider/852/plugins/json")
+2026-12-21 11:47:45,211 [   6246]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.modules.json (/snap/rider/852/plugins/json)
+2026-12-21 11:47:45,212 [   6247]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.jsonpath ("/snap/rider/852/plugins/jsonpath")
+2026-12-21 11:47:45,212 [   6247]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.jsonpath (/snap/rider/852/plugins/jsonpath)
+2026-12-21 11:47:45,212 [   6247]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: Karma ("/snap/rider/852/plugins/karma")
+2026-12-21 11:47:45,212 [   6247]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: Karma (/snap/rider/852/plugins/karma)
+2026-12-21 11:47:45,212 [   6247]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.plugins.resharperkeymap ("/snap/rider/852/plugins/keymap-resharper")
+2026-12-21 11:47:45,212 [   6247]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.plugins.resharperkeymap (/snap/rider/852/plugins/keymap-resharper)
+2026-12-21 11:47:45,223 [   6258]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.plugins.visualassistkeymap ("/snap/rider/852/plugins/keymap-visualAssist")
+2026-12-21 11:47:45,223 [   6258]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.plugins.visualassistkeymap (/snap/rider/852/plugins/keymap-visualAssist)
+2026-12-21 11:47:45,228 [   6263]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.plugins.visualstudiokeymap ("/snap/rider/852/plugins/keymap-visualStudio")
+2026-12-21 11:47:45,229 [   6264]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.plugins.visualstudiokeymap (/snap/rider/852/plugins/keymap-visualStudio)
+2026-12-21 11:47:45,229 [   6264]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.plugins.visualstudio2022keymap ("/snap/rider/852/plugins/keymap-visualStudio2022")
+2026-12-21 11:47:45,229 [   6264]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.plugins.visualstudio2022keymap (/snap/rider/852/plugins/keymap-visualStudio2022)
+2026-12-21 11:47:45,229 [   6264]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.plugins.vscodekeymap ("/snap/rider/852/plugins/keymap-vscode")
+2026-12-21 11:47:45,229 [   6264]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.plugins.vscodekeymap (/snap/rider/852/plugins/keymap-vscode)
+2026-12-21 11:47:45,229 [   6264]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.less ("/snap/rider/852/plugins/less")
+2026-12-21 11:47:45,229 [   6264]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.less (/snap/rider/852/plugins/less)
+2026-12-21 11:47:45,230 [   6265]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.ja ("/snap/rider/852/plugins/localization-ja")
+2026-12-21 11:47:45,230 [   6265]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.ja (/snap/rider/852/plugins/localization-ja)
+2026-12-21 11:47:45,230 [   6265]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/localization-ja/dotnet.
+2026-12-21 11:47:45,230 [   6265]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.ko ("/snap/rider/852/plugins/localization-ko")
+2026-12-21 11:47:45,230 [   6265]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.ko (/snap/rider/852/plugins/localization-ko)
+2026-12-21 11:47:45,230 [   6265]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/localization-ko/dotnet.
+2026-12-21 11:47:45,236 [   6271]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.zh ("/snap/rider/852/plugins/localization-zh")
+2026-12-21 11:47:45,236 [   6271]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.zh (/snap/rider/852/plugins/localization-zh)
+2026-12-21 11:47:45,237 [   6272]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/localization-zh/dotnet.
+2026-12-21 11:47:45,237 [   6272]   INFO - #c.i.p.k.b.BackendKernelServiceKt - Backend started Kernel
+2026-12-21 11:47:45,249 [   6284]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.intellij.plugins.markdown ("/snap/rider/852/plugins/markdown")
+2026-12-21 11:47:45,249 [   6284]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.intellij.plugins.markdown (/snap/rider/852/plugins/markdown)
+2026-12-21 11:47:45,264 [   6299]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.mcpServer ("/snap/rider/852/plugins/mcpserver-plugin")
+2026-12-21 11:47:45,264 [   6299]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.mcpServer (/snap/rider/852/plugins/mcpserver-plugin)
+2026-12-21 11:47:45,264 [   6299]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.mermaid ("/snap/rider/852/plugins/mermaid")
+2026-12-21 11:47:45,279 [   6314]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.mermaid (/snap/rider/852/plugins/mermaid)
+2026-12-21 11:47:45,279 [   6314]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.microservices.ui ("/snap/rider/852/plugins/microservices-plugin")
+2026-12-21 11:47:45,279 [   6314]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.microservices.ui (/snap/rider/852/plugins/microservices-plugin)
+2026-12-21 11:47:45,279 [   6314]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: intellij.nextjs ("/snap/rider/852/plugins/nextjs")
+2026-12-21 11:47:45,279 [   6314]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: intellij.nextjs (/snap/rider/852/plugins/nextjs)
+2026-12-21 11:47:45,279 [   6314]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: NodeJS ("/snap/rider/852/plugins/nodeJS")
+2026-12-21 11:47:45,282 [   6317]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: NodeJS (/snap/rider/852/plugins/nodeJS)
+2026-12-21 11:47:45,282 [   6317]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.node-remote-interpreter ("/snap/rider/852/plugins/nodeJS-remoteInterpreter")
+2026-12-21 11:47:45,283 [   6318]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.node-remote-interpreter (/snap/rider/852/plugins/nodeJS-remoteInterpreter)
+2026-12-21 11:47:45,283 [   6318]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.performancePlugin ("/snap/rider/852/plugins/performanceTesting")
+2026-12-21 11:47:45,283 [   6318]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.performancePlugin (/snap/rider/852/plugins/performanceTesting)
+2026-12-21 11:47:45,283 [   6318]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.bookmarks ("/snap/rider/852/plugins/platform-bookmarks-plugin")
+2026-12-21 11:47:45,283 [   6318]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.bookmarks (/snap/rider/852/plugins/platform-bookmarks-plugin)
+2026-12-21 11:47:45,283 [   6318]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.modules.compose ("/snap/rider/852/plugins/platform-compose-plugin")
+2026-12-21 11:47:45,316 [   6351]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.modules.compose (/snap/rider/852/plugins/platform-compose-plugin)
+2026-12-21 11:47:45,316 [   6351]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.platform.serviceView ("/snap/rider/852/plugins/platform-execution-serviceView-plugin")
+2026-12-21 11:47:45,316 [   6351]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.platform.serviceView (/snap/rider/852/plugins/platform-execution-serviceView-plugin)
+2026-12-21 11:47:45,316 [   6351]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.platform.images ("/snap/rider/852/plugins/platform-images")
+2026-12-21 11:47:45,316 [   6351]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.platform.images (/snap/rider/852/plugins/platform-images)
+2026-12-21 11:47:45,316 [   6351]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.navbar ("/snap/rider/852/plugins/platform-navbar-plugin")
+2026-12-21 11:47:45,317 [   6352]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.navbar (/snap/rider/852/plugins/platform-navbar-plugin)
+2026-12-21 11:47:45,317 [   6352]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.problemsView ("/snap/rider/852/plugins/platform-problemView-plugin")
+2026-12-21 11:47:45,317 [   6352]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.problemsView (/snap/rider/852/plugins/platform-problemView-plugin)
+2026-12-21 11:47:45,317 [   6352]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.recentFiles ("/snap/rider/852/plugins/platform-recentFiles-plugin")
+2026-12-21 11:47:45,317 [   6352]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.recentFiles (/snap/rider/852/plugins/platform-recentFiles-plugin)
+2026-12-21 11:47:45,317 [   6352]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.platform.ssh ("/snap/rider/852/plugins/platform-ssh-plugin")
+2026-12-21 11:47:45,317 [   6352]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.platform.ssh (/snap/rider/852/plugins/platform-ssh-plugin)
+2026-12-21 11:47:45,318 [   6353]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.structuralSearch ("/snap/rider/852/plugins/platform-structuralSearch-plugin")
+2026-12-21 11:47:45,318 [   6353]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.structuralSearch (/snap/rider/852/plugins/platform-structuralSearch-plugin)
+2026-12-21 11:47:45,318 [   6353]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.structureView ("/snap/rider/852/plugins/platform-structureView-plugin")
+2026-12-21 11:47:45,318 [   6353]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.structureView (/snap/rider/852/plugins/platform-structureView-plugin)
+2026-12-21 11:47:45,318 [   6353]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.platform.tasks ("/snap/rider/852/plugins/platform-tasks-plugin")
+2026-12-21 11:47:45,318 [   6353]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.platform.tasks (/snap/rider/852/plugins/platform-tasks-plugin)
+2026-12-21 11:47:45,318 [   6353]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.platform.testRunner ("/snap/rider/852/plugins/platform-testRunner-plugin")
+2026-12-21 11:47:45,318 [   6353]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.platform.testRunner (/snap/rider/852/plugins/platform-testRunner-plugin)
+2026-12-21 11:47:45,319 [   6354]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.todo ("/snap/rider/852/plugins/platform-todo-plugin")
+2026-12-21 11:47:45,319 [   6354]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.todo (/snap/rider/852/plugins/platform-todo-plugin)
+2026-12-21 11:47:45,319 [   6354]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.platform.vcs ("/snap/rider/852/plugins/platform-vcs-plugin")
+2026-12-21 11:47:45,319 [   6354]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.platform.vcs (/snap/rider/852/plugins/platform-vcs-plugin)
+2026-12-21 11:47:45,326 [   6361]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.intellij.plugins.postcss ("/snap/rider/852/plugins/postcss-plugin")
+2026-12-21 11:47:45,326 [   6361]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.intellij.plugins.postcss (/snap/rider/852/plugins/postcss-plugin)
+2026-12-21 11:47:45,327 [   6362]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: intellij.prettierJS ("/snap/rider/852/plugins/prettierJS")
+2026-12-21 11:47:45,327 [   6362]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: intellij.prettierJS (/snap/rider/852/plugins/prettierJS)
+2026-12-21 11:47:45,327 [   6362]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.modules.asyncProfiler ("/snap/rider/852/plugins/profiler-asyncOne-plugin")
+2026-12-21 11:47:45,327 [   6362]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.modules.asyncProfiler (/snap/rider/852/plugins/profiler-asyncOne-plugin)
+2026-12-21 11:47:45,327 [   6362]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.properties ("/snap/rider/852/plugins/properties")
+2026-12-21 11:47:45,327 [   6362]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.properties (/snap/rider/852/plugins/properties)
+2026-12-21 11:47:45,342 [   6377]   INFO - #c.i.l.LocalizationStateServiceImpl - [i18n] Localization property from registry is null
+2026-12-21 11:47:45,343 [   6378]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: idea.plugin.protoeditor ("/snap/rider/852/plugins/protoeditor")
+2026-12-21 11:47:45,345 [   6380]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: idea.plugin.protoeditor (/snap/rider/852/plugins/protoeditor)
+2026-12-21 11:47:45,346 [   6381]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.modules.pty4j ("/snap/rider/852/plugins/pty4j-plugin")
+2026-12-21 11:47:45,346 [   6381]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.modules.pty4j (/snap/rider/852/plugins/pty4j-plugin)
+2026-12-21 11:47:45,346 [   6381]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.intellij.qodana ("/snap/rider/852/plugins/qodana")
+2026-12-21 11:47:45,346 [   6381]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.intellij.qodana (/snap/rider/852/plugins/qodana)
+2026-12-21 11:47:45,346 [   6381]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.react ("/snap/rider/852/plugins/react-plugin")
+2026-12-21 11:47:45,346 [   6381]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.react (/snap/rider/852/plugins/react-plugin)
+2026-12-21 11:47:45,347 [   6382]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.remoteDevServer ("/snap/rider/852/plugins/remote-dev-server")
+2026-12-21 11:47:45,348 [   6383]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.remoteDevServer (/snap/rider/852/plugins/remote-dev-server)
+2026-12-21 11:47:45,348 [   6383]   INFO - #fleet.kernel.Transactor - Duration: 95.401698ms, change from: fleet.tracing.runtime.Span$Noop@3cb91e78
+2026-12-21 11:47:45,386 [   6421]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.remoteDevelopment ("/snap/rider/852/plugins/remdev-plugin")
+2026-12-21 11:47:45,391 [   6426]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.remoteDevelopment (/snap/rider/852/plugins/remdev-plugin)
+2026-12-21 11:47:45,391 [   6426]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.remote-run ("/snap/rider/852/plugins/remoteRun")
+2026-12-21 11:47:45,391 [   6426]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.remote-run (/snap/rider/852/plugins/remoteRun)
+2026-12-21 11:47:45,391 [   6426]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.restClient ("/snap/rider/852/plugins/restClient")
+2026-12-21 11:47:45,394 [   6429]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.restClient (/snap/rider/852/plugins/restClient)
+2026-12-21 11:47:45,394 [   6429]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.customization ("/snap/rider/852/plugins/rider-customization-plugin")
+2026-12-21 11:47:45,394 [   6429]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.customization (/snap/rider/852/plugins/rider-customization-plugin)
+2026-12-21 11:47:45,408 [   6443]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.frontend ("/snap/rider/852/plugins/rider-frontend")
+2026-12-21 11:47:45,408 [   6443]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.frontend (/snap/rider/852/plugins/rider-frontend)
+2026-12-21 11:47:45,412 [   6447]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: rider.intellij.plugin.appender ("/snap/rider/852/plugins/rider-plugins-appender")
+2026-12-21 11:47:45,414 [   6449]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: rider.intellij.plugin.appender (/snap/rider/852/plugins/rider-plugins-appender)
+2026-12-21 11:47:45,428 [   6463]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider-cpp ("/snap/rider/852/plugins/rider-cpp")
+2026-12-21 11:47:45,428 [   6463]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider-cpp (/snap/rider/852/plugins/rider-cpp)
+2026-12-21 11:47:45,429 [   6464]   INFO - #c.j.r.p.ReSharperProcess - * adding project templates directory: /snap/rider/852/plugins/rider-cpp/projectTemplates
+2026-12-21 11:47:45,429 [   6464]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.plugins.debuggerGrid ("/snap/rider/852/plugins/rider-plugins-debuggerGrid")
+2026-12-21 11:47:45,430 [   6465]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.plugins.debuggerGrid (/snap/rider/852/plugins/rider-plugins-debuggerGrid)
+2026-12-21 11:47:45,430 [   6465]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.plugins.debuggerLinq ("/snap/rider/852/plugins/debuggerLinq")
+2026-12-21 11:47:45,430 [   6465]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.plugins.debuggerLinq (/snap/rider/852/plugins/debuggerLinq)
+2026-12-21 11:47:45,430 [   6465]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with expanded DLLs for a set of full Rider.Backend plugins: /snap/rider/852/plugins/debuggerLinq/DotFiles.
+2026-12-21 11:47:45,438 [   6473]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.dotCommon ("/snap/rider/852/plugins/dotCommon")
+2026-12-21 11:47:45,438 [   6473]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.dotCommon (/snap/rider/852/plugins/dotCommon)
+2026-12-21 11:47:45,440 [   6475]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with expanded DLLs for a set of full Rider.Backend plugins: /snap/rider/852/plugins/dotCommon/DotFiles.
+2026-12-21 11:47:45,578 [   6613]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS uses names enumerator over mmapped file
+2026-12-21 11:47:45,582 [   6617]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.dotCover ("/snap/rider/852/plugins/dotCover")
+2026-12-21 11:47:45,582 [   6617]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.dotCover (/snap/rider/852/plugins/dotCover)
+2026-12-21 11:47:45,583 [   6618]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with expanded DLLs for a set of full Rider.Backend plugins: /snap/rider/852/plugins/dotCover/DotFiles.
+2026-12-21 11:47:45,583 [   6618]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.dotTrace.dotMemory ("/snap/rider/852/plugins/dotTrace.dotMemory")
+2026-12-21 11:47:45,583 [   6618]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.dotTrace.dotMemory (/snap/rider/852/plugins/dotTrace.dotMemory)
+2026-12-21 11:47:45,612 [   6647]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with expanded DLLs for a set of full Rider.Backend plugins: /snap/rider/852/plugins/dotTrace.dotMemory/DotFiles.
+2026-12-21 11:47:45,627 [   6662]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS uses streamlined attributes storage (over mmapped file)
+2026-12-21 11:47:45,627 [   6662]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.plugins.dotnetwatch ("/snap/rider/852/plugins/rider-plugins-dotnetwatch")
+2026-12-21 11:47:45,628 [   6663]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.plugins.dotnetwatch (/snap/rider/852/plugins/rider-plugins-dotnetwatch)
+2026-12-21 11:47:45,628 [   6663]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.dpa ("/snap/rider/852/plugins/dpa")
+2026-12-21 11:47:45,628 [   6663]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.dpa (/snap/rider/852/plugins/dpa)
+2026-12-21 11:47:45,628 [   6663]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with expanded DLLs for a set of full Rider.Backend plugins: /snap/rider/852/plugins/dpa/DotFiles.
+2026-12-21 11:47:45,628 [   6663]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: me.seclerp.rider.plugins.efcore ("/snap/rider/852/plugins/rider-efcore")
+2026-12-21 11:47:45,628 [   6663]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: me.seclerp.rider.plugins.efcore (/snap/rider/852/plugins/rider-efcore)
+2026-12-21 11:47:45,628 [   6663]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/rider-efcore/dotnet.
+2026-12-21 11:47:45,634 [   6669]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.fortea ("/snap/rider/852/plugins/rider-plugins-for-tea")
+2026-12-21 11:47:45,634 [   6669]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.fortea (/snap/rider/852/plugins/rider-plugins-for-tea)
+2026-12-21 11:47:45,635 [   6670]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/rider-plugins-for-tea/dotnet.
+2026-12-21 11:47:45,635 [   6670]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.fsharp ("/snap/rider/852/plugins/rider-plugins-fsharp")
+2026-12-21 11:47:45,635 [   6670]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.fsharp (/snap/rider/852/plugins/rider-plugins-fsharp)
+2026-12-21 11:47:45,635 [   6670]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with DLLs for a debugger plugin: /snap/rider/852/plugins/rider-plugins-fsharp/dotnetDebuggerWorker.
+2026-12-21 11:47:45,635 [   6670]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with expanded DLLs for a set of full Rider.Backend plugins: /snap/rider/852/plugins/rider-plugins-fsharp/DotFiles.
+2026-12-21 11:47:45,636 [   6671]   INFO - #c.j.r.p.ReSharperProcess - * adding project templates directory: /snap/rider/852/plugins/rider-plugins-fsharp/projectTemplates
+2026-12-21 11:47:45,636 [   6671]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS uses content storage over memory-mapped file, with compression algo: LZ4[ > 8000b ]
+2026-12-21 11:47:45,638 [   6673]   INFO - c.i.p.i.IdeFingerprint - Calculated dependencies fingerprint in 3015 ms (hash=829ytxc6e2ab, buildTime=1797489840, appVersion=RD-263.9005.99)
+2026-12-21 11:47:45,647 [   6682]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.rider.godot ("/snap/rider/852/plugins/rider-godot")
+2026-12-21 11:47:45,647 [   6682]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.rider.godot (/snap/rider/852/plugins/rider-godot)
+2026-12-21 11:47:45,648 [   6683]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/rider-godot/dotnet.
+2026-12-21 11:47:45,648 [   6683]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with DLLs for a debugger plugin: /snap/rider/852/plugins/rider-godot/dotnetDebuggerWorker.
+2026-12-21 11:47:45,648 [   6683]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.rider.godot.community ("/snap/rider/852/plugins/rider-plugins-godot-community")
+2026-12-21 11:47:45,648 [   6683]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.rider.godot.community (/snap/rider/852/plugins/rider-plugins-godot-community)
+2026-12-21 11:47:45,648 [   6683]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.rider.godot.gdscript ("/snap/rider/852/plugins/rider-gdscript")
+2026-12-21 11:47:45,648 [   6683]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.rider.godot.gdscript (/snap/rider/852/plugins/rider-gdscript)
+2026-12-21 11:47:45,656 [   6691]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.livePlusPlus ("/snap/rider/852/plugins/rider-plugins-livePlusPlus")
+2026-12-21 11:47:45,656 [   6691]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS uses OverMMappedFile(pageSize=67108864, acquireStorageOwnership=true) storage for main file records table
+2026-12-21 11:47:45,658 [   6693]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.livePlusPlus (/snap/rider/852/plugins/rider-plugins-livePlusPlus)
+2026-12-21 11:47:45,658 [   6693]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.plugins.noesis ("/snap/rider/852/plugins/rider-plugins-noesis")
+2026-12-21 11:47:45,658 [   6693]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.plugins.noesis (/snap/rider/852/plugins/rider-plugins-noesis)
+2026-12-21 11:47:45,672 [   6707]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.plugins.rider.privateFeedAuth ("/snap/rider/852/plugins/rider-plugins-privateFeedAuth")
+2026-12-21 11:47:45,673 [   6708]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.plugins.rider.privateFeedAuth (/snap/rider/852/plugins/rider-plugins-privateFeedAuth)
+2026-12-21 11:47:45,673 [   6708]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.publish.webDeploy ("/snap/rider/852/plugins/rider-plugins-publish-custom-server")
+2026-12-21 11:47:45,673 [   6708]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.publish.webDeploy (/snap/rider/852/plugins/rider-plugins-publish-custom-server)
+2026-12-21 11:47:45,677 [   6712]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.razor ("/snap/rider/852/plugins/rider-plugins-razor")
+2026-12-21 11:47:45,677 [   6712]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.razor (/snap/rider/852/plugins/rider-plugins-razor)
+2026-12-21 11:47:45,680 [   6715]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.renderdoc ("/snap/rider/852/plugins/rider-plugins-renderdoc")
+2026-12-21 11:47:45,684 [   6719]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.renderdoc (/snap/rider/852/plugins/rider-plugins-renderdoc)
+2026-12-21 11:47:45,684 [   6719]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/rider-plugins-renderdoc/dotnet.
+2026-12-21 11:47:45,688 [   6723]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.sqlproj ("/snap/rider/852/plugins/rider-sqlproj-plugin")
+2026-12-21 11:47:45,688 [   6723]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.sqlproj (/snap/rider/852/plugins/rider-sqlproj-plugin)
+2026-12-21 11:47:45,688 [   6723]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/rider-sqlproj-plugin/dotnet.
+2026-12-21 11:47:45,688 [   6723]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.resharper.unity ("/snap/rider/852/plugins/rider-unity")
+2026-12-21 11:47:45,689 [   6724]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.resharper.unity (/snap/rider/852/plugins/rider-unity)
+2026-12-21 11:47:45,696 [   6731]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/rider-unity/dotnet.
+2026-12-21 11:47:45,697 [   6732]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with DLLs for a debugger plugin: /snap/rider/852/plugins/rider-unity/dotnetDebuggerWorker.
+2026-12-21 11:47:45,697 [   6732]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with expanded DLLs for a set of full Rider.Backend plugins: /snap/rider/852/plugins/rider-unity/DotFiles.
+2026-12-21 11:47:45,697 [   6732]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.plugins.unity.debugger.textureVisualizer ("/snap/rider/852/plugins/rider-plugins-unity-debugger-textureVisualizer")
+2026-12-21 11:47:45,697 [   6732]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.plugins.unity.debugger.textureVisualizer (/snap/rider/852/plugins/rider-plugins-unity-debugger-textureVisualizer)
+2026-12-21 11:47:45,697 [   6732]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: unreal-link ("/snap/rider/852/plugins/UnrealLink")
+2026-12-21 11:47:45,697 [   6732]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: unreal-link (/snap/rider/852/plugins/UnrealLink)
+2026-12-21 11:47:45,712 [   6747]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/UnrealLink/dotnet.
+2026-12-21 11:47:45,713 [   6748]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.xaml.previewer ("/snap/rider/852/plugins/rider-plugins-xaml-preview")
+2026-12-21 11:47:45,713 [   6748]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.xaml.previewer (/snap/rider/852/plugins/rider-plugins-xaml-preview)
+2026-12-21 11:47:45,713 [   6748]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: Rider UI Theme Pack ("/snap/rider/852/plugins/rider-theme-pack")
+2026-12-21 11:47:45,713 [   6748]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: Rider UI Theme Pack (/snap/rider/852/plugins/rider-theme-pack)
+2026-12-21 11:47:45,713 [   6748]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.sass ("/snap/rider/852/plugins/sass-plugin")
+2026-12-21 11:47:45,716 [   6751]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.sass (/snap/rider/852/plugins/sass-plugin)
+2026-12-21 11:47:45,721 [   6756]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.searcheverywhere.ml ("/snap/rider/852/plugins/searchEverywhereMl")
+2026-12-21 11:47:45,722 [   6757]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.searcheverywhere.ml (/snap/rider/852/plugins/searchEverywhereMl)
+2026-12-21 11:47:45,722 [   6757]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.settingsSync ("/snap/rider/852/plugins/settingsSync")
+2026-12-21 11:47:45,722 [   6757]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.settingsSync (/snap/rider/852/plugins/settingsSync)
+2026-12-21 11:47:45,723 [   6758]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.sh ("/snap/rider/852/plugins/sh-plugin")
+2026-12-21 11:47:45,723 [   6758]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.sh (/snap/rider/852/plugins/sh-plugin)
+2026-12-21 11:47:45,723 [   6758]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.srmi.ijs ("/snap/rider/852/plugins/srmi-ijs")
+2026-12-21 11:47:45,723 [   6758]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.srmi.ijs (/snap/rider/852/plugins/srmi-ijs)
+2026-12-21 11:47:45,724 [   6759]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.station ("/snap/rider/852/plugins/station-plugin")
+2026-12-21 11:47:45,725 [   6760]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.station (/snap/rider/852/plugins/station-plugin)
+2026-12-21 11:47:45,726 [   6761]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.deadlock.scsyntax ("/snap/rider/852/plugins/styled-components")
+2026-12-21 11:47:45,728 [   6763]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.deadlock.scsyntax (/snap/rider/852/plugins/styled-components)
+2026-12-21 11:47:45,732 [   6767]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.stylelint ("/snap/rider/852/plugins/stylelint")
+2026-12-21 11:47:45,733 [   6768]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.stylelint (/snap/rider/852/plugins/stylelint)
+2026-12-21 11:47:45,736 [   6771]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.swagger ("/snap/rider/852/plugins/swagger")
+2026-12-21 11:47:45,736 [   6771]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.swagger (/snap/rider/852/plugins/swagger)
+2026-12-21 11:47:45,737 [   6772]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.tailwindcss ("/snap/rider/852/plugins/tailwindcss")
+2026-12-21 11:47:45,738 [   6773]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.tailwindcss (/snap/rider/852/plugins/tailwindcss)
+2026-12-21 11:47:45,753 [   6788]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.terminal ("/snap/rider/852/plugins/terminal")
+2026-12-21 11:47:45,753 [   6788]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.terminal (/snap/rider/852/plugins/terminal)
+2026-12-21 11:47:45,753 [   6788]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.textmate ("/snap/rider/852/plugins/textmate-plugin")
+2026-12-21 11:47:45,753 [   6788]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.textmate (/snap/rider/852/plugins/textmate-plugin)
+2026-12-21 11:47:45,753 [   6788]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: tslint ("/snap/rider/852/plugins/tslint")
+2026-12-21 11:47:45,754 [   6789]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: tslint (/snap/rider/852/plugins/tslint)
+2026-12-21 11:47:45,754 [   6789]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.vagrant ("/snap/rider/852/plugins/vagrant")
+2026-12-21 11:47:45,754 [   6789]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.vagrant (/snap/rider/852/plugins/vagrant)
+2026-12-21 11:47:45,754 [   6789]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: Git4Idea ("/snap/rider/852/plugins/vcs-git")
+2026-12-21 11:47:45,754 [   6789]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: Git4Idea (/snap/rider/852/plugins/vcs-git)
+2026-12-21 11:47:45,754 [   6789]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: intellij.git.commit.modal ("/snap/rider/852/plugins/vcs-git-commit-modal")
+2026-12-21 11:47:45,754 [   6789]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: intellij.git.commit.modal (/snap/rider/852/plugins/vcs-git-commit-modal)
+2026-12-21 11:47:45,766 [   6801]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.github ("/snap/rider/852/plugins/vcs-github")
+2026-12-21 11:47:45,767 [   6802]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.github (/snap/rider/852/plugins/vcs-github)
+2026-12-21 11:47:45,767 [   6802]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.gitlab ("/snap/rider/852/plugins/vcs-gitlab")
+2026-12-21 11:47:45,767 [   6802]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.gitlab (/snap/rider/852/plugins/vcs-gitlab)
+2026-12-21 11:47:45,767 [   6802]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: PerforceDirectPlugin ("/snap/rider/852/plugins/vcs-perforce")
+2026-12-21 11:47:45,767 [   6802]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: PerforceDirectPlugin (/snap/rider/852/plugins/vcs-perforce)
+2026-12-21 11:47:45,767 [   6802]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: intellij.vitejs ("/snap/rider/852/plugins/vitejs")
+2026-12-21 11:47:45,767 [   6802]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: intellij.vitejs (/snap/rider/852/plugins/vitejs)
+2026-12-21 11:47:45,767 [   6802]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.vue ("/snap/rider/852/plugins/vuejs-plugin")
+2026-12-21 11:47:45,768 [   6803]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.vue (/snap/rider/852/plugins/vuejs-plugin)
+2026-12-21 11:47:45,776 [   6811]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: W3Validators ("/snap/rider/852/plugins/w3validators")
+2026-12-21 11:47:45,776 [   6811]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: W3Validators (/snap/rider/852/plugins/w3validators)
+2026-12-21 11:47:45,776 [   6811]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.plugins.webcomponents ("/snap/rider/852/plugins/webComponents")
+2026-12-21 11:47:45,777 [   6812]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.plugins.webcomponents (/snap/rider/852/plugins/webComponents)
+2026-12-21 11:47:45,777 [   6812]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.plugins.webDeployment ("/snap/rider/852/plugins/webDeployment")
+2026-12-21 11:47:45,777 [   6812]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.plugins.webDeployment (/snap/rider/852/plugins/webDeployment)
+2026-12-21 11:47:45,777 [   6812]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: intellij.webpack ("/snap/rider/852/plugins/webpack")
+2026-12-21 11:47:45,777 [   6812]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: intellij.webpack (/snap/rider/852/plugins/webpack)
+2026-12-21 11:47:45,800 [   6835]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.xml ("/snap/rider/852/plugins/xml-plugin")
+2026-12-21 11:47:45,800 [   6835]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.xml (/snap/rider/852/plugins/xml-plugin)
+2026-12-21 11:47:45,800 [   6835]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: Refactor-X ("/snap/rider/852/plugins/xml-refactoring")
+2026-12-21 11:47:45,800 [   6835]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: Refactor-X (/snap/rider/852/plugins/xml-refactoring)
+2026-12-21 11:47:45,800 [   6835]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: XPathView ("/snap/rider/852/plugins/xpath")
+2026-12-21 11:47:45,800 [   6835]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: XPathView (/snap/rider/852/plugins/xpath)
+2026-12-21 11:47:45,801 [   6836]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: org.jetbrains.plugins.yaml ("/snap/rider/852/plugins/yaml")
+2026-12-21 11:47:45,801 [   6836]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: org.jetbrains.plugins.yaml (/snap/rider/852/plugins/yaml)
+2026-12-21 11:47:45,801 [   6836]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: me.rafaelldi.aspire ("/snap/rider/852/plugins/aspire-plugin")
+2026-12-21 11:47:45,801 [   6836]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: me.rafaelldi.aspire (/snap/rider/852/plugins/aspire-plugin)
+2026-12-21 11:47:45,801 [   6836]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/aspire-plugin/dotnet.
+2026-12-21 11:47:45,815 [   6850]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.jetbrains.rider.plugins.pmc ("/snap/rider/852/plugins/rider-pmc")
+2026-12-21 11:47:45,815 [   6850]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.jetbrains.rider.plugins.pmc (/snap/rider/852/plugins/rider-pmc)
+2026-12-21 11:47:45,815 [   6850]   INFO - #c.j.r.p.ReSharperProcess - * adding directory with ad-hoc DLLs for a simplified Rider.Backend plugin: /snap/rider/852/plugins/rider-pmc/dotnet.
+2026-12-21 11:47:45,821 [   6856]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.air ("/snap/rider/852/plugins/air-plugin")
+2026-12-21 11:47:45,821 [   6856]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.air (/snap/rider/852/plugins/air-plugin)
+2026-12-21 11:47:45,821 [   6856]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.cmake ("/snap/rider/852/plugins/cmake")
+2026-12-21 11:47:45,821 [   6856]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.cmake (/snap/rider/852/plugins/cmake)
+2026-12-21 11:47:45,894 [   6929]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.modules.jcef ("/snap/rider/852/plugins/jcef-plugin")
+2026-12-21 11:47:45,894 [   6929]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.modules.jcef (/snap/rider/852/plugins/jcef-plugin)
+2026-12-21 11:47:45,894 [   6929]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: com.intellij.platform.daemon ("/snap/rider/852/plugins/platform-daemon-plugin")
+2026-12-21 11:47:45,894 [   6929]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: com.intellij.platform.daemon (/snap/rider/852/plugins/platform-daemon-plugin)
+2026-12-21 11:47:45,900 [   6935]   INFO - #c.j.r.p.ReSharperProcess - Start analyzing IntelliJ Plugin: dev.rdlc.visual-designer ("/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/plugins/rdlc-visual-designer")
+2026-12-21 11:47:45,901 [   6936]   INFO - #c.j.r.p.ReSharperProcess - Idea Plugin: dev.rdlc.visual-designer (/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/plugins/rdlc-visual-designer)
+2026-12-21 11:47:45,907 [   6942]   INFO - #c.i.p.e.n.i.EelMultiRoutingFileSystemBackendInitializationService - Eel MultiRoutingFileSystem backend is initialized
+2026-12-21 11:47:46,014 [   7049]   INFO - #c.j.r.p.ReSharperProcessBase - Starting resharper settings import
+2026-12-21 11:47:46,043 [   7078]   INFO - #c.j.r.l.RiderBackendLauncher - Launching single-file Rider backend host: /snap/rider/852/lib/ReSharperHost/linux-x64/Rider.BackendHost, product binaries directory: /snap/rider/852/lib/ReSharperHost
+2026-12-21 11:47:46,130 [   7165]   INFO - #c.i.p.trialPromotion - IDE is not managed
+2026-12-21 11:47:46,195 [   7230]   INFO - #c.j.r.l.RiderBackendLauncher - SET DOTNET_GCHeapCount = 2
+2026-12-21 11:47:46,200 [   7235]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS: impl (expected) version=65, 0 file records, 0 content blobs
+2026-12-21 11:47:46,215 [   7250]   INFO - #c.i.i.p.ExpiredPluginsState - Marking plugins 'skipped': []
+2026-12-21 11:47:46,233 [   7268]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'debugger.attach.dialog.enabled' has changed to 'true' by SYSTEM
+2026-12-21 11:47:46,312 [   7347]   INFO - #c.i.o.v.n.p.FSRecordsImpl - VFS initialized: 896 ms, 0 failed attempts, 0 error(s) were recovered
+2026-12-21 11:47:46,329 [   7364]   INFO - #fleet.kernel.Transactor - Very long change!!! Duration: 612.825044ms, change from: fleet.tracing.runtime.Span$Noop@3cb91e78
+2026-12-21 11:47:46,346 [   7381]   INFO - #c.i.o.v.n.p.FSRecordsImpl - VFS scanned: file-by-name index was populated
+2026-12-21 11:47:46,429 [   7464]   INFO - #c.i.o.v.n.p.PersistentFSImpl - VFS.MAX_FILE_LENGTH_TO_CACHE: 1048576
+2026-12-21 11:47:46,431 [   7466]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'ide.tooltip.initialDelay' has changed to '0' by SYSTEM
+2026-12-21 11:47:46,438 [   7473]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'ide.tooltip.initialDelay.highlighter' has changed to '150' by SYSTEM
+2026-12-21 11:47:46,438 [   7473]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'ide.require.transaction.for.model.changes' has changed to 'false' by SYSTEM
+2026-12-21 11:47:46,439 [   7474]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'search.everywhere.pattern.checking' has changed to 'false' by SYSTEM
+2026-12-21 11:47:46,443 [   7478]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'actionSystem.fix.alt.gr' has changed to 'true' by SYSTEM
+2026-12-21 11:47:46,448 [   7483]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'parameter.info.max.visible.rows' has changed to '10' by SYSTEM
+2026-12-21 11:47:46,459 [   7494]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'performance.watcher.unresponsive.interval.ms' has changed to '5000' by SYSTEM
+2026-12-21 11:47:46,459 [   7494]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'ide.tooltip.showAllSeverities' has changed to 'false' by SYSTEM
+2026-12-21 11:47:46,459 [   7494]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'ide.allow.merge.buttons' has changed to 'true' by SYSTEM
+2026-12-21 11:47:46,471 [   7506]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'vcs.enable.add.ignored.directories.to.exclude' has changed to 'false' by SYSTEM
+2026-12-21 11:47:46,472 [   7507]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'rider.altEnter.search.field.show' has changed to 'false' by SYSTEM
+2026-12-21 11:47:46,472 [   7507]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'rider.debugger.track.handled.exceptions.in.async.code' has changed to 'true' by SYSTEM
+2026-12-21 11:47:46,517 [   7552]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'debugger.watches.in.variables' has changed to 'true' by SYSTEM
+2026-12-21 11:47:46,627 [   7662]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'debugger.show.breakpoints.inline' has changed to 'true' by SYSTEM
+2026-12-21 11:47:46,641 [   7676]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'rider.debugger.enable.collections.visualizers' has changed to 'true' by SYSTEM
+2026-12-21 11:47:46,649 [   7684]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'debugger.new.tool.window.layout' has changed to 'true' by SYSTEM
+2026-12-21 11:47:46,898 [   7933]   INFO - #c.i.u.i.FileBasedIndexImpl - Indexing requests optimizations: skip already visited pending requests by version=true, periodically drop pending requests visited by all opened projects=true
+2026-12-21 11:47:46,916 [   7951]   INFO - #c.j.r.i.RiderInitialConfigurator - Staring initial configuration...
+2026-12-21 11:47:46,995 [   8030]   INFO - #c.i.o.a.Experiments - Experimental feature 'editor.reader.mode' is now turned ON
+2026-12-21 11:47:47,016 [   8051]   INFO - #c.i.s.c.t.ToolboxDaemonLauncher - Toolbox daemon launch disabled due to headless mode
+2026-12-21 11:47:47,339 [   8374]   INFO - #c.i.c.d.g.j.i.DevcontainerPluginManager - Started
+2026-12-21 11:47:47,339 [   8374]   INFO - #c.i.c.d.g.j.i.DevcontainerPluginManager - Options path: /home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/config/options
+2026-12-21 11:47:47,552 [   8587]   INFO - #c.j.r.p.ReSharperProcessBase - Start /snap/rider/852/lib/ReSharperHost/linux-x64/Rider.BackendHost --Port=39407 --enablecpp
+2026-12-21 11:47:47,596 [   8631]   INFO - #c.j.r.p.ReSharperProcessBase - Log directory created: /home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/log
+2026-12-21 11:47:47,633 [   8668]   INFO - #c.i.u.n.s.CertificateManager - Default SSL context initialized
+2026-12-21 11:47:47,677 [   8712]   INFO - #c.j.r.p.ReSharperProcessBase - Rider backend PID: 52136
+2026-12-21 11:47:47,679 [   8714]   INFO - #c.j.r.p.ProtocolManager - Create protocol host...
+2026-12-21 11:47:48,601 [   9636]   INFO - #c.i.o.f.i.FileTypeManagerImpl - File types changed: ignored files list updated: *.pyc;*.pyo;*.rbc;*.yarb;.DS_Store;.git;.hg;.mypy_cache;.pytest_cache;.ruff_cache;.svn;CVS;__pycache__;_svn;vssver.scc;vssver2.scc
+2026-12-21 11:47:48,733 [   9768]   INFO - #c.i.o.v.i.l.NativeFileWatcherImpl - Native file watcher is disabled
+2026-12-21 11:47:48,888 [   9923]   INFO - #c.i.u.i.c.d.IndexWriter - Use com.intellij.util.indexing.contentQueue.dev.MultiThreadedWithSuspendIndexWriter@1b09a66a as (parallel) index writer implementation
+2026-12-21 11:47:48,902 [   9937]   INFO - #c.i.u.i.i.SlruIndexStorageCacheProvider - SLRU cache will be used for indexes
+2026-12-21 11:47:48,902 [   9937]   INFO - #c.i.u.i.i.MapIndexStorageCacheProvider$Companion - Default index storage cache provider [com.intellij.util.indexing.impl.SlruIndexStorageCacheProvider@28dea6ff] is used
+2026-12-21 11:47:48,910 [   9945]   INFO - #c.i.u.i.FileBasedIndexImpl - Loading indexes
+2026-12-21 11:47:49,030 [  10065]   INFO - #c.j.r.s.RiderSettingsUpdater - No last started product build information, considering isFirstSessionForNewUser = true.
+2026-12-21 11:47:49,062 [  10097]   INFO - #c.i.u.i.i.s.d.d.DurableDatabaseIndexLayoutProvider - Applicable indexes: <none> (given by DurableDatabaseIndexLayoutProvider.APPLICABLE_INDEX_IDS system property)
+2026-12-21 11:47:49,179 [  10214]   INFO - #c.i.u.i.i.s.PersistentWriteAheadLogFactory - Opening persistent Write-Ahead Log over mmapped file (/home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/system/index/write-ahead-log.{wal,paths})
+2026-12-21 11:47:49,296 [  10331]   INFO - #c.i.p.u.i.s.c.WriteAheadLogOverCircularBuffer - No unprocessed records left => old pathsEnumerator is useless => drop it
+2026-12-21 11:47:49,353 [  10388]   INFO - #c.j.r.s.p.w.RiderPerAppToolWindowLayoutManager - Loaded default state
+2026-12-21 11:47:49,411 [  10446]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubUpdatingIndex@1b7e264f
+2026-12-21 11:47:49,418 [  10453]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.sql.completion.SqlTypesStatisticIndex@fadb7e2
+2026-12-21 11:47:49,418 [  10453]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.find.ngrams.TrigramIndex@451f7f0a
+2026-12-21 11:47:49,418 [  10453]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.search.FilenameIndexImpl@79d5e62e
+2026-12-21 11:47:49,428 [  10463]   INFO - #c.i.f.n.TrigramIndexFilter - Filter exclude extensions is disabled
+2026-12-21 11:47:49,454 [  10489]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.database.sql.backend.core.SqlRoutineIndex@2472aa3f
+2026-12-21 11:47:49,543 [  10578]   INFO - #c.i.a.f.s.t.u.AgentThreadsToolWindowDefaultLayoutExtension - Agent Threads default tool window layout buildV2
+2026-12-21 11:47:49,583 [  10618]   INFO - #c.i.a.f.s.t.u.AgentThreadsToolWindowDefaultLayoutExtension - Agent Threads default layout: adding tool windows, commitMoved=true
+2026-12-21 11:47:49,600 [  10635]   INFO - #c.j.r.s.RiderSettingsUpdater - Resetting the floating.codeToolbar.hide AdvancedSettings property to true.
+2026-12-21 11:47:49,883 [  10918]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.impl.cache.impl.id.IdIndexImpl@b617b9a
+2026-12-21 11:47:49,883 [  10918]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.search.FileTypeIndexImpl@24701fb8
+2026-12-21 11:47:49,962 [  10997]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.impl.include.FileIncludeIndex@3cbd30f3
+2026-12-21 11:47:50,237 [  11272]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.framework.detection.impl.FrameworkDetectionIndex@3a877d2f
+2026-12-21 11:47:50,242 [  11277]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.jetbrains.jsonSchema.impl.JsonSchemaFileValuesIndex@55ddcf14
+2026-12-21 11:47:50,245 [  11280]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.impl.cache.impl.todo.TodoIndex@43a7e06f
+2026-12-21 11:47:50,248 [  11283]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.jetbrains.clones.index.HashFragmentIndex@4432cbdd
+2026-12-21 11:47:50,294 [  11329]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.xml.index.XmlTagNamesIndex@322e4011
+2026-12-21 11:47:50,324 [  11359]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.xml.index.XmlNamespaceIndex@63e432bb
+2026-12-21 11:47:50,337 [  11372]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.xml.index.SchemaTypeInheritanceIndex@2d9e49ea
+2026-12-21 11:47:50,365 [  11400]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.html.index.Html5CustomAttributesIndex@2fcd0a55
+2026-12-21 11:47:50,383 [  11418]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: org.intellij.plugins.relaxNG.model.resolve.RelaxSymbolIndex@33797ab3
+2026-12-21 11:47:50,414 [  11449]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.util.xml.DomFileIndex@2e58bc9
+2026-12-21 11:47:50,432 [  11467]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: org.intellij.lang.xpath.xslt.impl.XsltSymbolIndex@3a380b6f
+2026-12-21 11:47:50,483 [  11518]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.lang.properties.xml.XmlPropertiesIndex@72e06cb5
+2026-12-21 11:47:50,490 [  11525]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.htmltools.html.HtmlTagIdIndex@3cf83d51
+2026-12-21 11:47:50,490 [  11525]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.httpClient.http.request.environment.HttpRequestEnvironmentIndex@5532e19f
+2026-12-21 11:47:50,520 [  11555]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.httpClient.http.request.index.HttpRequestHostIndex@6b7256d7
+2026-12-21 11:47:50,565 [  11600]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.httpClient.http.request.index.HttpRequestHeaderIndex$HttpRequestHeadersValuesIndex@76c481b1
+2026-12-21 11:47:50,581 [  11616]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.httpClient.http.request.index.HttpRequestNameIndex@550ef952
+2026-12-21 11:47:50,632 [  11667]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.swagger.core.index.OpenapiSpecificationContentIndex@5c476a07
+2026-12-21 11:47:50,636 [  11671]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.swagger.core.index.SwReferencesIndex@451ccc6a
+2026-12-21 11:47:50,649 [  11684]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.css.index.CssIndex@721d4df1
+2026-12-21 11:47:50,674 [  11709]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.css.index.CssTemplateSelectorsIndex@20043f3a
+2026-12-21 11:47:50,707 [  11742]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: org.jetbrains.plugins.sass.extensions.SassExtensionFunctionsIndex@49a772fd
+2026-12-21 11:47:50,717 [  11752]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.lang.javascript.index.JSPackageIndex@76ff7f07
+2026-12-21 11:47:50,899 [  11934]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.lang.javascript.index.JSCustomSingleEntriesIndex@56cccd76
+2026-12-21 11:47:50,904 [  11939]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.lang.javascript.index.JSImplicitElementsIndex@2c51287f
+2026-12-21 11:47:50,907 [  11942]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.lang.javascript.index.JSStringLiteralWordsIndex@6146d543
+2026-12-21 11:47:50,907 [  11942]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.lang.javascript.index.HtmlScriptSrcIndex@70e1a8e4
+2026-12-21 11:47:50,999 [  12034]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.lang.typescript.tsconfig.TypeScriptConfigIndex@402c33e8
+2026-12-21 11:47:51,013 [  12048]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.javascript.testing.JsTestFileByTestNamesIndex@10a0ca13
+2026-12-21 11:47:51,016 [  12051]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.webcomponents.index.WebComponentsIndex@17a8f19e
+2026-12-21 11:47:51,017 [  12052]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: org.editorconfig.language.index.EditorConfigIdentifierIndex@b22ea71
+2026-12-21 11:47:51,059 [  12094]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: gdscript.index.impl.GdFileUidIndex@15b8e4e
+2026-12-21 11:47:51,106 [  12141]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: org.jetbrains.vuejs.index.VueEmptyComponentInitializersIndex@659f72e6
+2026-12-21 11:47:51,140 [  12175]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: org.jetbrains.vuejs.index.VueComponentStylesIndex@3411c31d
+2026-12-21 11:47:51,199 [  12234]   INFO - #c.i.u.i.FileBasedIndexImpl - Indices to be built:fileIncludes(v = 6),js.package.index(v = 12),VueNoScriptFilesIndex(v = 12),XmlNamespaces(v = 8),html5.custom.attributes.index(v = 1),HtmlScriptSrcIndex(v = 1),json.file.root.values(v = 5),WebComponentsIndex(v = 5),SwReferencesIndex(v = 1),sql.types.count.index(v = 0),CssIndex(v = 43),http.request.headers.values.index(v = 4),TypeScriptConfigIndexData(v = 5),TodoIndex(v = 14),css.template.selectors(v = 38),FilenameIndex(v = 258),sql.routine.index(v = 1),xmlProperties(v = 2),XmlTagNames(v = 1),XsltSymbolIndex(v = 0),HtmlTagIdIndex(v = 3),http.request.name.index(v = 2),editorconfig.index.name(v = 5),HashFragmentIndex(v = 19111503),js.implicit.elements.index(v = 1183663),js.string.literal.words.index(v = 4),RelaxSymbolIndex(v = 0),FrameworkDetectionIndex(v = 65536),js.test.names.extensible(v = 291975),SchemaTypeInheritance(v = 2),http.request.execution.environment(v = 3),Stubs(v = 47),CompassFunctionsIndex(v = 42),gdscript.uid(v = 3),VueComponentStylesIndex(v = 2),js.custom.single.entry.index(v = 1183653),IdIndex(v = 22),Trigram.Index(v = 4),filetypes(v = 4096),http.request.completion.host(v = 5),OpenapiSpecificationContentIndexer(v = 14),DomFileIndex(v = 0)
+2026-12-21 11:47:51,215 [  12250]   INFO - #c.i.u.i.FileBasedIndexImpl - Using simple flusher for indexes
+2026-12-21 11:47:51,244 [  12279]   INFO - #c.i.u.i.IndexDataInitializer - Index data initialization done: 2321 ms. Initialized indexes: [FilenameIndex, sql.types.count.index, Trigram.Index, sql.routine.index, fileIncludes, filetypes, IdIndex, Stubs, json.file.root.values, TodoIndex, HashFragmentIndex, XmlTagNames, XmlNamespaces, SchemaTypeInheritance, RelaxSymbolIndex, html5.custom.attributes.index, FrameworkDetectionIndex, DomFileIndex, XsltSymbolIndex, http.request.execution.environment, HtmlTagIdIndex, xmlProperties, http.request.completion.host, http.request.headers.values.index, http.request.name.index, SwReferencesIndex, OpenapiSpecificationContentIndexer, CssIndex, css.template.selectors, js.package.index, CompassFunctionsIndex, js.string.literal.words.index, js.implicit.elements.index, HtmlScriptSrcIndex, js.custom.single.entry.index, TypeScriptConfigIndexData, WebComponentsIndex, js.test.names.extensible, editorconfig.index.name, gdscript.uid, VueComponentStylesIndex, VueNoScriptFilesIndex].
+2026-12-21 11:47:51,265 [  12300]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'search.everywhere.fuzzy.file.search.enabled' has changed to 'false' by SYSTEM
+2026-12-21 11:47:51,265 [  12300]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'find.in.files.split' has changed to 'false' by SYSTEM
+2026-12-21 11:47:51,265 [  12300]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'find.in.files.split.actions' has changed to 'false' by SYSTEM
+2026-12-21 11:47:51,265 [  12300]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'rider.codeVision.fitToContent.enabled' has changed to 'true' by SYSTEM
+2026-12-21 11:47:51,269 [  12304]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'rider.codeVision.zeroWidth.preload.enabled' has changed to 'true' by SYSTEM
+2026-12-21 11:47:51,269 [  12304]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'rider.debugger.dotnet.mixed.mode.enabled' has changed to 'true' by SYSTEM
+2026-12-21 11:47:51,554 [  12589]   INFO - #c.j.r.e.EditorsSynchronizer - Start listening for lightweight backend becoming enabled..
+2026-12-21 11:47:51,584 [  12619]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@22c16a7a
+2026-12-21 11:47:51,590 [  12625]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@184f2946
+2026-12-21 11:47:51,590 [  12625]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@711571bb
+2026-12-21 11:47:51,595 [  12630]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@c866531
+2026-12-21 11:47:51,603 [  12638]   INFO - #c.j.r.e.EditorsSynchronizer - Lightweight backend became enabled..
+2026-12-21 11:47:51,603 [  12638]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@1a823ead
+2026-12-21 11:47:51,629 [  12664]   INFO - #c.i.r.l.RiderLightweightBackendProtocolManager - Initializing lightweight protocol manager
+2026-12-21 11:47:51,631 [  12666]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@766a01b1
+2026-12-21 11:47:51,633 [  12668]   INFO - STDOUT - Installation home directory: file:////snap/rider/852
+2026-12-21 11:47:51,633 [  12668]   INFO - STDOUT - System directory: file:////home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/system
+2026-12-21 11:47:51,633 [  12668]   INFO - STDOUT - Config directory: file:////home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/config
+2026-12-21 11:47:51,633 [  12668]   INFO - STDOUT - Log directory: file:////home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/log
+2026-12-21 11:47:51,633 [  12668]   INFO - #c.j.r.p.ProtocolManagerInitializer - Initialize protocol manager...
+2026-12-21 11:47:51,647 [  12682]   INFO - #c.i.r.l.RiderLightweightBackendProtocolManager - Finished initializing lightweight protocol manager
+2026-12-21 11:47:51,648 [  12683]   INFO - #c.j.r.p.ProtocolManager - Create protocol...
+2026-12-21 11:47:51,652 [  12687]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@73d3d4ff
+2026-12-21 11:47:51,666 [  12701]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@47081240
+2026-12-21 11:47:51,666 [  12701]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@b347407
+2026-12-21 11:47:51,683 [  12718]   INFO - #c.j.r.p.ProtocolManager - Run ReSharper process...
+2026-12-21 11:47:51,683 [  12718]   INFO - #c.j.r.p.ReSharperProcessBase - Starting resharper settings import
+2026-12-21 11:47:51,683 [  12718]   INFO - #c.j.r.l.RiderBackendLauncher - Single-file backend is enabled, but there is no single-file Rider.LightweightBackend bundle: launching the classic multi-file backend
+2026-12-21 11:47:51,683 [  12718]   INFO - #c.j.r.e.l.RiderLocalEnvironment - %RESHARPER_HOST_BIN% is not set
+2026-12-21 11:47:51,687 [  12722]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5371f8ff
+2026-12-21 11:47:51,693 [  12728]   INFO - #c.j.r.e.l.RiderLocalEnvironment - Rider.Backend.Crossgen.Version.txt found at /snap/rider/852/lib/ReSharperHost/Rider.Backend.Crossgen.Version.txt (bundled to IDEA)
+2026-12-21 11:47:51,694 [  12729]   INFO - #c.j.r.e.l.CrossgenRunUtil - tryGetNiFile took 12ms
+2026-12-21 11:47:51,694 [  12729]   INFO - #c.j.r.e.l.RiderLocalEnvironment - %RESHARPER_HOST_BIN% is not set
+2026-12-21 11:47:51,694 [  12729]   INFO - #c.j.r.e.l.RiderLocalEnvironment - linux-x64/Rider.LightweightBackend found at /snap/rider/852/lib/ReSharperHost/linux-x64/Rider.LightweightBackend (bundled to IDEA)
+2026-12-21 11:47:51,695 [  12730]   INFO - #c.i.o.v.n.p.FSRecords - VFS health-check enabled: first after 600000 ms, and each following 43200000 ms, wrap in RA: true
+2026-12-21 11:47:51,700 [  12735]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@39f7bb21
+2026-12-21 11:47:51,711 [  12746]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@355f64ed
+2026-12-21 11:47:51,718 [  12753]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@53f0eae6
+2026-12-21 11:47:51,719 [  12754]   INFO - #c.j.r.l.RiderBackendLauncher - SET DOTNET_GCHeapCount = 2
+2026-12-21 11:47:51,730 [  12765]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@79678210
+2026-12-21 11:47:51,739 [  12774]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@4a452ad3
+2026-12-21 11:47:51,780 [  12815]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@700c8f51
+2026-12-21 11:47:51,810 [  12845]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@782b2051
+2026-12-21 11:47:51,812 [  12847]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5bda340c
+2026-12-21 11:47:51,818 [  12853]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@1c5bea07
+2026-12-21 11:47:51,855 [  12890]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@2b7c3158
+2026-12-21 11:47:51,903 [  12938]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@4ecb2545
+2026-12-21 11:47:51,908 [  12943]   INFO - #c.j.r.u.i.LogCleanupActivity - Log directory cleanup started for directory: /home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/log, files older than PT72H
+2026-12-21 11:47:51,908 [  12943]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@72a2dd5e
+2026-12-21 11:47:51,911 [  12946]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@589f88bb
+2026-12-21 11:47:51,918 [  12953]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@3764d8c4
+2026-12-21 11:47:51,918 [  12953]   INFO - #c.j.r.u.i.LogCleanupActivity - Log directory cleanup finished
+2026-12-21 11:47:51,919 [  12954]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@620e64cc
+2026-12-21 11:47:51,927 [  12962]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5733ce3d
+2026-12-21 11:47:51,972 [  13007]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@39290f44
+2026-12-21 11:47:51,980 [  13015]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@50376472
+2026-12-21 11:47:51,995 [  13030]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@4c858bc6
+2026-12-21 11:47:51,995 [  13030]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@6ce7680d
+2026-12-21 11:47:51,995 [  13030]   INFO - #c.i.s.c.m.SettingsRepositoryToSettingsSyncMigration - No data from settingsRepository in 'settingsRepository' folder => no migration needed
+2026-12-21 11:47:52,039 [  13074]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@54888fe1
+2026-12-21 11:47:52,057 [  13092]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@28419ef5
+2026-12-21 11:47:52,061 [  13096]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@56bfe02e
+2026-12-21 11:47:52,064 [  13099]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@7befb303
+2026-12-21 11:47:52,065 [  13100]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@620bc97
+2026-12-21 11:47:52,129 [  13164]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@4a86337e
+2026-12-21 11:47:52,141 [  13176]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@1b1c0d4e
+2026-12-21 11:47:52,147 [  13182]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@e3264e2
+2026-12-21 11:47:52,163 [  13198]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@758a6a76
+2026-12-21 11:47:52,166 [  13201]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@75fdd81c
+2026-12-21 11:47:52,172 [  13207]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@45b1d62d
+2026-12-21 11:47:52,204 [  13239]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@4752cb6c
+2026-12-21 11:47:52,263 [  13298]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@284d8442
+2026-12-21 11:47:52,263 [  13298]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@49a08b14
+2026-12-21 11:47:52,298 [  13333]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@705dea89
+2026-12-21 11:47:52,307 [  13342]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@56cf5e4
+2026-12-21 11:47:52,328 [  13363]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@738ef544
+2026-12-21 11:47:52,329 [  13364]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@1b53fa
+2026-12-21 11:47:52,339 [  13374]   INFO - #c.j.r.p.ReSharperProcessBase - Start /snap/rider/852/lib/ReSharperHost/linux-x64/Rider.LightweightBackend --runtimeconfig /snap/rider/852/lib/ReSharperHost/Rider.LightweightBackend.netcore.runtimeconfig.json --Port=42679 --enablecpp
+2026-12-21 11:47:52,432 [  13467]   INFO - #c.j.r.p.ReSharperProcessBase - Log directory created: /home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/log
+2026-12-21 11:47:52,455 [  13490]   INFO - #c.j.r.p.ReSharperProcessBase - Rider backend PID: 52171
+2026-12-21 11:47:52,455 [  13490]   INFO - #c.j.r.p.ProtocolManager - Create protocol host...
+2026-12-21 11:47:52,455 [  13490]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@69a69f12
+2026-12-21 11:47:52,477 [  13512]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@9320069
+2026-12-21 11:47:52,482 [  13517]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@3a8eae1c
+2026-12-21 11:47:52,504 [  13539]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@f80f4d4
+2026-12-21 11:47:52,518 [  13553]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@4426221f
+2026-12-21 11:47:52,572 [  13607]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@1765ba63
+2026-12-21 11:47:52,576 [  13611]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@167378fb
+2026-12-21 11:47:52,602 [  13637]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@62f36f0a
+2026-12-21 11:47:52,610 [  13645]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5f5620cc
+2026-12-21 11:47:52,627 [  13662]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@7d5043b5
+2026-12-21 11:47:52,654 [  13689]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@598a0ed8
+2026-12-21 11:47:52,662 [  13697]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@158df522
+2026-12-21 11:47:52,712 [  13747]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@3b0e2861
+2026-12-21 11:47:52,723 [  13758]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5330151b
+2026-12-21 11:47:52,732 [  13767]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@e9571c5
+2026-12-21 11:47:52,743 [  13778]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@69d76617
+2026-12-21 11:47:52,757 [  13792]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@7a2db8e0
+2026-12-21 11:47:52,763 [  13798]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@a8767be
+2026-12-21 11:47:52,773 [  13808]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@e2554ae
+2026-12-21 11:47:52,797 [  13832]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@7638685f
+2026-12-21 11:47:52,817 [  13852]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@42419ea4
+2026-12-21 11:47:52,818 [  13853]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5e24d06c
+2026-12-21 11:47:52,824 [  13859]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@7fbeec94
+2026-12-21 11:47:52,854 [  13889]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@25b4b1f3
+2026-12-21 11:47:52,854 [  13889]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@893113b
+2026-12-21 11:47:52,854 [  13889]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@67a723b8
+2026-12-21 11:47:52,857 [  13892]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@e875793
+2026-12-21 11:47:52,860 [  13895]   INFO - #c.j.r.p.DelayedServerWire - Start delivering messages for wire: FrontendToBackend
+2026-12-21 11:47:52,872 [  13907]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@31f4480f
+2026-12-21 11:47:52,872 [  13907]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@75bd29b
+2026-12-21 11:47:52,877 [  13912]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@2628bf99
+2026-12-21 11:47:52,883 [  13918]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@6dd86665
+2026-12-21 11:47:52,934 [  13969]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@13d36357
+2026-12-21 11:47:52,937 [  13972]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@6ca0059c
+2026-12-21 11:47:52,938 [  13973]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@31be36cf
+2026-12-21 11:47:52,938 [  13973]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@7db57aea
+2026-12-21 11:47:52,979 [  14014]   INFO - #c.j.r.p.DelayedServerWire - Start delivering messages for wire: FrontendToBackend
+2026-12-21 11:47:52,998 [  14033]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@3c3fee84
+2026-12-21 11:47:53,031 [  14066]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5b44e00c
+2026-12-21 11:47:53,041 [  14076]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@7082f10f
+2026-12-21 11:47:53,047 [  14082]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@6ad938a3
+2026-12-21 11:47:53,081 [  14116]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@3342fcce
+2026-12-21 11:47:53,096 [  14131]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@2cc9f8eb
+2026-12-21 11:47:53,146 [  14181]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@56914229
+2026-12-21 11:47:53,178 [  14213]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@49c456f9
+2026-12-21 11:47:53,222 [  14257]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@175c4a55
+2026-12-21 11:47:53,223 [  14258]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@6d916345
+2026-12-21 11:47:53,224 [  14259]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@213d2244
+2026-12-21 11:47:53,243 [  14278]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@2057b960
+2026-12-21 11:47:53,247 [  14282]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@61bd345f
+2026-12-21 11:47:53,247 [  14282]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5054fb12
+2026-12-21 11:47:53,279 [  14314]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@42b0c796
+2026-12-21 11:47:53,279 [  14314]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@36613b53
+2026-12-21 11:47:53,357 [  14392]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5a1536eb
+2026-12-21 11:47:53,364 [  14399]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@42321e62
+2026-12-21 11:47:53,416 [  14451]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@12edcb1e
+2026-12-21 11:47:53,492 [  14527]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@5f0d1215
+2026-12-21 11:47:53,505 [  14540]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@680d34c8
+2026-12-21 11:47:53,512 [  14547]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@641d0917
+2026-12-21 11:47:53,513 [  14548]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@2bef160
+2026-12-21 11:47:53,578 [  14613]   INFO - #o.j.i.SubServer - Built-in sub-server 'AgentCallbackPortServerManager' started on port 29401
+2026-12-21 11:47:53,579 [  14614]   INFO - #c.i.u.i.i.s.DefaultIndexStorageLayoutProvider - Clearing storage data for: com.intellij.psi.stubs.StubIndexEx$2@4366b4e4
+2026-12-21 11:47:53,587 [  14622]   INFO - #o.j.i.BuiltInServerManager - built-in server started, port 63343
+2026-12-21 11:47:53,631 [  14666]   INFO - #c.i.p.s.StubIndexImpl - Following stub indices will be built:jade.mixin(v = 2),Scss.variable(v = 2),vue.global.directives.index(v = 25),angular2.metadata.directive.index(v = 9),angular2.ivy.module.index(v = 9),protobuf.byQualifiedName(v = 3),es6.side.effect.import.index(v = 3),Scss.mixin(v = 3),gdscript.methodDecl(v = 20),js.global.symbol.index(v = 2),angular2.ivy.directive.index(v = 9),tscn.nodeResource(v = 9),gdscript.classId(v = 20),tscn.uid(v = 9),Css.attr(v = 2),gdscript.inheritance(v = 20),sql.column.name(v = 3),js.imported.bindings.index(v = 2),sql.table.shortName(v = 3),js.symbol.qualified.names.index(v = 1),angular2.metadata.node.index(v = 9),js.symbol.index2(v = 6),gdscript.classNaming(v = 20),gdscript.enum(v = 20),Css.id(v = 2),postcss.custom.media(v = 2),tscn.extResource(v = 9),Less.variables(v = 2),gdproject.data(v = 2),angular2.source.module.index(v = 9),js.namespace.index(v = 2),angular2.ivy.pipe.index(v = 9),gdconf.operation(v = 2),gdproject.section(v = 2),angular2.symbol.index(v = 9),js.exported.index(v = 2),JS.subclass.stub.index(v = 2),angular2.metadata.module.index(v = 9),dom.elementClass(v = 0),js.local.namespace.members.index(v = 2),tscn.nodeParagraph(v = 9),properties.index(v = 2),es6.exported.index(v = 4),es6.assignment.index(v = 2),vue.composition.app.index(v = 25),JS.class.super(v = 5),vue.extends.binding.index(v = 25),vue.global.filters.index(v = 25),js.lazy.packages(v = 3),ts.external.module.index(v = 3),redis.dml.shortName(v = 3),js.typedef.index2(v = 2),markdown.header(v = 2),angular2.metadata.function.index(v = 9),angular2.source.directive.index(v = 9),gdconf.annotation(v = 2),Css.custom.mixin(v = 2),js.gcl.modules(v = 2),vuex.store.index(v = 25),JS.global.qualified.elements(v = 3),amd.requirePaths.index(v = 2),js.element.qualifiedName(v = 3),gdscript.classVarDecl(v = 20),js.doc.modules(v = 2),ts.global.exported.index(v = 2),vue.mixin.binding.index(v = 25),js.used.remote.modules(v = 2),angular2.templateUrl.index(v = 9),sql.names(v = 21),ini.property.key(v = 2),amd.baseUrl.index(v = 2),ts.external.module.name.index(v = 3),ts.embedded.content.index(v = 2),Scss.function(v = 3),Css.custom.property(v = 2),gdscript.constDecl(v = 20),protobuf.byShortName(v = 3),angular2.js.css.custom-property.index(v = 9),gdscript.signal(v = 20),Css.class(v = 3),js.class.index2(v = 3),dom.namespaceKey(v = 1),postcss.custom.selector(v = 2),JS.class.implements(v = 3),js.generics.index(v = 2),markdown.header.anchor(v = 3),angular2.js.html.custom-property.index(v = 9),Less.mixins(v = 2),Scss.placeholder.selector(v = 2),vue.options.index(v = 25),js.export.default.react.component.index(v = 2),ts.local.classes(v = 2),vue.id.index(v = 25),js.amd.modules(v = 2),vue.components.index(v = 25),gdconf.operator(v = 2),angular2.metadata.pipe.index(v = 9),Css.custom.variable(v = 3),Css.ampersand.selector(v = 2),vue.url.index(v = 25),JS.base.types.index(v = 3),angular2.metadata.className.index(v = 9),tscn.connection(v = 9),angular2.source.pipe.index(v = 9),gdscript.classDecl(v = 20),JS.framework.markers.index(v = 2),js.nonglobal.symbol.index(v = 2)
+2026-12-21 11:47:53,646 [  14681]   INFO - #c.i.u.i.IndexDataInitializer - Index data initialization done: 2396 ms. Initialized stub indexes: {angular2.metadata.directive.index, sql.names, es6.assignment.index, js.symbol.index2, js.generics.index, js.nonglobal.symbol.index, js.lazy.packages, Less.mixins, vue.options.index, markdown.header, vue.extends.binding.index, gdconf.operator, protobuf.byQualifiedName, angular2.js.html.custom-property.index, gdproject.section, angular2.ivy.module.index, js.amd.modules, angular2.ivy.pipe.index, redis.dml.shortName, Css.custom.mixin, vue.composition.app.index, angular2.templateUrl.index, js.used.remote.modules, gdscript.signal, vue.url.index, postcss.custom.selector, Css.attr, Css.custom.variable, Css.id, JS.framework.markers.index, gdscript.classDecl, angular2.source.module.index, postcss.custom.media, Scss.mixin, Scss.function, js.export.default.react.component.index, Css.class, ts.embedded.content.index, ts.external.module.index, sql.column.name, angular2.metadata.pipe.index, amd.baseUrl.index, jade.mixin, js.exported.index, tscn.extResource, gdscript.inheritance, vue.components.index, dom.namespaceKey, Css.ampersand.selector, es6.exported.index, js.symbol.qualified.names.index, properties.index, angular2.source.directive.index, JS.global.qualified.elements, Scss.variable, gdscript.constDecl, gdscript.classVarDecl, ts.external.module.name.index, vue.global.directives.index, Less.variables, JS.class.super, Css.custom.property, vuex.store.index, tscn.uid, markdown.header.anchor, protobuf.byShortName, ts.global.exported.index, es6.side.effect.import.index, Scss.placeholder.selector, js.doc.modules, vue.mixin.binding.index, vue.global.filters.index, gdscript.enum, ini.property.key, angular2.js.css.custom-property.index, js.typedef.index2, gdscript.methodDecl, angular2.metadata.function.index, tscn.nodeResource, angular2.symbol.index, JS.subclass.stub.index, js.local.namespace.members.index, ts.local.classes, gdproject.data, angular2.source.pipe.index, js.class.index2, js.gcl.modules, gdconf.annotation, gdscript.classId, JS.base.types.index, angular2.metadata.className.index, js.global.symbol.index, gdconf.operation, tscn.nodeParagraph, angular2.metadata.module.index, js.namespace.index, amd.requirePaths.index, js.element.qualifiedName, tscn.connection, JS.class.implements, gdscript.classNaming, dom.elementClass, sql.table.shortName, vue.id.index, angular2.ivy.directive.index, js.imported.bindings.index, angular2.metadata.node.index}.
+2026-12-21 11:47:56,665 [  17700]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'MLSE'
+2026-12-21 11:47:56,693 [  17728]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'FUS'
+2026-12-21 11:47:56,695 [  17730]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'MP'
+2026-12-21 11:47:56,698 [  17733]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'TRACE'
+2026-12-21 11:47:56,712 [  17747]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'ML'
+2026-12-21 11:48:03,365 [  24400]   INFO - #c.i.o.a.i.ActionManagerImpl - 'compare.contents' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:03,580 [  24615]   INFO - #c.i.o.a.i.ActionManagerImpl - 'Floating.CodeToolbar.Surround' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:03,594 [  24629]   INFO - #c.i.o.a.i.ActionManagerImpl - 'ChangeLineSeparators' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:03,597 [  24632]   INFO - #c.i.o.a.i.ActionManagerImpl - 'PasteGroup' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:03,681 [  24716]   INFO - #c.i.o.a.i.ActionManagerImpl - 'CopyReferencePopupGroup' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:03,682 [  24717]   INFO - #c.i.o.a.i.ActionManagerImpl - 'IntroduceActionsGroup' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:04,278 [  25313]   INFO - #c.i.o.a.i.ActionManagerImpl - 'RunToolbarMoreActionGroup' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:04,315 [  25350]   INFO - #c.i.o.a.i.ActionManagerImpl - 'RunToolbarMainMoreActionGroup' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:04,316 [  25351]   INFO - #c.i.o.a.i.ActionManagerImpl - 'BuildMenu' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:06,143 [  27178]   INFO - #c.i.o.a.i.ActionManagerImpl - 'UML.EditorGroup' action group in 'Diagrams' sets isPopup=null (null).isPopup
+2026-12-21 11:48:06,176 [  27211]   INFO - #c.i.o.a.i.ActionManagerImpl - 'TodoViewGroupByGroup' action group in 'com.intellij' sets isPopup=null (null).isPopup
+2026-12-21 11:48:07,225 [  28260]   INFO - #c.j.r.a.RiderActionsOverrider - Action manager created. Traversing IDE backends: []
+2026-12-21 11:48:12,666 [  33701]   INFO - #c.j.r.s.RegistrySynchronizer - Initialized the registry synchronization.
+2026-12-21 11:48:12,824 [  33859]   INFO - #c.j.r.s.RegistrySynchronizer - Received the registry synchronization request.
+2026-12-21 11:48:12,879 [  33914]   INFO - #c.j.r.p.c.ProjectModelShellHost$SyncFileNestingRulesListener - syncFileNestingRules started
+2026-12-21 11:48:12,904 [  33939]   INFO - #c.j.r.s.RegistrySynchronizer - Updating the registry model in protocol
+2026-12-21 11:48:12,954 [  33989]   INFO - #c.j.r.s.RegistrySynchronizer - Initialized frontend registry.
+2026-12-21 11:48:12,954 [  33989]   INFO - #c.j.r.p.c.ProjectModelShellHost$SyncFileNestingRulesListener - syncFileNestingRules finished
+2026-12-21 11:48:17,765 [  38800]   WARN - #c.i.u.j.JBCefApp - JCEF is manually disabled in headless env via 'ide.browser.jcef.headless.enabled=false'
+2026-12-21 11:48:17,793 [  38828]   INFO - #c.j.d.DpaAvailabilityService - Plugin backend file JetBrains.DPA.Core.dll lookup:
+ArchivedCompilationContextUtil.archivedCompiledClassesLocation != null: false
+AppMode.isRunningFromDevBuild(): false
+2026-12-21 11:48:17,793 [  38828]   INFO - #c.j.d.DpaAvailabilityService - Plugin backend file JetBrains.DPA.Core.dll lookup in /snap/rider/852/plugins/dpa/DotFiles/JetBrains.DPA.Core.dll
+2026-12-21 11:48:17,793 [  38828]   INFO - #c.j.d.DpaAvailabilityService - Plugin backend file JetBrains.DPA.Core.dll found in DotFiles: /snap/rider/852/plugins/dpa/DotFiles/JetBrains.DPA.Core.dll
+2026-12-21 11:48:17,817 [  38852]   INFO - #c.j.d.RiderDotCoverService - Plugin backend file JetBrains.dotCover.EntryPoints.Rider.dll lookup:
+ArchivedCompilationContextUtil.archivedCompiledClassesLocation != null: false
+AppMode.isRunningFromDevBuild(): false
+2026-12-21 11:48:17,820 [  38855]   INFO - #c.j.d.RiderDotCoverService - Plugin backend file JetBrains.dotCover.EntryPoints.Rider.dll lookup in /snap/rider/852/plugins/dotCover/DotFiles/JetBrains.dotCover.EntryPoints.Rider.dll
+2026-12-21 11:48:17,820 [  38855]   INFO - #c.j.d.RiderDotCoverService - Plugin backend file JetBrains.dotCover.EntryPoints.Rider.dll found in DotFiles: /snap/rider/852/plugins/dotCover/DotFiles/JetBrains.dotCover.EntryPoints.Rider.dll
+2026-12-21 11:48:17,830 [  38865]   INFO - #c.j.r.c.RiderCppService - Plugin enabled with backend from BinDir
+2026-12-21 11:48:17,875 [  38910]   INFO - #c.i.r.p.d.d.c.d.RiderDotProfilingService - Plugin backend file JetBrains.Profiler.Rider.dotTraceMemoryPlugin.dll lookup:
+ArchivedCompilationContextUtil.archivedCompiledClassesLocation != null: false
+AppMode.isRunningFromDevBuild(): false
+2026-12-21 11:48:17,875 [  38910]   INFO - #c.i.r.p.d.d.c.d.RiderDotProfilingService - Plugin backend file JetBrains.Profiler.Rider.dotTraceMemoryPlugin.dll lookup in /snap/rider/852/plugins/dotTrace.dotMemory/DotFiles/JetBrains.Profiler.Rider.dotTraceMemoryPlugin.dll
+2026-12-21 11:48:17,875 [  38910]   INFO - #c.i.r.p.d.d.c.d.RiderDotProfilingService - Plugin backend file JetBrains.Profiler.Rider.dotTraceMemoryPlugin.dll found in DotFiles: /snap/rider/852/plugins/dotTrace.dotMemory/DotFiles/JetBrains.Profiler.Rider.dotTraceMemoryPlugin.dll
+2026-12-21 11:48:29,728 [  50763]   INFO - #c.i.i.p.m.MarketplaceRequests - Can not get organizations from Marketplace: kotlinx.coroutines.JobCancellationException: StandaloneCoroutine was cancelled; job="com.intellij.ide.plugins.UnifiedPluginsPageSession#1186":StandaloneCoroutine{Cancelling}@6be65906
+2026-12-21 11:48:29,728 [  50763]   INFO - #c.i.i.p.m.MarketplaceRequests - Can not get tags from Marketplace: kotlinx.coroutines.JobCancellationException: StandaloneCoroutine was cancelled; job="com.intellij.ide.plugins.UnifiedPluginsPageSession#1183":StandaloneCoroutine{Cancelling}@6ed4b137
+2026-12-21 11:48:33,582 [  54617]   INFO - #c.i.i.p.m.MarketplaceRequests - Looking for the last compatible plugin updates for:
+[com.intellij.microservices.ui, org.jetbrains.plugins.docker.gateway, org.jetbrains.plugins.vue, com.intellij.air, com.dmarcotte.handlebars, Git4Idea, PerforceDirectPlugin, NodeJS, tanvd.grazi, org.jetbrains.plugins.vagrant, Docker, com.jetbrains.plugins.jade, XPathView, com.intellij.platform.daemon, com.intellij.jsonpath, com.intellij.ko, Karma, com.intellij.modules.jcef, idea.plugin.protoeditor, com.intellij.swagger, com.jetbrains.performancePlugin, com.jetbrains.restClient, Refactor-X, intellij.execution.multilaunch, com.intellij.mcpServer, me.rafaelldi.aspire, com.jetbrains.plugins.webDeployment, intellij.nextjs, intellij.prettierJS, intellij.vitejs, com.intellij.settingsSync, HtmlTools, com.jetbrains.sh, com.intellij.react, com.intellij.plugins.webcomponents, unreal-link, com.intellij.zh, com.jetbrains.sqlproj, com.deadlock.scsyntax, com.intellij.ide.policies, com.intellij.properties, org.jetbrains.plugins.remote-run, org.jetbrains.plugins.terminal, JavaScript, org.jetbrains.plugins.node-remote-interpreter, org.jetbrains.debugger.streams, org.intellij.plugins.markdown, com.intellij.database, org.jetbrains.plugins.gitlab, com.jetbrains.rider.fsharp, com.intellij.cmake, JavaScriptDebugger, org.jetbrains.plugins.yaml, intellij.webpack, org.editorconfig.editorconfigjetbrains, com.intellij.ja, com.intellij.kubernetes, org.jetbrains.plugins.textmate, tslint, org.jetbrains.completion.full.line, org.jetbrains.plugins.github]
+send machine ID: true
+2026-12-21 11:48:33,717 [  54752]   INFO - #c.i.a.e.AgentExtensionsExperimentFetcherImpl - Agent extensions experiment: NoExperiment
+2026-12-21 11:48:38,034 [  59069]   INFO - #c.i.o.a.i.NonBlockingReadActionImpl - OTel monitoring for NonBlockingReadAction is enabled
+2026-12-21 11:48:48,337 [  69372]   INFO - #c.i.a.a.AirMachinePolicyStoreImpl - Air finds no machine policy at /etc/xdg/JetBrains/Air/jcp.json
+2026-12-21 11:48:51,255 [  72290]   INFO - #c.i.a.l.i.AirLlmProxyMediatorService - requested the frontend Terminal completion proxy
+2026-12-21 11:48:51,270 [  72305]   INFO - #c.i.a.s.c.FrontendDemandAnnouncer - an LLM proxy request waits, and no frontend collects it; announcing it
+2026-12-21 11:48:51,299 [  72334]   INFO - #c.i.a.l.i.AirLlmProxyMediatorService - requested the frontend Next Edit proxy
+2026-12-21 11:48:51,378 [  72413]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Next Edit: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:48:51,400 [  72435]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Terminal completion: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:48:52,388 [  73423]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Terminal completion: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:48:52,400 [  73435]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Next Edit: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:48:54,389 [  75424]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Terminal completion: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:48:54,401 [  75436]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Next Edit: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:48:58,389 [  79424]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Terminal completion: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:48:58,402 [  79437]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Next Edit: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:49:05,072 [  86107]   INFO - #c.i.a.f.s.c.i.SessionDiscoveryStateImpl - Agent Sessions frontend warm snapshot load started
+2026-12-21 11:49:05,077 [  86112]   INFO - #c.i.a.f.s.c.r.AgentSessionStateStarterImpl - The Agent Sessions state starts on its reader
+2026-12-21 11:49:05,081 [  86116]   INFO - #c.i.a.f.s.c.i.SessionWarmSnapshotCache - Agent Sessions warm snapshot cache read: result=miss, schemaVersion=12, persistedProjects=0, persistedSessions=0
+2026-12-21 11:49:05,095 [  86130]   INFO - #c.i.a.f.s.c.i.SessionDiscoveryStateImpl - Agent Sessions frontend warm snapshot load finished: cache=miss, successfulScopesBefore=0, topologyKnown=false, source=none, retainedWarmSessions=0, before=projects=0, workspaces=0, sessions=0, after=projects=0, workspaces=0, sessions=0, cacheWriteRequested=false
+2026-12-21 11:49:05,872 [  86907]   INFO - #c.i.c.m.CodeInsightContextEnabling - Multiverse is enabled
+2026-12-21 11:49:06,007 [  87042]   INFO - #c.i.a.s.a.AirIdeLibrary - Loaded the air-ide library /home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/system/air/bin/air-ide-0c0587e07b49d30e.so of the API level 2
+2026-12-21 11:49:06,198 [  87233]   INFO - #kotlinx.coroutines.CoroutineScope - Project is not open yet. wait
+2026-12-21 11:49:06,308 [  87343]   INFO - #c.i.a.c.t.b.s.ClaudeSessionHolderWatch - The Claude live registry of /home/nightmare/.claude cannot be read, so no live process holds a Claude session for Air
+2026-12-21 11:49:06,394 [  87429]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Terminal completion: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:49:06,404 [  87439]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Next Edit: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:49:06,622 [  87657]   INFO - #c.i.a.s.r.s.AgentArchivedThreadsService - Agent Sessions archived subscriber baseline prepared: projects=0, authoritativeScopes=0, initialized=false, refreshInProgress=false, events=0
+2026-12-21 11:49:07,182 [  88217]   INFO - #c.i.a.s.r.s.AgentThreadsStateStore - Agent Sessions backend presented subscriber baseline prepared: topologyInitialized=false, projects=0, workspaces=0, lifecycleInitialized=false, refreshInProgress=false, authoritativeScopes=0, projectedEvents=0, replayEvents=0, totalEvents=0
+2026-12-21 11:49:07,622 [  88657]   INFO - #kotlinx.coroutines.CoroutineScope - Project is not open yet. wait
+2026-12-21 11:49:09,432 [  90467]   INFO - #kotlinx.coroutines.CoroutineScope - Project is not open yet. wait
+2026-12-21 11:49:09,551 [  90586]   WARN - #c.j.r.c.d.j.JbLldbToolchainService - Can't read [https://download.jetbrains.com/resources/native/lldb/latest.properties, https://download.jetbrains.com/resources/native/lldbfrontend/latest.properties]
+java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:639)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:550)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:594)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:307)
+	at java.base/java.net.Socket.connect(Socket.java:659)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:161)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:524)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:612)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:207)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:289)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1012)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:903)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:876)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1380)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1306)
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:493)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307)
+	at com.intellij.util.io.HttpRequests.openConnection(HttpRequests.java:668)
+	at com.intellij.util.io.HttpRequests$RequestImpl.getConnection(HttpRequests.java:395)
+	at com.intellij.util.io.HttpRequests$RequestImpl.doReadBytes(HttpRequests.java:476)
+	at com.intellij.util.io.HttpRequests$RequestImpl.readString(HttpRequests.java:465)
+	at com.intellij.util.io.RequestBuilder.lambda$readString$0(RequestBuilder.java:86)
+	at com.intellij.util.io.HttpRequests.doProcess(HttpRequests.java:563)
+	at com.intellij.util.io.HttpRequests.process(HttpRequests.java:546)
+	at com.intellij.util.io.HttpRequests$RequestBuilderImpl.connect(HttpRequests.java:369)
+	at com.intellij.util.io.RequestBuilder.readString(RequestBuilder.java:86)
+	at com.intellij.util.io.RequestBuilder.readString(RequestBuilder.java:90)
+	at com.jetbrains.rider.cpp.debugger.jbLldb.JbLldbToolchainService$Companion.fetchLatestFromCdn$lambda$0(JbLldbToolchainService.kt:353)
+	at kotlin.text.StringsKt__AppendableKt.appendElement(Appendable.kt:92)
+	at kotlin.collections.CollectionsKt___CollectionsKt.joinTo(_Collections.kt:3936)
+	at kotlin.collections.CollectionsKt___CollectionsKt.joinToString(_Collections.kt:3955)
+	at kotlin.collections.CollectionsKt___CollectionsKt.joinToString$default(_Collections.kt:3954)
+	at com.jetbrains.rider.cpp.debugger.jbLldb.JbLldbToolchainService$Companion.fetchLatestFromCdn(JbLldbToolchainService.kt:353)
+	at com.jetbrains.rider.cpp.debugger.jbLldb.JbLldbToolchainService$Companion.access$fetchLatestFromCdn(JbLldbToolchainService.kt:319)
+	at com.jetbrains.rider.cpp.debugger.jbLldb.JbLldbToolchainService$2.invoke(JbLldbToolchainService.kt:115)
+	at com.jetbrains.rider.cpp.debugger.jbLldb.JbLldbToolchainService$2.invoke(JbLldbToolchainService.kt:115)
+	at com.jetbrains.rider.cpp.debugger.jbLldb.JbLldbToolchainService.refreshLatest-LRDsOJo(JbLldbToolchainService.kt:163)
+	at com.jetbrains.rider.cpp.debugger.jbLldb.JbLldbToolchainService.refreshLatest-LRDsOJo$default(JbLldbToolchainService.kt:158)
+	at com.jetbrains.rider.cpp.debugger.jbLldb.JbLldbConfigurable.checkForUpdates$lambda$0(JbLldbConfigurable.kt:67)
+	at com.intellij.openapi.application.impl.ApplicationImpl$4.run(ApplicationImpl.java:390)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at com.intellij.util.concurrency.ContextCallable.lambda$call$2(ContextCallable.java:86)
+	at com.intellij.concurrency.ThreadContext.installThreadContext(threadContext.kt:307)
+	at com.intellij.util.concurrency.ContextCallable.lambda$call$1(ContextCallable.java:83)
+	at com.intellij.util.concurrency.ContextCallable.call(ContextCallable.java:96)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at com.intellij.util.concurrency.ChildContext$runInChildContext$1.invoke(propagation.kt:193)
+	at com.intellij.util.concurrency.ChildContext$runInChildContext$1.invoke(propagation.kt:193)
+	at com.intellij.util.concurrency.ChildContext.runInChildContext(propagation.kt:199)
+	at com.intellij.util.concurrency.ChildContext.runInChildContext(propagation.kt:193)
+	at com.intellij.util.concurrency.ContextRunnable.lambda$run$0(ContextRunnable.java:26)
+	at com.intellij.concurrency.ThreadContext.resetThreadContext(threadContext.kt:295)
+	at com.intellij.util.concurrency.ContextRunnable.run(ContextRunnable.java:25)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.util.concurrent.Executors$PrivilegedThreadFactory$1.run(Executors.java:649)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-12-21 11:49:10,272 [  91307]   INFO - #c.i.o.u.i.ExternalUpdateManager - update manager: Snap
+2026-12-21 11:49:10,383 [  91418]   INFO - #c.i.r.OsRegistryConfigProvider - Looking for 'trustedHosts' value in [/etc/xdg/JetBrains/Gateway/trustedHosts, /etc/xdg/JetBrains/Gateway/config.json, /home/nightmare/.config/JetBrains/Gateway/trustedHosts, /home/nightmare/.config/JetBrains/Gateway/config.json, /etc/xdg/xdg-ubuntu/JetBrains/Gateway/trustedHosts, /etc/xdg/xdg-ubuntu/JetBrains/Gateway/config.json, /etc/xdg/JetBrains/Gateway/trustedHosts, /etc/xdg/JetBrains/Gateway/config.json]
+2026-12-21 11:49:10,385 [  91420]   INFO - #c.i.r.OsRegistryConfigProvider - OS provided value for 'trustedHosts' is not found
+2026-12-21 11:49:17,286 [  98321]   INFO - #c.j.r.e.EnvironmentAnalyzer - Download component updates information from 'https://download.jetbrains.com/rider/RiderSDKs/config.v1.xml'...
+2026-12-21 11:49:22,397 [ 103432]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Terminal completion: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:49:22,405 [ 103440]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Next Edit: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:49:32,868 [ 113903]   INFO - #c.i.w.i.i.j.s.JpsGlobalModelSynchronizerImpl - Loading global entities com.intellij.platform.workspace.jps.entities.SdkEntity from files
+2026-12-21 11:49:32,871 [ 113906]   INFO - #c.i.w.i.i.j.s.JpsGlobalModelSynchronizerImpl - Loading global entities com.intellij.platform.workspace.jps.entities.LibraryEntity from files
+2026-12-21 11:49:39,289 [ 120324]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,289 [ 120324]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,289 [ 120324]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,289 [ 120324]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,290 [ 120325]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,290 [ 120325]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,290 [ 120325]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,290 [ 120325]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,290 [ 120325]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,290 [ 120325]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,292 [ 120327]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,293 [ 120328]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,293 [ 120328]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,293 [ 120328]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,293 [ 120328]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,293 [ 120328]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,293 [ 120328]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,293 [ 120328]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,293 [ 120328]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:39,293 [ 120328]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:40,012 [ 121047]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,109 [ 131144]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,109 [ 131144]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,109 [ 131144]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,109 [ 131144]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,109 [ 131144]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,109 [ 131144]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,109 [ 131144]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,109 [ 131144]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,126 [ 131161]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,127 [ 131162]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,127 [ 131162]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,127 [ 131162]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,130 [ 131165]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,131 [ 131166]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,131 [ 131166]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,131 [ 131166]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,131 [ 131166]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,131 [ 131166]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,131 [ 131166]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,131 [ 131166]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,131 [ 131166]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,131 [ 131166]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:50,207 [ 131242]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:49:52,397 [ 133432]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Terminal completion: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:49:52,411 [ 133446]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Next Edit: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:49:58,361 [ 139396]   INFO - #c.i.l.t.c.TypeScriptCompilerSettings - 'Service-powered type engine' option of TypeScriptCompilerSettings: true
+2026-12-21 11:49:58,805 [ 139840]   WARN - #c.i.o.u.BrowseFolderRunnable - multiple selection not supported
+2026-12-21 11:49:58,878 [ 139913]   INFO - #c.i.d.u.SqlDialects - SQL dialects initialized in 0 ms
+2026-12-21 11:49:59,678 [ 140713]   INFO - #kotlinx.coroutines.CoroutineScope - Project is not open yet. wait
+2026-12-21 11:50:09,070 [ 150105]   INFO - #kotlinx.coroutines.CoroutineScope - Project is not open yet. wait
+2026-12-21 11:50:09,225 [ 150260]   INFO - #kotlinx.coroutines.CoroutineScope - Project is not open yet. wait
+2026-12-21 11:50:21,754 [ 162789]   INFO - #o.j.v.o.VueSettings - 'Service-powered type engine' option of VueSettings: true
+2026-12-21 11:50:21,786 [ 162821]   INFO - #org.angular2.options.AngularSettings - 'Service-powered type engine' option of AngularSettings: true
+2026-12-21 11:50:22,398 [ 163433]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Terminal completion: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:50:22,412 [ 163447]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Next Edit: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:50:22,568 [ 163603]   INFO - STDOUT - Found 491 configurables
+2026-12-21 11:50:31,178 [ 172213]   INFO - #c.j.d.c.DaemonClient - JetBrains Daemon client v0.9.10975
+PID:         52079
+Socket:      /run/user/1000/jetbrainsd-766b980c15767f12a17ab05867ff91e4
+Executable:  /home/nightmare/.local/share/JetBrains/Daemon/bundles/current/jetbrainsd/bin/jetbrainsd
+Bundles dir: /home/nightmare/.local/share/JetBrains/Daemon/bundles
+Logs dir:    /home/nightmare/.local/share/JetBrains/Daemon/logs
+Data dir:    /home/nightmare/.local/share/JetBrains/Daemon/data
+Cache dir:   /home/nightmare/.cache/JetBrains/Daemon
+Working dir: /snap/rider/852
+2026-12-21 11:50:32,094 [ 173129]   INFO - #c.j.d.c.DaemonClient - current (attempt 1, retry 1): Successfully launched "/home/nightmare/.local/share/JetBrains/Daemon/bundles/current/jetbrainsd/bin/jetbrainsd" "--require-version" "0.9.10975" and connected to 0.9.10975
+2026-12-21 11:50:32,121 [ 173156]   INFO - #c.j.d.c.DaemonClient - Daemon connected: DaemonProcessInfo(pid=4987, processToken=4987:d961b194-adc6-464b-8f70-68fd36d09210
+:3500, version=0.9.10975, socketPath=/run/user/1000/jetbrainsd-766b980c15767f12a17ab05867ff91e4), iteration=1, attempts=1, downtime=919.969677ms
+2026-12-21 11:50:32,372 [ 173407]   INFO - #c.i.s.c.i.StationSocketConnectionLoop - RecentProjects connection successfully established
+2026-12-21 11:50:42,481 [ 183516]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,482 [ 183517]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,483 [ 183518]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,483 [ 183518]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,483 [ 183518]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,483 [ 183518]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:42,667 [ 183702]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,268 [ 190303]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,270 [ 190305]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,271 [ 190306]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,275 [ 190310]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,280 [ 190315]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,280 [ 190315]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,280 [ 190315]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,280 [ 190315]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,280 [ 190315]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:49,625 [ 190660]   WARN - #c.i.u.u.u.DebouncedUpdates - Ignoring queue() call to cancelled UpdateQueue 'tree-grid-size-adjust'
+2026-12-21 11:50:52,611 [ 193646]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Terminal completion: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:50:52,612 [ 193647]   INFO - #c.i.a.f.l.p.AirLoopbackProxyStatePublication - publishing LLM proxy Next Edit: state=Unavailable: JetBrains AI access is not ready
+2026-12-21 11:50:54,312 [ 195347]   INFO - STDOUT - save to /home/nightmare/softiva-rdlc-designer-rider/build/tmp/buildSearchableOptions
+2026-12-21 11:50:55,550 [ 196585]   INFO - c.j.r.p.c.ShellHost#RiderBackend 0 - Request to shutdown host process RiderBackend 0
+2026-12-21 11:51:01,984 [ 203019]   INFO - #c.j.r.p.ReSharperProcessBase - Rider host process has exited by request with exit code 0
+2026-12-21 11:51:02,304 [ 203339]   INFO - #c.i.w.i.i.j.s.JpsGlobalModelSynchronizerImpl - Saving global entities com.intellij.platform.workspace.jps.entities.SdkEntity to files
+2026-12-21 11:51:02,314 [ 203349]   INFO - #c.i.w.i.i.j.s.JpsGlobalModelSynchronizerImpl - Saving global entities com.intellij.platform.workspace.jps.entities.LibraryEntity to files
+2026-12-21 11:51:02,983 [ 204018]   INFO - #c.i.c.ComponentStoreImpl - Saving default projectAgentCommitMessageProject took 121 ms, Encoding took 13 ms, ExternalDependencies took 13 ms, Git.Settings took 37 ms, GitLabOAuthSettings took 13 ms, InspectionProjectProfileManager took 51 ms, JavaScriptLibraryMappings took 14 ms, JsFlowSettings took 22 ms, PublishConfigData took 12 ms, ToolsProjectConfig took 11 ms, VcsManagerConfiguration took 15 ms, YarnPnpManager took 47 ms
+2026-12-21 11:51:03,997 [ 205032]   INFO - #c.i.a.o.PathMacrosImpl - Saved path macros: {BUNDLED_DOTNET_LOCATION=/snap/rider/852/lib/ReSharperHost/linux-x64/dotnet/dotnet, JB_DRIVER_LOCATION=/snap/rider/852/tools/JbMsDriver}
+2026-12-21 11:51:04,437 [ 205472]   INFO - #c.i.c.ComponentStoreImpl - Saving appAbbreviationManager took 21 ms, AcpInstalledOverlayToggles took 37 ms, AgentSessionFolderState took 15 ms, AgentSessionReadState took 28 ms, AgentSessionsWarmSnapshotCache took 28 ms, AirAcpAccountRefusals took 11 ms, AirAcpDeclaredCatalog took 15 ms, AirMigrationJournal took 12 ms, AspNetCodeFoldingSettings took 18 ms, BuiltInServerOptions took 12 ms, CodeInsightSettings took 11 ms, CodeLensSettings took 12 ms, CodeStyleSchemeSettings took 14 ms, CodeStyleSettingsManager took 33 ms, ConsoleFoldingSettings took 11 ms, ConsoleFont took 37 ms, CssEmmetOptions took 73 ms, CsvSettings took 28 ms, DaemonCodeAnalyzerSettings took 12 ms, DatabaseSettings took 54 ms, DateTimeFormatter took 11 ms, DiffSettings took 18 ms, EditorSettings took 26 ms, ExportableFileTemplateSettings took 17 ms, ExtensionsRootType took 11 ms, FeatureUsageStatistics took 164 ms, FileTypeManager took 451 ms, GraziConfig took 13 ms, NextEditSettings took 15 ms, PathMacrosImpl took 12 ms, RiderPerAppToolWindowLayoutV2 took 13 ms, RiderSettingsUpdater took 15 ms, TerminalLocalOptions took 42 ms, TextDiffSettings took 19 ms, Trusted.Paths.Settings took 16 ms, UISettings took 47 ms, XDebuggerSettings took 146 ms, XPathView.XPathViewPlugin took 18 ms
+2026-12-21 11:51:05,181 [ 206216]   INFO - c.j.r.p.c.ShellHost#RiderBackend 0 - Request to shutdown host process RiderBackend 0
+2026-12-21 11:51:05,185 [ 206220]   INFO - c.j.r.p.c.ShellHost#RiderBackend 1 LightweightBackend - Request to shutdown host process RiderBackend 1 LightweightBackend
+2026-12-21 11:51:05,285 [ 206320]   INFO - #c.i.i.s.e.d.ExternalUploadOrchestrator - Statistics. Don't start external uploader because there are no enabled logger providers
+2026-12-21 11:51:06,544 [ 207579]   INFO - #c.i.o.f.i.FileTypeDetectionService - 452 auto-detected files. Detection took 610 ms
+2026-12-21 11:51:06,782 [ 207817]   WARN - #c.i.s.c.i.StationSocketConnectionLoop - RecentProjects connection failed with exception
+io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(Object, ChannelPromise)(Unknown Source)
+2026-12-21 11:51:07,038 [ 208073]   INFO - #o.j.i.BuiltInServer - web server stopped
+2026-12-21 11:51:07,194 [ 208229]   WARN - #c.i.u.n.AppShutdownProxySelector - network access during/after app shutdown
+java.lang.Throwable
+	at com.intellij.util.net.AppShutdownProxySelector.select(JdkProxyProvider.kt:153)
+	at java.net.http/jdk.internal.net.http.HttpRequestImpl.retrieveProxy(HttpRequestImpl.java:312)
+	at java.net.http/jdk.internal.net.http.HttpRequestImpl.<init>(HttpRequestImpl.java:131)
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.sendAsync(HttpClientImpl.java:982)
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:901)
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133)
+	at com.jetbrains.fus.reporting.jvm.JvmHttpClient.get(JvmHttpClient.kt:131)
+	at com.jetbrains.fus.reporting.defaults.metadata.AbstractMetadataFileUpdater.getNewestFile$lambda$0(AbstractMetadataFileUpdater.kt:54)
+	at com.jetbrains.fus.reporting.defaults.metadata.AbstractMetadataFileUpdater.getNewestFile(AbstractMetadataFileUpdater.kt:68)
+	at com.jetbrains.fus.reporting.defaults.metadata.AbstractMetadataFileUpdater.getNewestFile(AbstractMetadataFileUpdater.kt:49)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.updateDictionariesWithRemoteFiles$lambda$0(DictionaryFileUpdater.kt:268)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.safeCallDictionarySupplier(DictionaryFileUpdater.kt:161)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.updateDictionariesByDictionaryList(DictionaryFileUpdater.kt:129)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.updateDictionariesWithRemoteFiles(DictionaryFileUpdater.kt:260)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.update(DictionaryFileUpdater.kt:69)
+	at com.jetbrains.fus.reporting.defaults.DefaultMetadataStorage.updateDictionaries(DefaultMetadataStorage.kt:158)
+	at com.jetbrains.fus.reporting.defaults.DefaultMetadataStorage.access$updateDictionaries(DefaultMetadataStorage.kt:64)
+	at com.jetbrains.fus.reporting.defaults.DefaultMetadataStorage$updateScheduler$2.invoke(DefaultMetadataStorage.kt:114)
+	at com.jetbrains.fus.reporting.defaults.DefaultMetadataStorage$updateScheduler$2.invoke(DefaultMetadataStorage.kt:114)
+	at com.jetbrains.fus.reporting.defaults.scheduler.UpdateScheduler$scheduledUpdate$1.invokeSuspend(UpdateScheduler.kt:35)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.SoftLimitedDispatcher$Worker.run(SoftLimitedDispatcher.kt:171)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:725)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:1277)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:890)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:877)
+2026-12-21 11:51:07,336 [ 208371]   INFO - #c.j.r.e.EditorsSynchronizer - Lightweight backend is disabled, shutting down lightweight backends...
+2026-12-21 11:51:07,403 [ 208438]   WARN - #c.i.u.n.AppShutdownProxySelector - network access during/after app shutdown
+java.lang.Throwable
+	at com.intellij.util.net.AppShutdownProxySelector.select(JdkProxyProvider.kt:153)
+	at java.net.http/jdk.internal.net.http.HttpRequestImpl.retrieveProxy(HttpRequestImpl.java:312)
+	at java.net.http/jdk.internal.net.http.HttpRequestImpl.<init>(HttpRequestImpl.java:131)
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.sendAsync(HttpClientImpl.java:982)
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:901)
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133)
+	at com.jetbrains.fus.reporting.jvm.JvmHttpClient.lastModified(JvmHttpClient.kt:180)
+	at com.jetbrains.fus.reporting.defaults.metadata.AbstractMetadataFileUpdater.getLastModifiedOnServer(AbstractMetadataFileUpdater.kt:27)
+	at com.jetbrains.fus.reporting.defaults.metadata.AbstractMetadataFileUpdater.getNewestFile(AbstractMetadataFileUpdater.kt:52)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.updateDictionariesWithRemoteFiles$lambda$0(DictionaryFileUpdater.kt:268)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.safeCallDictionarySupplier(DictionaryFileUpdater.kt:161)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.updateDictionariesByDictionaryList(DictionaryFileUpdater.kt:129)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.updateDictionariesWithRemoteFiles(DictionaryFileUpdater.kt:260)
+	at com.jetbrains.fus.reporting.defaults.metadata.DictionaryFileUpdater.update(DictionaryFileUpdater.kt:69)
+	at com.jetbrains.fus.reporting.defaults.DefaultMetadataStorage.updateDictionaries(DefaultMetadataStorage.kt:158)
+	at com.jetbrains.fus.reporting.defaults.DefaultMetadataStorage.access$updateDictionaries(DefaultMetadataStorage.kt:64)
+	at com.jetbrains.fus.reporting.defaults.DefaultMetadataStorage$updateScheduler$2.invoke(DefaultMetadataStorage.kt:114)
+	at com.jetbrains.fus.reporting.defaults.DefaultMetadataStorage$updateScheduler$2.invoke(DefaultMetadataStorage.kt:114)
+	at com.jetbrains.fus.reporting.defaults.scheduler.UpdateScheduler$scheduledUpdate$1.invokeSuspend(UpdateScheduler.kt:35)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.SoftLimitedDispatcher$Worker.run(SoftLimitedDispatcher.kt:171)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:725)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:1277)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:890)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:877)
+2026-12-21 11:51:07,424 [ 208459]   WARN - #c.i.u.n.AppShutdownProxySelector - network access during/after app shutdown
+java.lang.Throwable
+	at com.intellij.util.net.AppShutdownProxySelector.select(JdkProxyProvider.kt:153)
+	at io.ktor.client.engine.cio.Proxy_jvmKt.lookupGlobalProxy(Proxy.jvm.kt:25)
+	at io.ktor.client.engine.cio.CIOEngine.selectEndpoint(CIOEngine.kt:120)
+	at io.ktor.client.engine.cio.CIOEngine.execute(CIOEngine.kt:87)
+	at io.ktor.client.engine.HttpClientEngine$executeWithinCallContext$2.invokeSuspend(HttpClientEngine.kt:180)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.SoftLimitedDispatcher$Worker.run(SoftLimitedDispatcher.kt:171)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:725)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:1277)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:890)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:877)
+2026-12-21 11:51:07,613 [ 208648]   WARN - #c.i.u.n.AppShutdownProxySelector - Suppressed a frequent exception logged for the 2nd time: null
+2026-12-21 11:51:07,731 [ 208766]   INFO - #c.j.r.p.ReSharperProcessBase - Rider host process has exited by request with exit code 0
+2026-12-21 11:51:07,742 [ 208777]   INFO - c.j.r.f.S.Server - FrontendToBackend: start terminating lifetime
+2026-12-21 11:51:07,744 [ 208779]   INFO - c.j.r.f.S.Server - FrontendToBackend: termination finished
+2026-12-21 11:51:07,793 [ 208828]   WARN - #c.i.u.n.AppShutdownProxySelector - Suppressed a frequent exception logged for the 2nd time: null
+2026-12-21 11:51:08,087 [ 209122]   INFO - c.j.r.f.S.Server - FrontendToBackend: start terminating lifetime
+2026-12-21 11:51:08,591 [ 209626]   INFO - c.j.r.f.S.Server - FrontendToBackend: termination finished
+2026-12-21 11:51:08,840 [ 209875]   INFO - #c.i.u.i.FileBasedIndexImpl - Index dispose started
+2026-12-21 11:51:09,008 [ 210043]   INFO - #c.i.p.s.StubIndexImpl - StubIndexExtension-s were unloaded
+2026-12-21 11:51:09,009 [ 210044]   INFO - #c.i.p.s.SerializationManagerImpl - Start shutting down /home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/system/index/rep.names
+2026-12-21 11:51:09,009 [ 210044]   INFO - #c.i.p.s.SerializationManagerImpl - Finished shutting down /home/nightmare/softiva-rdlc-designer-rider/build/idea-sandbox/RD-2026.3.2/system/index/rep.names
+2026-12-21 11:51:09,011 [ 210046]   INFO - #c.i.u.i.FileBasedIndexImpl - Index dispose completed in 172ms.
+2026-12-21 11:51:09,174 [ 210209]   INFO - #c.i.o.v.n.p.PersistentFSImpl - VFS disconnect started
+2026-12-21 11:51:09,179 [ 210214]   INFO - #c.i.o.v.n.p.FSRecordsImpl - VFS closing
+2026-12-21 11:51:09,197 [ 210232]   INFO - #c.i.o.v.n.p.PersistentFSImpl - VFS disconnect completed in 22 ms.
+2026-12-21 11:51:09,353 [ 210388]   INFO - #c.i.p.i.b.AppStarter - ------------------------------------------------------ IDE SHUTDOWN ------------------------------------------------------

@@ -1,0 +1,2 @@
+{"id":"preferences.keymap","name":"|b|messages.KeyMapBundle|k|keymap.display.name|","entries":[{"hit":"|b|messages.LocalAppsBundle|k|action.Air.LocalApps.RevokeGrants.description|","path":"ActionManager"},{"hit":"|b|messages.LocalAppsBundle|k|action.Air.LocalApps.RevokeGrants.text|","path":"ActionManager"}]}
+{"id":"com.intellij.air.settings.localApps","name":"|b|messages.LocalAppsBundle|k|local.apps.grants.page|","entries":[{"hit":"|b|messages.LocalAppsBundle|k|local.apps.grants.page|"}]}

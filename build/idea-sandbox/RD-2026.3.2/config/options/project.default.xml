@@ -1,0 +1,34 @@
+<application>
+  <component name="ProjectManager">
+    <defaultProject>
+      <component name="AgentCommitMessageProject"><![CDATA[{}]]></component>
+      <component name="CMakeSettings">
+        <configurations />
+      </component>
+      <component name="Encoding" addBOMForNewFiles="with BOM under Windows, with no BOM otherwise" />
+      <component name="GitLabOAuthSettings"><![CDATA[{}]]></component>
+      <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+      <component name="PropertiesComponent"><![CDATA[{}]]></component>
+      <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
+      <component name="XSLT-Support.FileAssociations.UIState">
+        <expand />
+        <select />
+      </component>
+      <component name="masterDetails">
+        <states>
+          <state key="ScopeChooserConfigurable.UI">
+            <settings>
+              <splitter-proportions>
+                <option name="proportions">
+                  <list>
+                    <option value="0.2" />
+                  </list>
+                </option>
+              </splitter-proportions>
+            </settings>
+          </state>
+        </states>
+      </component>
+    </defaultProject>
+  </component>
+</application>

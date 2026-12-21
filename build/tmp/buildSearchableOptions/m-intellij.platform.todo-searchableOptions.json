@@ -1,0 +1,1 @@
+{"id":"preferences.keymap","name":"|b|messages.KeyMapBundle|k|keymap.display.name|","entries":[{"hit":"|b|messages.IdeBundle|k|action.flatten.view|","path":"ActionManager"},{"hit":"|b|messages.IdeBundle|k|action.group.by.modules|","path":"ActionManager"},{"hit":"|b|messages.IdeBundle|k|action.group.by.packages|","path":"ActionManager"}]}

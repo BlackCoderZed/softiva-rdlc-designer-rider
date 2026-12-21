@@ -1,0 +1,2 @@
+{"id":"preferences.keymap","name":"|b|messages.KeyMapBundle|k|keymap.display.name|","entries":[{"hit":"|b|messages.ActionsBundle|k|action.CompileDirty.text|","path":"ActionManager"},{"hit":"|b|messages.ActionsBundle|k|action.CompileProject.text|","path":"ActionManager"}]}
+{"id":"CLionExternalConfigurable","name":"|b|messages.CLionExecutionBundle|k|external.configurable.name|","entries":[{"hit":"|b|messages.CLionExecutionBundle|k|external.configurable.name|"}]}

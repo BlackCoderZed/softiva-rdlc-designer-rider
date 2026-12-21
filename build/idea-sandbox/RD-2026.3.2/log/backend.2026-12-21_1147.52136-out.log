@@ -1,0 +1,25 @@
+Rider Entry Point...
+11:47:49.500 |I| --LOGLOG--                     | .NET TP Worker:6               | Initializing LogManager with path=/snap/rider/852/bin/backend-log.xml, subconfiguration=Debug
+
+11:47:49.624 |I| --LOGLOG--                     | .NET TP Worker:6               | Reconfigure logger, ReadBinary=[True], Subconf=[Debug], Xml=/snap/rider/852/bin/backend-log.xml
+
+11:47:50.030 |V| --LOGLOG--                     | .NET TP Worker:6               | LogLog.SeverityFilter: INFO -> VERBOSE
+
+11:47:50.076 |V| --LOGLOG:NativeMemoryPool--    | .NET TP Worker:6               | New memory block allocated, size: 1,048,576 bytes, total allocated blocks: 0, used: 0
+
+Running in .NET Core v10.0.15 x64 runtime
+JetBrains Rider 2026.3.2 
+11:47:50.511 |I| --LOGLOG--                     | .NET TP Worker:6               | Added omnipresent logger with type [JetBrains.Util.Console.ConsoleLoggerListener] and level [INFO]
+
+11:47:50.518 |I| --LOGLOG--                     | JetPool(S) #1:13               | Added omnipresent logger with type [JetBrains.UI.Application.LogEventListener] and level [INFO]. Filters: <len=1>[BurstFilter[level=ERROR, lastburst=0, rates=0]]
+
+11:47:54.023 |V| --LOGLOG:NativeMemoryPool--    | JetPool(S) #2:14               | New memory block allocated, size: 1,048,576 bytes, total allocated blocks: 1, used: 1
+
+JetBrains Rider 2026.3.2
+Running on x64 OS in x64 architecture, .NET 10.0.15 under Ubuntu 26.04.1 LTS
+11:48:08.900 |I| --LOGLOG--                     | Rider.BackendHost.Main:4       | Removed omnipresent logger with type [JetBrains.Util.Console.ConsoleLoggerListener] and level [INFO]
+
+11:48:08.900 |I| --LOGLOG--                     | Rider.BackendHost.Main:4       | Added omnipresent logger with type [JetBrains.Rider.Backend.Features.Loggers.RiderNullLoggerListener] and level [WARN]
+
+11:48:08.900 |I| --LOGLOG--                     | Rider.BackendHost.Main:4       | Added omnipresent logger with type [JetBrains.Rider.Backend.Features.Loggers.LoggerHost] and level [INFO]
+

@@ -1,0 +1,12 @@
+Created-By: Gradle 8.11.1
+Version: 0.2.0
+Build-JVM: 21.0.13.1 (Amazon.com Inc. 21.0.13.1+2-LTS)
+Build-OS: Linux 7.0.0-48-generic amd64
+Build-Plugin: IntelliJ Platform Gradle Plugin
+Build-Plugin-Version: 2.7.1
+Platform-Type: RD
+Platform-Version: 2026.3.2
+Platform-Build: 263.9005.99
+Kotlin-Available: true
+Kotlin-Stdlib-Bundled: false
+Kotlin-Version: 2.4.0

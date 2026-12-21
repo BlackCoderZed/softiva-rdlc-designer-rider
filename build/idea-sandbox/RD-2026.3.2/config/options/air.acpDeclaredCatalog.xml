@@ -1,0 +1,9 @@
+<application>
+  <component name="AirAcpDeclaredCatalog"><![CDATA[{
+  "installedAcpIds": [
+    "acp.registry.codex-acp",
+    "acp.registry.github-copilot",
+    "acp.registry.junie"
+  ]
+}]]></component>
+</application>

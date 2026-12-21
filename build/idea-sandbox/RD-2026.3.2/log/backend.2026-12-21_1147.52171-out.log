@@ -1,0 +1,27 @@
+Rider Entry Point...
+11:47:53.916 |I| --LOGLOG--                     | .NET TP Worker:5               | Initializing LogManager with path=/snap/rider/852/bin/lightweight-backend-log.xml, subconfiguration=Debug
+
+11:47:54.059 |I| --LOGLOG--                     | .NET TP Worker:5               | Reconfigure logger, ReadBinary=[True], Subconf=[Debug], Xml=/snap/rider/852/bin/lightweight-backend-log.xml
+
+11:47:54.249 |V| --LOGLOG--                     | .NET TP Worker:5               | LogLog.SeverityFilter: INFO -> VERBOSE
+
+11:47:54.311 |V| --LOGLOG:NativeMemoryPool--    | .NET TP Worker:5               | New memory block allocated, size: 1,048,576 bytes, total allocated blocks: 0, used: 0
+
+11:47:54.453 |V| --LOGLOG:NativeMemoryPool--    | JetPool Manager:11             | New memory block allocated, size: 1,048,576 bytes, total allocated blocks: 1, used: 1
+
+Running in .NET Core v10.0.15 x64 runtime
+JetBrains Rider 2026.3.2 
+11:47:54.634 |I| --LOGLOG--                     | JetPool(S) #1:12               | Added omnipresent logger with type [JetBrains.Util.Console.ConsoleLoggerListener] and level [INFO]
+
+11:47:54.656 |I| --LOGLOG--                     | JetPool(S) #1:12               | Added omnipresent logger with type [JetBrains.UI.Application.LogEventListener] and level [INFO]. Filters: <len=1>[BurstFilter[level=ERROR, lastburst=4, rates=0]]
+
+11:47:57.139 |V| --LOGLOG:NativeMemoryPool--    | JetPool(S) #1:12               | New memory block allocated, size: 1,048,576 bytes, total allocated blocks: 2, used: 2
+
+JetBrains Rider 2026.3.2
+Running on x64 OS in x64 architecture, .NET 10.0.15 under Ubuntu 26.04.1 LTS
+11:48:13.840 |I| --LOGLOG--                     | :1                             | Removed omnipresent logger with type [JetBrains.Util.Console.ConsoleLoggerListener] and level [INFO]
+
+11:48:13.841 |I| --LOGLOG--                     | :1                             | Added omnipresent logger with type [JetBrains.Rider.Backend.Features.Loggers.RiderNullLoggerListener] and level [WARN]
+
+11:48:13.841 |I| --LOGLOG--                     | :1                             | Added omnipresent logger with type [JetBrains.Rider.Backend.Features.Loggers.LoggerHost] and level [INFO]
+

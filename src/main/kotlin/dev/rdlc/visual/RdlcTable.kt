@@ -136,7 +136,7 @@ internal fun RdlcModel.createTable(element: Element, width: Double, height: Doub
     val columnsHierarchy = element.append("TablixColumnHierarchy").append("TablixMembers")
     repeat(3) { columnsHierarchy.append("TablixMember") }
     val rowHierarchy = element.append("TablixRowHierarchy").append("TablixMembers")
-    rowHierarchy.append("TablixMember").put("KeepWithGroup", "After")
+    rowHierarchy.append("TablixMember").apply { put("KeepWithGroup", "After"); put("RepeatOnNewPage", "true") }
     rowHierarchy.append("TablixMember").append("Group").setAttribute("Name", uniqueName("Details"))
     datasets.firstOrNull()?.let { element.put("DataSetName", it) }
 }

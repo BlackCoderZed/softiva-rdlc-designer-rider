@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.rdlc.visual.ExecutionTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-21T18:09:04" hostname="midnight" time="16.662">
+  <properties/>
+  <testcase name="matrixHierarchyEditingKeepsLeavesAndMetadata()" classname="dev.rdlc.visual.ExecutionTest" time="0.176"/>
+  <testcase name="rejectsMismatchedDataWithUsefulError()" classname="dev.rdlc.visual.ExecutionTest" time="0.336"/>
+  <testcase name="expressionProcessingGroupsPageBreaksAndPdfPreview()" classname="dev.rdlc.visual.ExecutionTest" time="4.855"/>
+  <testcase name="jsonDataAndOfficeExports()" classname="dev.rdlc.visual.ExecutionTest" time="11.292"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

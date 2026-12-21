@@ -4,7 +4,8 @@
     <vendor>RDLC Visual Designer</vendor>
     <description><![CDATA[
         Edit RDLC files alongside XML in Rider. Draw report items, format text and tablix cells,
-        place fields from Report Data, edit the report definition and preview a sample layout.
+        manage nested groups, query databases, design maps and gauges, and drill through paginated ReportViewer previews.
+        Report execution requires Linux x64, .NET 10, bubblewrap and Poppler.
     ]]></description>
     <depends>com.intellij.modules.rider</depends>
     <extensions defaultExtensionNs="com.intellij">

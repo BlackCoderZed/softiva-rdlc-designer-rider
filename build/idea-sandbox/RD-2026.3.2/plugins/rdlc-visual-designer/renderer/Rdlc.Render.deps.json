@@ -1,0 +1,598 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0/linux-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {},
+    ".NETCoreApp,Version=v10.0/linux-x64": {
+      "Rdlc.Render/1.0.0": {
+        "dependencies": {
+          "TCS.RdlCore": "1.0.0",
+          "Microsoft.ReportViewer.NETCore": "1.0.0.0"
+        },
+        "runtime": {
+          "Rdlc.Render.dll": {}
+        }
+      },
+      "ClosedXML/0.105.1": {
+        "dependencies": {
+          "ClosedXML.Parser": "2.0.0",
+          "DocumentFormat.OpenXml": "3.1.1",
+          "ExcelNumberFormat": "1.1.0",
+          "RBush.Signed": "4.0.0",
+          "SixLabors.Fonts": "1.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/ClosedXML.dll": {
+            "assemblyVersion": "0.105.1.0",
+            "fileVersion": "0.105.1.0"
+          }
+        }
+      },
+      "ClosedXML.Parser/2.0.0": {
+        "runtime": {
+          "lib/netstandard2.1/ClosedXML.Parser.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DocumentFormat.OpenXml/3.1.1": {
+        "dependencies": {
+          "DocumentFormat.OpenXml.Framework": "3.1.1"
+        },
+        "runtime": {
+          "lib/net8.0/DocumentFormat.OpenXml.dll": {
+            "assemblyVersion": "3.1.1.0",
+            "fileVersion": "3.1.1.0"
+          }
+        }
+      },
+      "DocumentFormat.OpenXml.Framework/3.1.1": {
+        "dependencies": {
+          "System.IO.Packaging": "10.0.14"
+        },
+        "runtime": {
+          "lib/net8.0/DocumentFormat.OpenXml.Framework.dll": {
+            "assemblyVersion": "3.1.1.0",
+            "fileVersion": "3.1.1.0"
+          }
+        }
+      },
+      "ExcelNumberFormat/1.1.0": {
+        "runtime": {
+          "lib/netstandard2.0/ExcelNumberFormat.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.0.0"
+          }
+        }
+      },
+      "HarfBuzzSharp/14.2.1.400": {
+        "runtime": {
+          "lib/net10.0/HarfBuzzSharp.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "14.2.1.400"
+          }
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.Linux/14.2.1.400": {
+        "native": {
+          "runtimes/linux-x64/native/libHarfBuzzSharp.so": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Common/5.9.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.CodeAnalysis.dll": {
+            "assemblyVersion": "5.9.0.0",
+            "fileVersion": "5.900.26.35703"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.VisualBasic/5.9.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "5.9.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.CodeAnalysis.VisualBasic.dll": {
+            "assemblyVersion": "5.9.0.0",
+            "fileVersion": "5.900.26.35703"
+          }
+        }
+      },
+      "Microsoft.Extensions.ObjectPool/10.0.13": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.ObjectPool.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1326.50504"
+          }
+        }
+      },
+      "Microsoft.Win32.SystemEvents/10.0.14": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Win32.SystemEvents.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          }
+        }
+      },
+      "OpenMcdf/3.4.0": {
+        "runtime": {
+          "lib/net10.0/OpenMcdf.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0"
+          }
+        }
+      },
+      "RBush.Signed/4.0.0": {
+        "runtime": {
+          "lib/net8.0/RBush.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "SixLabors.Fonts/1.0.0": {
+        "runtime": {
+          "lib/netcoreapp3.1/SixLabors.Fonts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp/4.154.0": {
+        "runtime": {
+          "lib/net10.0/SkiaSharp.dll": {
+            "assemblyVersion": "4.154.0.0",
+            "fileVersion": "4.154.0.0"
+          }
+        }
+      },
+      "SkiaSharp.HarfBuzz/4.154.0": {
+        "dependencies": {
+          "HarfBuzzSharp": "14.2.1.400",
+          "SkiaSharp": "4.154.0"
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.HarfBuzz.dll": {
+            "assemblyVersion": "4.154.0.0",
+            "fileVersion": "4.154.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Linux/4.154.0": {
+        "native": {
+          "runtimes/linux-x64/native/libSkiaSharp.so": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "System.CodeDom/10.0.14": {
+        "runtime": {
+          "lib/net10.0/System.CodeDom.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          }
+        }
+      },
+      "System.Drawing.Common/10.0.14": {
+        "dependencies": {
+          "Microsoft.Win32.SystemEvents": "10.0.14"
+        },
+        "runtime": {
+          "lib/net10.0/System.Drawing.Common.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          },
+          "lib/net10.0/System.Private.Windows.Core.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          },
+          "lib/net10.0/System.Private.Windows.GdiPlus.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          }
+        }
+      },
+      "System.Formats.Nrbf/10.0.14": {
+        "runtime": {
+          "lib/net10.0/System.Formats.Nrbf.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          }
+        }
+      },
+      "System.IO.Packaging/10.0.14": {
+        "runtime": {
+          "lib/net10.0/System.IO.Packaging.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          }
+        }
+      },
+      "System.Resources.Extensions/10.0.14": {
+        "dependencies": {
+          "System.Formats.Nrbf": "10.0.14"
+        },
+        "runtime": {
+          "lib/net10.0/System.Resources.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/10.0.14": {
+        "runtime": {
+          "lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          }
+        }
+      },
+      "System.Security.Cryptography.Xml/10.0.14": {
+        "dependencies": {
+          "System.Security.Cryptography.Pkcs": "10.0.14"
+        },
+        "runtime": {
+          "lib/net10.0/System.Security.Cryptography.Xml.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326"
+          }
+        }
+      },
+      "System.ServiceModel.Http/10.1.0": {
+        "dependencies": {
+          "System.ServiceModel.Primitives": "10.1.0"
+        },
+        "runtime": {
+          "lib/net10.0/System.ServiceModel.Http.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601"
+          }
+        }
+      },
+      "System.ServiceModel.Primitives/10.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.ObjectPool": "10.0.13",
+          "System.Security.Cryptography.Xml": "10.0.14"
+        },
+        "runtime": {
+          "lib/net10.0/System.ServiceModel.Duplex.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601"
+          },
+          "lib/net10.0/System.ServiceModel.Primitives.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601"
+          },
+          "lib/net10.0/System.ServiceModel.Security.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601"
+          },
+          "lib/net10.0/System.ServiceModel.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.100.26.51601"
+          }
+        }
+      },
+      "Microsoft.ReportViewer.Common/1.0.0": {
+        "dependencies": {
+          "ClosedXML": "0.105.1",
+          "HarfBuzzSharp": "14.2.1.400",
+          "HarfBuzzSharp.NativeAssets.Linux": "14.2.1.400",
+          "Microsoft.CodeAnalysis.VisualBasic": "5.9.0",
+          "Microsoft.ReportViewer.DataVisualization": "1.0.0",
+          "Microsoft.ReportViewer.ProcessingObjectModel": "1.0.0",
+          "OpenMcdf": "3.4.0",
+          "SkiaSharp": "4.154.0",
+          "SkiaSharp.HarfBuzz": "4.154.0",
+          "SkiaSharp.NativeAssets.Linux": "4.154.0",
+          "System.CodeDom": "10.0.14",
+          "System.IO.Packaging": "10.0.14"
+        },
+        "runtime": {
+          "Microsoft.ReportViewer.Common.dll": {
+            "assemblyVersion": "15.0.0.0",
+            "fileVersion": "15.0.1404.0"
+          }
+        },
+        "resources": {
+          "de/Microsoft.ReportViewer.Common.resources.dll": {
+            "locale": "de"
+          },
+          "es/Microsoft.ReportViewer.Common.resources.dll": {
+            "locale": "es"
+          },
+          "fr/Microsoft.ReportViewer.Common.resources.dll": {
+            "locale": "fr"
+          },
+          "it/Microsoft.ReportViewer.Common.resources.dll": {
+            "locale": "it"
+          },
+          "ja/Microsoft.ReportViewer.Common.resources.dll": {
+            "locale": "ja"
+          },
+          "ko/Microsoft.ReportViewer.Common.resources.dll": {
+            "locale": "ko"
+          },
+          "pt/Microsoft.ReportViewer.Common.resources.dll": {
+            "locale": "pt"
+          },
+          "zh-Hans/Microsoft.ReportViewer.Common.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "zh-Hant/Microsoft.ReportViewer.Common.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.ReportViewer.DataVisualization/1.0.0": {
+        "dependencies": {
+          "SkiaSharp": "4.154.0",
+          "SkiaSharp.NativeAssets.Linux": "4.154.0",
+          "System.Drawing.Common": "10.0.14",
+          "System.Resources.Extensions": "10.0.14"
+        },
+        "runtime": {
+          "Microsoft.ReportViewer.DataVisualization.dll": {
+            "assemblyVersion": "15.0.0.0",
+            "fileVersion": "15.0.1404.0"
+          }
+        }
+      },
+      "Microsoft.ReportViewer.ProcessingObjectModel/1.0.0": {
+        "runtime": {
+          "Microsoft.ReportViewer.ProcessingObjectModel.dll": {
+            "assemblyVersion": "15.0.0.0",
+            "fileVersion": "15.0.1404.0"
+          }
+        }
+      },
+      "TCS.RdlCore/1.0.0": {
+        "dependencies": {
+          "HarfBuzzSharp": "14.2.1.400",
+          "HarfBuzzSharp.NativeAssets.Linux": "14.2.1.400",
+          "Microsoft.ReportViewer.Common": "1.0.0",
+          "Microsoft.ReportViewer.DataVisualization": "1.0.0",
+          "Microsoft.ReportViewer.ProcessingObjectModel": "1.0.0",
+          "SkiaSharp": "4.154.0",
+          "SkiaSharp.HarfBuzz": "4.154.0",
+          "SkiaSharp.NativeAssets.Linux": "4.154.0",
+          "System.Security.Cryptography.Xml": "10.0.14",
+          "System.ServiceModel.Http": "10.1.0"
+        },
+        "runtime": {
+          "Microsoft.ReportViewer.NETCore.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Microsoft.ReportViewer.NETCore/1.0.0.0": {
+        "runtime": {
+          "Microsoft.ReportViewer.NETCore.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Rdlc.Render/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ClosedXML/0.105.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X1ruIP9h2FBEK7jmO0peq3s6/Zqt5ve5a9f9kn6WUjdsUWvGbQlqxuGLz822xuFLlmnSeAfWFTGeX/tZlmAt+g==",
+      "path": "closedxml/0.105.1",
+      "hashPath": "closedxml.0.105.1.nupkg.sha512"
+    },
+    "ClosedXML.Parser/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ngTqjYreDYNytG1W5d3ewHsw0ukmmrgV7EKnS4/40rXoYZGt07jrBvo+N+GxT49rcageUMUiprV0jYT4nwVBHQ==",
+      "path": "closedxml.parser/2.0.0",
+      "hashPath": "closedxml.parser.2.0.0.nupkg.sha512"
+    },
+    "DocumentFormat.OpenXml/3.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2z9QBzeTLNNKWM9SaOSDMegfQk/7hDuElOsmF77pKZMkFRP/GHA/W/4yOAQD9kn15N/FsFxHn3QVYkatuZghiA==",
+      "path": "documentformat.openxml/3.1.1",
+      "hashPath": "documentformat.openxml.3.1.1.nupkg.sha512"
+    },
+    "DocumentFormat.OpenXml.Framework/3.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6APEp/ElZV58S/4v8mf4Ke3ONEDORs64MqdD64Z7wWpcHANB9oovQsGIwtqjnKihulOj7T0a6IxHIHOfMqKOng==",
+      "path": "documentformat.openxml.framework/3.1.1",
+      "hashPath": "documentformat.openxml.framework.3.1.1.nupkg.sha512"
+    },
+    "ExcelNumberFormat/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-R3BVHPs9O+RkExbZYTGT0+9HLbi8ZrNij1Yziyw6znd3J7P3uoIR07uwTLGOogtz1p6+0sna66eBoXu7tBiVQA==",
+      "path": "excelnumberformat/1.1.0",
+      "hashPath": "excelnumberformat.1.1.0.nupkg.sha512"
+    },
+    "HarfBuzzSharp/14.2.1.400": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bKheya17n66M8Brv9ZkxuB1oFcrm8QRZyJr1Py37lBFGf5GiJH2Mxy0QbBGQGm2rpVAIaKm4kZOlXGvtwuKpTQ==",
+      "path": "harfbuzzsharp/14.2.1.400",
+      "hashPath": "harfbuzzsharp.14.2.1.400.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.Linux/14.2.1.400": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4o7cnbo+EMjkjPEaCsFcjk7cDFQqPdW8CrYBKtAowMBKZDGH5TcUlGNOXHdNvUtRAQp7BPfqxTsL/WfvzyrQPQ==",
+      "path": "harfbuzzsharp.nativeassets.linux/14.2.1.400",
+      "hashPath": "harfbuzzsharp.nativeassets.linux.14.2.1.400.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Common/5.9.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IYaIaUWdIx539AReKZOBEqTskFusZfCh/wFSPilDvCn5Say8MegLw2LONcSIcVy+v3Gzv53qYBspgvBGSErfbQ==",
+      "path": "microsoft.codeanalysis.common/5.9.0",
+      "hashPath": "microsoft.codeanalysis.common.5.9.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.VisualBasic/5.9.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Z+MbJE5QLzgU1gt7q7HSQQ2LN6n3gewv/Evfp/Ya8VXd5pGeyFVEQpXbDsM6tuJJZ5eOQ/6q2wBV3rqMzpKG7g==",
+      "path": "microsoft.codeanalysis.visualbasic/5.9.0",
+      "hashPath": "microsoft.codeanalysis.visualbasic.5.9.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.ObjectPool/10.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NX3bhcc0WitPKAVc9Zfi8jeEPClhfEmobUJM4a4bkWhJcBt5IWg6lCrItUoFy4whLjU+atXktURYCweQlR7wfg==",
+      "path": "microsoft.extensions.objectpool/10.0.13",
+      "hashPath": "microsoft.extensions.objectpool.10.0.13.nupkg.sha512"
+    },
+    "Microsoft.Win32.SystemEvents/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-axfieK5mj+uS/wLYl0dhlRFWdNP1iKHhx/M6DZNXPCSve7q4TCogw//W6BWGsYhnWuSw55aqheHE0a8l8s1oTw==",
+      "path": "microsoft.win32.systemevents/10.0.14",
+      "hashPath": "microsoft.win32.systemevents.10.0.14.nupkg.sha512"
+    },
+    "OpenMcdf/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HO/oY3oEUJw1DEcjSxR/dMEhYbJ/psUH1mZ0OFDhqrDaZg/kEPc4Go1U7eRjYgEgsEqujYueE+0+A67VlttemQ==",
+      "path": "openmcdf/3.4.0",
+      "hashPath": "openmcdf.3.4.0.nupkg.sha512"
+    },
+    "RBush.Signed/4.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aP5KQxL5RnFNGW1f0euYVBfCatkLw5iEzMRJcXKq8LWWP4Cp3+qoSq1tDDL2vvJ2rM0ychmVMa2VaEKLS6uX4w==",
+      "path": "rbush.signed/4.0.0",
+      "hashPath": "rbush.signed.4.0.0.nupkg.sha512"
+    },
+    "SixLabors.Fonts/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LFQsCZlV0xlUyXAOMUo5kkSl+8zAQXXbbdwWchtk0B4o7zotZhQsQOcJUELGHdfPfm/xDAsz6hONAuV25bJaAg==",
+      "path": "sixlabors.fonts/1.0.0",
+      "hashPath": "sixlabors.fonts.1.0.0.nupkg.sha512"
+    },
+    "SkiaSharp/4.154.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-R3BuszJ3tUFmni37nZIRawXL0yx+XHyx7xi1716/0TybuEQFhnBx48Ig3rFpeVFQVytpGpJZZ+NLW9d9UPG7EA==",
+      "path": "skiasharp/4.154.0",
+      "hashPath": "skiasharp.4.154.0.nupkg.sha512"
+    },
+    "SkiaSharp.HarfBuzz/4.154.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Fk7ubkK643kSmaeZ5+aGwBUarUyY5CMZBvHJznJ8D1kknFPpqvekTHSPRwy9tiBKh+/rsWs9eg2Mik4oqlQ4fA==",
+      "path": "skiasharp.harfbuzz/4.154.0",
+      "hashPath": "skiasharp.harfbuzz.4.154.0.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Linux/4.154.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OCnXgj54PXqd0S9FXbOUIlJEuJF4SWKK/rr5R2KnixaUayLQDNu3W/g0vOeFapxarO/LxmYIvC+nx2arxNjiiQ==",
+      "path": "skiasharp.nativeassets.linux/4.154.0",
+      "hashPath": "skiasharp.nativeassets.linux.4.154.0.nupkg.sha512"
+    },
+    "System.CodeDom/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oJYTzyBcc2g06mU699LaJfm964mdlFg6l7BPeqdu8bmK6Fdy9fL9BWugGsZAqWtjnNWp4tanZZ9DlZwHJmmhgg==",
+      "path": "system.codedom/10.0.14",
+      "hashPath": "system.codedom.10.0.14.nupkg.sha512"
+    },
+    "System.Drawing.Common/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kBe75KgVcm8soY0BPd5vTSLfC5vjd0O1YN6ApsL4qWnQiLUsOQ2k+PjWwraOI7JEp36mksavW/qz/r0NoSzYuQ==",
+      "path": "system.drawing.common/10.0.14",
+      "hashPath": "system.drawing.common.10.0.14.nupkg.sha512"
+    },
+    "System.Formats.Nrbf/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pl9R3NfEKEYnU9Dj74AKRpe3tFQEA4tcLepHLOUQVT2vAyTW6E+WeKS3+JydxYnig4hXtLOrLNDcBkUNzm+9FA==",
+      "path": "system.formats.nrbf/10.0.14",
+      "hashPath": "system.formats.nrbf.10.0.14.nupkg.sha512"
+    },
+    "System.IO.Packaging/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wCHQ/0zZ3N+6mUFPhFwt5CAkBUXwx4gxqemlLGjMac/djyaC40YwaEEYoOJLHrJp/5Q3RsuJZ+WLOCT5PvoqwQ==",
+      "path": "system.io.packaging/10.0.14",
+      "hashPath": "system.io.packaging.10.0.14.nupkg.sha512"
+    },
+    "System.Resources.Extensions/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-omLaXQoAyaXp6U/AdG7JXAITonybgBJN/cajIjpGAvkzC4/Yuu5ECxi2P04pnzEVmNq7NzcZPMQcrLwWdANYbg==",
+      "path": "system.resources.extensions/10.0.14",
+      "hashPath": "system.resources.extensions.10.0.14.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Wz+IgL2xpg8KJ4i2VWj6uz1PmZNu4Q0Ljlwd73P9Vze5NcOBtctLii3itV0PB2MpOqwqDEGfB6RCdv94A4E5yQ==",
+      "path": "system.security.cryptography.pkcs/10.0.14",
+      "hashPath": "system.security.cryptography.pkcs.10.0.14.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Xml/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qpDILpfJvj65+Pvpf5drWq2+mRNSrPffJsRYVQjBmEky+V34W+w2LXDZShq0miitf5qAPKuMAQ3CUaifaS2rrw==",
+      "path": "system.security.cryptography.xml/10.0.14",
+      "hashPath": "system.security.cryptography.xml.10.0.14.nupkg.sha512"
+    },
+    "System.ServiceModel.Http/10.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5V9AKWVw6q3eLBw7OH/pT8vu3azHaQcSauWiNIL7A842WNLycvoZ+ux5ZZ516idgDdIisHg0HRu0ZukdO8EVDg==",
+      "path": "system.servicemodel.http/10.1.0",
+      "hashPath": "system.servicemodel.http.10.1.0.nupkg.sha512"
+    },
+    "System.ServiceModel.Primitives/10.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aFwU1C7xHmHKGt06PMMmaPWIn3RIP/kmF7WuazlTgSMbwDYXW4wIymax+KZegm2VWWljerevIY6m8EW/F/s1rg==",
+      "path": "system.servicemodel.primitives/10.1.0",
+      "hashPath": "system.servicemodel.primitives.10.1.0.nupkg.sha512"
+    },
+    "Microsoft.ReportViewer.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.ReportViewer.DataVisualization/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.ReportViewer.ProcessingObjectModel/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TCS.RdlCore/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.ReportViewer.NETCore/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

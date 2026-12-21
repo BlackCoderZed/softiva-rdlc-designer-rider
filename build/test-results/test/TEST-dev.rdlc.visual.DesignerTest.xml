@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="dev.rdlc.visual.DesignerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-21T16:49:47" hostname="midnight" time="1.759">
+<testsuite name="dev.rdlc.visual.DesignerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-21T18:09:03" hostname="midnight" time="0.739">
   <properties/>
-  <testcase name="preservesNestedRunsAndNamespacedMetadata()" classname="dev.rdlc.visual.DesignerTest" time="0.284"/>
-  <testcase name="blankReportCreationAndRenamePreserveIdentity()" classname="dev.rdlc.visual.DesignerTest" time="0.066"/>
-  <testcase name="mergedCellsHaveOneHitTargetAndInferMissingSize()" classname="dev.rdlc.visual.DesignerTest" time="0.029"/>
-  <testcase name="invalidAndUnsafeXmlDisablesWriteback()" classname="dev.rdlc.visual.DesignerTest" time="0.023"/>
-  <testcase name="canvasDragAndInlineEditingAtZoom()" classname="dev.rdlc.visual.DesignerTest" time="0.65"/>
-  <testcase name="tableStructureCellsAndDataRoundTrip()" classname="dev.rdlc.visual.DesignerTest" time="0.061"/>
-  <testcase name="designerPaintAndDefinitionCatalog()" classname="dev.rdlc.visual.DesignerTest" time="0.584"/>
-  <testcase name="sectionsMarginsAndBandLocalMovement()" classname="dev.rdlc.visual.DesignerTest" time="0.037"/>
+  <testcase name="preservesNestedRunsAndNamespacedMetadata()" classname="dev.rdlc.visual.DesignerTest" time="0.011"/>
+  <testcase name="blankReportCreationAndRenamePreserveIdentity()" classname="dev.rdlc.visual.DesignerTest" time="0.033"/>
+  <testcase name="mergedCellsHaveOneHitTargetAndInferMissingSize()" classname="dev.rdlc.visual.DesignerTest" time="0.016"/>
+  <testcase name="invalidAndUnsafeXmlDisablesWriteback()" classname="dev.rdlc.visual.DesignerTest" time="0.017"/>
+  <testcase name="canvasDragAndInlineEditingAtZoom()" classname="dev.rdlc.visual.DesignerTest" time="0.043"/>
+  <testcase name="tableStructureCellsAndDataRoundTrip()" classname="dev.rdlc.visual.DesignerTest" time="0.026"/>
+  <testcase name="designerPaintAndDefinitionCatalog()" classname="dev.rdlc.visual.DesignerTest" time="0.552"/>
+  <testcase name="sectionsMarginsAndBandLocalMovement()" classname="dev.rdlc.visual.DesignerTest" time="0.029"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

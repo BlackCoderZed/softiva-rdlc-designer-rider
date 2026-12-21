@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="dev.rdlc.visual.RdlcModelTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-21T16:49:49" hostname="midnight" time="0.037">
+<testsuite name="dev.rdlc.visual.RdlcModelTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-21T18:09:21" hostname="midnight" time="0.023">
   <properties/>
-  <testcase name="laysOutHeaderBodyFooterAndTablixCells()" classname="dev.rdlc.visual.RdlcModelTest" time="0.01"/>
-  <testcase name="parsesAndSerializesReportItems()" classname="dev.rdlc.visual.RdlcModelTest" time="0.008"/>
-  <testcase name="parsesReport2016ReportSectionsLayout()" classname="dev.rdlc.visual.RdlcModelTest" time="0.005"/>
-  <testcase name="convertsCommonMeasures()" classname="dev.rdlc.visual.RdlcModelTest" time="0.007"/>
+  <testcase name="laysOutHeaderBodyFooterAndTablixCells()" classname="dev.rdlc.visual.RdlcModelTest" time="0.008"/>
+  <testcase name="parsesAndSerializesReportItems()" classname="dev.rdlc.visual.RdlcModelTest" time="0.003"/>
+  <testcase name="parsesReport2016ReportSectionsLayout()" classname="dev.rdlc.visual.RdlcModelTest" time="0.006"/>
+  <testcase name="convertsCommonMeasures()" classname="dev.rdlc.visual.RdlcModelTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

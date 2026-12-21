@@ -29,7 +29,9 @@ internal fun RdlcModel.addDataset(name: String, fields: List<String>) {
     require(name.validIdentifier() && fields.isNotEmpty() && fields.all { it.validIdentifier() })
     require(fields.distinctBy { it.lowercase() }.size == fields.size && datasets.none { it.equals(name, true) })
     val sources = report.ensure("DataSources")
-    val source = sources.children("DataSource").firstOrNull() ?: sources.append("DataSource").apply {
+    val source = sources.children("DataSource").firstOrNull {
+        it.child("ConnectionProperties")?.text("DataProvider") == "System.Data.DataSet"
+    } ?: sources.append("DataSource").apply {
         setAttribute("Name", uniqueName("LocalData"))
         val connection = append("ConnectionProperties")
         connection.put("DataProvider", "System.Data.DataSet")

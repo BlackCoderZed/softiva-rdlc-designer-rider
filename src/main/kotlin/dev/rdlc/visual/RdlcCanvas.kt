@@ -14,6 +14,7 @@ class RdlcCanvas(val model: RdlcModel, val preview: Boolean = false) : JPanel(nu
     var onModelChanged: (() -> Unit)? = null
     var onSelectionChanged: (() -> Unit)? = null
     var beforeAction: () -> Unit = {}
+    internal var designVisual: () -> Unit = {}
     var onMessage: (String) -> Unit = {}
     val selectedItems = linkedSetOf<RdlcItem>()
     val selected get() = selectedItems.lastOrNull()
@@ -74,7 +75,7 @@ class RdlcCanvas(val model: RdlcModel, val preview: Boolean = false) : JPanel(nu
                     }
                     if (hit == null || hit !in selectedItems || selectedItems.size == 1) select(hit, cellAt(hit, p))
                     if (e.clickCount == 2 && hit != null) {
-                        editText()
+                        if (hit.type in listOf("Map","GaugePanel")) designVisual() else editText()
                         return
                     }
                 }
@@ -458,6 +459,8 @@ class RdlcCanvas(val model: RdlcModel, val preview: Boolean = false) : JPanel(nu
             entry("Expression…", textTarget?.editable == true) { expression() }
         }
         val item = selected
+        if (item?.type in listOf("GaugePanel","Map")) entry("Design " + item!!.type + "…") { designVisual() }
+        if (!model.legacy && (textTarget != null || item?.type == "Image")) entry("Drillthrough…") { drillDialog() }
         val table = item?.table
         val c = cell
         if (table != null && c != null) {

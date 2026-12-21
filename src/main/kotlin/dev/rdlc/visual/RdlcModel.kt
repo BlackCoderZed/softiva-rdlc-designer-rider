@@ -211,7 +211,11 @@ class RdlcModel {
         RdlcSection.BODY -> body
         else -> {
             val target = if (page === root && !legacy) root.ensure("Page").also { page = it } else page
-            target.ensure(if (section == RdlcSection.PAGE_HEADER) "PageHeader" else "PageFooter")
+            val key = if (section == RdlcSection.PAGE_HEADER) "PageHeader" else "PageFooter"
+            target.child(key) ?: target.append(key).apply {
+                put("PrintOnFirstPage","true")
+                put("PrintOnLastPage","true")
+            }
         }
     }
 
@@ -304,7 +308,7 @@ class RdlcModel {
         require(type !in tabularTools || !legacy)
         val container = band(section).ensure("ReportItems")
         val name = uniqueName(type)
-        val w = (width ?: when (type) { "Chart", "Map", "Matrix", "List", "Table" -> 288.0; "Image" -> 96.0; else -> 120.0 }).coerceIn(1.0, reportWidth.coerceAtLeast(1.0))
+        val w = (width ?: when (type) { "Chart", "Map", "Matrix", "List", "Table" -> 288.0; "GaugePanel" -> 200.0; "Image" -> 96.0; else -> 120.0 }).coerceIn(1.0, reportWidth.coerceAtLeast(1.0))
         val h = height ?: when (type) { "Table", "Matrix" -> 48.0; "Chart", "Map", "GaugePanel" -> 144.0; "Line" -> 0.0; "Rectangle", "Image" -> 72.0; else -> 24.0 }
         val el = if (type == "TextBox") container.newTextbox(name, "Text") else
             container.append(if (type in tabularTools) "Tablix" else type).apply { setAttribute("Name", name) }
@@ -313,7 +317,7 @@ class RdlcModel {
             "Matrix", "List" -> createRegion(el, w, h, type == "Matrix")
             "Chart" -> createChart(el)
             "Map" -> el.append("MapViewport").put("MapCoordinateSystem", "Geographic")
-            "GaugePanel" -> el.append("RadialGauges").append("RadialGauge").setAttribute("Name", "Gauge1")
+            "GaugePanel" -> Meter.read(el).copy(source = datasets.firstOrNull().orEmpty()).write(el)
             "Image" -> {
                 el.put("Source", "External")
                 el.put("Value", "")

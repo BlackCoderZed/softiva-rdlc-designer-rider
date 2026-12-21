@@ -1,0 +1,4 @@
+e3c658125a6faf6399baa84bb4418c739f4eab8266be9648c0c1a0df97ec2c0f https://repo.maven.apache.org/maven2/org/xerial/sqlite-jdbc/3.55.0.0/sqlite-jdbc-3.55.0.0.jar
+68d62bf746aebd53379d85d98dcf52f71c1ea959341f3e649bd15eedd43964a6 https://repo.maven.apache.org/maven2/com/microsoft/sqlserver/mssql-jdbc/13.6.3.jre11/mssql-jdbc-13.6.3.jre11.jar
+9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881 https://repo.maven.apache.org/maven2/org/postgresql/postgresql/42.7.15/postgresql-42.7.15.jar
+42604178b9e57ec08ee0035079961516f086e455d0141f0b22c6eff29fb2fff4 https://repo.maven.apache.org/maven2/org/mariadb/jdbc/mariadb-java-client/3.5.11/mariadb-java-client-3.5.11.jar

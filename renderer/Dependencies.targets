@@ -1,0 +1,9 @@
+<Project>
+  <!-- LocalReport uses Microsoft.ReportingServices' PDFRenderer. Omit the separate
+       plain-text sample adapter and its PDFsharp/ImageSharp dependency chain. -->
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'Microsoft.ReportViewer.Common'">
+    <Compile Remove="Renderers/LinuxPdfRenderer.cs;Renderers/ReportRendererFactory.cs" />
+    <PackageReference Remove="SixLabors.ImageSharp;PdfSharpCore" />
+    <Reference Remove="System.Web.Services" />
+  </ItemGroup>
+</Project>

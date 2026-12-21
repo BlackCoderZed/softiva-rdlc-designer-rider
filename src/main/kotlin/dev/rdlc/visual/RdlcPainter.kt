@@ -106,7 +106,16 @@ internal class RdlcPainter(private val canvas: RdlcCanvas) {
                     layer.color = item.style.border ?: Color.BLACK
                     layer.draw(java.awt.geom.Line2D.Double(b.x, b.y, b.maxX, b.maxY))
                 }
-                "Chart", "Image", "Subreport", "GaugePanel", "Map", "CustomReportItem" -> {
+                "Map", "GaugePanel" -> {
+                    layer.clip(b)
+                    val visual = layer.create() as Graphics2D
+                    visual.translate(bounds.x,bounds.y)
+                    runCatching { VisualPainter.paint(visual,item.element,bounds.width,bounds.height) }.onFailure {
+                        drawPlaceholder(layer,item,bounds,Color(0xF7F8FA),item.type)
+                    }
+                    visual.dispose()
+                }
+                "Chart", "Image", "Subreport", "CustomReportItem" -> {
                     layer.clip(b)
                     val image = if (item.type == "Image" && item.element.text("Source") == "Embedded") {
                         if (images[item]?.first != item.value) images[item] = item.value to model.image(item.value)

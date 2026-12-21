@@ -9,11 +9,16 @@ import javax.swing.tree.DefaultMutableTreeNode
 import javax.swing.tree.DefaultTreeModel
 
 class RdlcDesigner : JPanel(BorderLayout()) {
+    internal val previewState = PreviewState()
     val model = RdlcModel()
     val canvas = RdlcCanvas(model)
     private val properties = RdlcProperties(canvas)
     private val status = JLabel(" ")
     private val groups = JLabel()
+    private val grouping = JPanel(BorderLayout()).apply {
+        add(JButton("Edit groups…").apply { addActionListener { groupDialog() } }, BorderLayout.WEST)
+        add(groups)
+    }
     private val tree = JTree()
     private val scroll = JScrollPane(canvas)
     private val buttons = linkedMapOf<String?, JToggleButton>()
@@ -26,11 +31,12 @@ class RdlcDesigner : JPanel(BorderLayout()) {
 
     init {
         canvas.onMessage = ::message
+        canvas.designVisual = { visualDialog() }
         canvas.onSelectionChanged = {
             properties.refresh()
             buttons.forEach { (key, button) -> button.isSelected = canvas.tool == key }
             val table = canvas.selected?.table
-            groups.isVisible = table != null
+            grouping.isVisible = table != null
             if (table != null) groups.text = "  Row Groups   " + table.groups(false).joinToString().ifEmpty { "(Static)" } +
                 "       Column Groups   " + table.groups(true).joinToString().ifEmpty { "(Static)" }
             val name = canvas.selected?.id ?: "Report"
@@ -78,7 +84,10 @@ class RdlcDesigner : JPanel(BorderLayout()) {
         }
         val left = JPanel(BorderLayout()).apply {
             add(palette, BorderLayout.NORTH)
-            add(dataTools, BorderLayout.SOUTH)
+            add(JPanel(GridLayout(0,1)).apply {
+                add(JButton("Database query…").apply { addActionListener { if (this@RdlcDesigner.model.valid) queryDialog() } })
+                add(dataTools)
+            }, BorderLayout.SOUTH)
             add(JScrollPane(tree).apply { border = BorderFactory.createTitledBorder("Report Data") })
             minimumSize = Dimension(80, 100)
             preferredSize = Dimension(188, 420)
@@ -119,7 +128,7 @@ class RdlcDesigner : JPanel(BorderLayout()) {
         tools.add(create)
         val center = JPanel(BorderLayout()).apply {
             add(scroll)
-            add(groups, BorderLayout.SOUTH)
+            add(grouping, BorderLayout.SOUTH)
             minimumSize = Dimension(150, 120)
         }
         val work = JSplitPane(JSplitPane.HORIZONTAL_SPLIT, left, center).apply { dividerLocation = 190 }

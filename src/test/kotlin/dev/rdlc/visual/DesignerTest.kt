@@ -106,8 +106,6 @@ class DesignerTest {
         assertEquals("[Price]", table.cells[1][2].text!!.display)
         assertTrue(table.cells[1][2].style.italic)
         assertEquals(4, next.items.single().element.child("TablixColumnHierarchy")!!.child("TablixMembers")!!.children().size)
-        next.sample(mapOf("Orders/=Fields!Price.Value" to "7.20"))
-        assertEquals("7.20", table.cells[1][2].value)
         table.change(next, true, 0, true)
         assertEquals(3, next.reopen().items.single().columnWidths.size)
     }

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <UseAppHost>false</UseAppHost>
+    <RdlCorePath Condition="'$(RdlCorePath)'==''">$(MSBuildThisFileDirectory)../build/engine/RdlCore</RdlCorePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(RdlCorePath)/Microsoft.ReportViewer.NETCore/Microsoft.ReportViewer.NETCore.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,5 +1,5 @@
 Created-By: Gradle 8.11.1
-Version: 0.2.0
+Version: 0.4.0
 Build-JVM: 21.0.13.1 (Amazon.com Inc. 21.0.13.1+2-LTS)
 Build-OS: Linux 7.0.0-48-generic amd64
 Build-Plugin: IntelliJ Platform Gradle Plugin

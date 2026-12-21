@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.rdlc.visual.WorkflowTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-21T18:08:50" hostname="midnight" time="12.796">
+  <properties/>
+  <testcase name="liveQueryAndMetadata(Path)" classname="dev.rdlc.visual.WorkflowTest" time="1.8"/>
+  <testcase name="visualDefinitionsAndRenderedOutput()" classname="dev.rdlc.visual.WorkflowTest" time="5.55"/>
+  <testcase name="queryWizardReadsAndAppliesRows(Path)" classname="dev.rdlc.visual.WorkflowTest" time="0.273"/>
+  <testcase name="drillthroughCarriesRowAndLiteralValues()" classname="dev.rdlc.visual.WorkflowTest" time="5.16"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
